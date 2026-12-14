@@ -44,6 +44,17 @@ def detect(path):
     speech_start = ends[0] if starts and starts[0] < 0.05 and ends else 0.0
     speech_end = starts[-1] if gaps and gaps[-1][1] >= dur - 0.05 else dur
     inner = [(a, b) for a, b in gaps if a > speech_start + 0.05 and b < speech_end - 0.05]
+    # merge gaps that touch (silencedetect sometimes splits one pause in two)
+    merged = []
+    for a, b in inner:
+        if merged and a - merged[-1][1] < 0.01:
+            merged[-1] = (merged[-1][0], b)
+        else:
+            merged.append((a, b))
+    inner = merged
+    if len(inner) == len(PHRASES) - 1:   # one chunk per phrase: map directly
+        bounds = [speech_start] + [x for g in inner for x in g] + [speech_end]
+        return [{"start": round(bounds[2 * i], 3), "end": round(bounds[2 * i + 1], 3)} for i in range(len(PHRASES))], dur
     total_chars = sum(len(p["text"]) for p in PHRASES)
     span = speech_end - speech_start
     out, cursor, acc = [], speech_start, 0

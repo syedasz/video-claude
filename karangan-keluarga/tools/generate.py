@@ -45,20 +45,22 @@ def r(x):
 # ---------------------------------------------------------------------------
 # Cut list
 # ---------------------------------------------------------------------------
-CUT = min(S("p7") - 0.05, SRC_DUR)      # switch to the essay still here
-if CUT <= 4.2:
-    SEGMENTS = [("a", 0.0, r(CUT))]
-elif CUT <= 10.0:
-    SEGMENTS = [("a", 0.0, 4.2), ("b", 8.0, r(8.0 + CUT - 4.2))]
+HOOK_END = r(S("p2") - 0.1)               # teaser on the essay still until "Tajuk dia"
+CUT = r(S("p8") - 0.05)                    # back to the essay still for the payoff
+need = min(CUT - HOOK_END, SRC_DUR)
+if need <= 4.2:
+    SEGMENTS = [("a", 0.0, r(need))]
+elif need <= 10.0:
+    SEGMENTS = [("a", 0.0, 4.2), ("b", 8.0, r(8.0 + need - 4.2))]
 else:   # need some of the pause back: take its tail end, just before he writes again
-    extra = CUT - 10.0
+    extra = need - 10.0
     SEGMENTS = [("a", 0.0, 4.2), ("b", r(8.0 - extra), 13.8)]
-starts, t = {}, 0.0
+starts, t = {}, HOOK_END
 for sid, a, b in SEGMENTS:
     starts[sid] = r(t)
     t += b - a
 CUT = r(t)
-TOTAL = r(E_("p10") + TAIL)
+TOTAL = r(E_("p11") + TAIL)
 
 # Essay still geometry (composition px, the still is 1080x2520 placed at y=-300)
 LINE_C = (625, 803)      # centre of "Saya sayang Keluarga saya."
@@ -72,23 +74,36 @@ def ov(oid, start, end, html, js):
     overlays.append(dict(id=oid, start=r(start), end=r(end), html=html, js=js))
 
 
-# Hook chip -------------------------------------------------------------------
-ov("ov-hook", 0.0, S("p3"), """
-<div class="layer" style="top:150px"><div id="hookchip" class="chip">Tunggu ayat terakhir dia&#8230; <span class="emo">&#x1F97A;</span></div></div>""", """
-tl.from("#hookchip", {y: -120, opacity: 0, duration: 0.45, ease: "back.out(1.8)"}, {S} + 0.1);
-tl.to("#hookchip", {scale: 1.06, duration: 0.5, repeat: 3, yoyo: true, ease: "sine.inOut"}, {S} + 0.7);
-tl.to("#hookchip", {y: -140, opacity: 0, duration: 0.3, ease: "power2.in"}, {E} - 0.3);
+# Hook: the finished essay, last line hidden under frosted glass -------------
+cx, cy = LINE_C
+ov("ov-hook", 0.0, HOOK_END, f"""
+<div id="hookcam" style="position:absolute;inset:0;transform-origin:{cx}px {cy}px">
+  <img src="assets/still_ayat.jpg" alt="" style="position:absolute;left:0;top:-300px;width:1080px;height:2520px">
+  <div style="position:absolute;left:{cx - LINE_LEN // 2 - 20}px;top:{cy - 50}px;width:{LINE_LEN + 40}px;height:100px;transform:rotate({LINE_ANGLE}deg)">
+    <div id="frost" class="frost"><span class="qm">? ? ?</span></div>
+  </div>
+</div>
+<div class="full vignette"></div>
+<div class="layer" style="top:170px"><div id="hookchip" class="chip">Ayat terakhir dia&#8230; <span class="emo">&#x1F97A;</span></div></div>""", f"""
+tl.fromTo("#hookcam", {{scale: 1.35, x: {540 - cx}, y: {980 - cy}}}, {{scale: 1.6, x: {540 - cx}, y: {980 - cy}, duration: {HOOK_END}, ease: "none"}}, {{S}});
+tl.from("#frost", {{scaleX: 0, duration: 0.5, ease: "power2.out"}}, {{S}} + 0.3);
+tl.from("#hookchip", {{y: -120, opacity: 0, duration: 0.45, ease: "back.out(1.8)"}}, {{S}} + 0.15);
+tl.to("#hookchip", {{scale: 1.06, duration: 0.45, repeat: 3, yoyo: true, ease: "sine.inOut"}}, {{S}} + 0.8);
+""")
+
+ov("ov-hookflash", HOOK_END, HOOK_END + 0.35, '<div id="hflash" class="full" style="background:#fff"></div>', """
+tl.fromTo("#hflash", {opacity: 0.85}, {opacity: 0, duration: 0.35, ease: "power2.out"}, {S});
 """)
 
 # Essay title -----------------------------------------------------------------
-ov("ov-title", S("p2"), S("p3"), """
+ov("ov-title", S("p3"), S("p4"), """
 <div class="layer" style="top:330px"><div class="tilt-l"><div id="title" class="tape">&#x201C;Keluarga Saya&#x201D;</div></div></div>""", """
 tl.from("#title", {scale: 0.4, opacity: 0, duration: 0.45, ease: "back.out(2)"}, {S});
 tl.to("#title", {y: -40, opacity: 0, duration: 0.25, ease: "power2.in"}, {E} - 0.25);
 """)
 
 # Family photo polaroid ----------------------------------------------------------
-ov("ov-polaroid", S("p3"), E_("p5") + 0.2, """
+ov("ov-polaroid", S("p4"), E_("p6") + 0.2, """
 <div class="full" id="pflash" style="background:#fff"></div>
 <div class="layer" style="top:230px"><div class="tilt-r"><div id="polaroid" class="polaroid">
   <img src="assets/photo_crop.jpg" alt="">
@@ -101,8 +116,8 @@ tl.to("#polaroid", {y: -1000, duration: 0.35, ease: "power2.in"}, {E} - 0.35);
 """)
 
 # "ibu ✓  ayah ✓" chips ------------------------------------------------------
-p4d = E_("p4") - S("p4")
-ov("ov-names", S("p4"), E_("p5") + 0.2, """
+p4d = E_("p5") - S("p5")
+ov("ov-names", S("p5"), E_("p6") + 0.2, """
 <div class="layer" style="top:870px;flex-direction:row;justify-content:center;gap:36px">
   <div id="c-ibu" class="namechip">ibu <span class="tick">&#x2713;</span></div>
   <div id="c-ayah" class="namechip">ayah <span class="tick">&#x2713;</span></div>
@@ -114,12 +129,12 @@ tl.to("#ov-names .namechip", {{opacity: 0, y: 40, duration: 0.25, stagger: 0.06}
 
 # "tak tertinggal seorang pun" - one figure per family member -----------------
 FAM = ["&#x1F9D1;", "&#x1F9D1;", "&#x1F9D2;", "&#x1F9D2;", "&#x1F9D2;", "&#x1F9D2;"]
-ov("ov-family", S("p6"), S("p7") - 0.05,
+ov("ov-family", S("p7"), CUT,
    '<div class="layer" style="top:300px;flex-direction:row;justify-content:center;gap:14px">'
    + "".join(f'<span class="emo fam" style="font-size:118px">{e}</span>' for e in FAM)
    + '</div><div class="layer" style="top:450px"><div id="hearts" class="emo" style="font-size:90px">&#x2764;&#xFE0F;</div></div>', f"""
-tl.from("#ov-family .fam", {{scale: 0, y: 60, duration: 0.3, stagger: {r(max(0.12, (E_("p6") - S("p6") - 0.4) / 7))}, ease: "back.out(2.5)"}}, {{S}} + 0.1);
-tl.from("#hearts", {{scale: 0, duration: 0.4, ease: "elastic.out(1, 0.5)"}}, {r(E_("p6") - 0.25)});
+tl.from("#ov-family .fam", {{scale: 0, y: 60, duration: 0.3, stagger: {r(max(0.1, (E_("p7") - S("p7") - 0.3) / 7))}, ease: "back.out(2.5)"}}, {{S}} + 0.1);
+tl.from("#hearts", {{scale: 0, duration: 0.4, ease: "elastic.out(1, 0.5)"}}, {r(E_("p7") - 0.2)});
 """)
 
 # Essay still: push in + highlighter ------------------------------------------
@@ -134,17 +149,17 @@ ov("ov-still", CUT, TOTAL, f"""
 <div id="vig" class="full vignette"></div>
 <div id="tflash" class="full" style="background:#fff"></div>""", f"""
 tl.fromTo("#tflash", {{opacity: 0.85}}, {{opacity: 0, duration: 0.35, ease: "power2.out"}}, {{S}});
-tl.fromTo("#endcam", {{scale: 1.0, x: 0, y: 0}}, {{scale: 1.9, x: {540 - cx}, y: {980 - cy}, duration: {r(S("p8") + 0.2 - CUT)}, ease: "power2.inOut"}}, {{S}});
-tl.to("#endcam", {{scale: 2.05, duration: {r(TOTAL - S("p8") - 0.2)}, ease: "none"}}, {r(S("p8") + 0.2)});
+tl.fromTo("#endcam", {{scale: 1.0, x: 0, y: 0}}, {{scale: 1.9, x: {540 - cx}, y: {980 - cy}, duration: {r(S("p9") + 0.2 - CUT)}, ease: "power2.inOut"}}, {{S}});
+tl.to("#endcam", {{scale: 2.05, duration: {r(TOTAL - S("p9") - 0.2)}, ease: "none"}}, {r(S("p9") + 0.2)});
 tl.fromTo("#vig", {{opacity: 0}}, {{opacity: 1, duration: 1.0}}, {{S}});
-tl.fromTo("#marker", {{scaleX: 0}}, {{scaleX: 1, duration: {r(max(0.6, E_("p8") - S("p8")))}, ease: "power1.inOut"}}, {S("p8")});
+tl.fromTo("#marker", {{scaleX: 0}}, {{scaleX: 1, duration: {r(max(0.6, E_("p9") - S("p9")))}, ease: "power1.inOut"}}, {S("p9")});
 """)
 
-ov("ov-quote", S("p8"), TOTAL, """
+ov("ov-quote", S("p9"), TOTAL, """
 <div class="layer" style="top:230px"><div id="quote" class="quote">&#x201C;Saya sayang<br>keluarga saya.&#x201D; <span id="qheart" class="emo" style="font-size:88px">&#x2764;&#xFE0F;</span></div></div>""", f"""
 tl.from("#quote", {{y: 50, opacity: 0, duration: 0.6, ease: "power3.out"}}, {{S}});
-tl.from("#qheart", {{scale: 0, duration: 0.5, ease: "elastic.out(1, 0.45)"}}, {r(E_("p8") - 0.1)});
-tl.to("#qheart", {{scale: 1.15, duration: 0.35, repeat: 5, yoyo: true, ease: "sine.inOut"}}, {r(E_("p8") + 0.45)});
+tl.from("#qheart", {{scale: 0, duration: 0.5, ease: "elastic.out(1, 0.45)"}}, {r(E_("p9") - 0.1)});
+tl.to("#qheart", {{scale: 1.15, duration: 0.35, repeat: 5, yoyo: true, ease: "sine.inOut"}}, {r(E_("p9") + 0.45)});
 """)
 
 ov("ov-fade", TOTAL - 0.7, TOTAL, '<div id="fadeout" class="full" style="background:#000"></div>', """
@@ -154,11 +169,11 @@ tl.fromTo("#fadeout", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "power1.in
 # Captions (all phrases except the quote, which gets its own big treatment) ----
 ids = [p["id"] for p in PHRASES]
 for i, p in enumerate(PHRASES):
-    if p["id"] == "p8":
+    if p["id"] == "p9":
         continue
     st = S(p["id"]) - 0.05
     nxt = S(ids[i + 1]) - 0.05 if i + 1 < len(ids) else TOTAL - 0.7
-    en = min(nxt, E_(p["id"]) + 0.6) if p["id"] != "p10" else TOTAL - 0.7
+    en = min(nxt, E_(p["id"]) + 0.6) if p["id"] != "p11" else TOTAL - 0.7
     words = []
     for w_ in p["text"].split():
         cls = "w hl" if w_ in p["hl"] else "w"
@@ -169,20 +184,22 @@ tl.from("#cap-%s .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "
 
 # Camera on the footage: slow push-in
 CAM_JS = f"""
-tl.fromTo("#cam", {{scale: 1.0}}, {{scale: 1.1, duration: {CUT}, ease: "none"}}, 0);
+tl.fromTo("#cam", {{scale: 1.0}}, {{scale: 1.1, duration: {r(CUT - HOOK_END)}, ease: "none"}}, {HOOK_END});
 """
 
 # ---------------------------------------------------------------------------
 # Audio
 # ---------------------------------------------------------------------------
 SFX = [
-    (r(S("p2")), "pop", 0.45),
-    (r(S("p3")), "shutter", 0.7),
-    (r(S("p4") + 0.15), "pop", 0.4), (r(S("p4") + p4d * 0.55), "pop", 0.4),
-    (r(S("p6") + 0.1), "sparkle", 0.3),
+    (0.3, "riser", 0.25),
+    (r(HOOK_END - 0.25), "whoosh", 0.45),
+    (r(S("p3")), "pop", 0.45),
+    (r(S("p4")), "shutter", 0.7),
+    (r(S("p5") + 0.15), "pop", 0.4), (r(S("p5") + p4d * 0.55), "pop", 0.4),
+    (r(S("p7") + 0.1), "sparkle", 0.3),
     (r(CUT - 0.25), "whoosh", 0.45),
-    (r(S("p8")), "sparkle", 0.4),
-    (r(E_("p8") - 0.1), "chime", 0.35),
+    (r(S("p9")), "sparkle", 0.4),
+    (r(E_("p9") - 0.1), "chime", 0.35),
 ]
 VO_FILE = vo["source"]["file"]
 MUSIC = ("assets/music_bed.wav", 0.0, 0.22)
@@ -219,6 +236,10 @@ html, body { margin: 0; background: #000; }
 .tick { color: #e53935; font-weight: 900; }
 .marker { width: 100%; height: 100%; background: rgba(255, 214, 0, .42); border-radius: 14px;
           transform-origin: 0 50%; }
+.frost { width: 100%; height: 100%; border-radius: 40px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+         background: rgba(255,255,255,.35); transform-origin: 0 50%; display: flex; align-items: center; justify-content: center;
+         box-shadow: 0 0 0 4px rgba(255,255,255,.6); }
+.qm { font-weight: 900; font-size: 60px; color: #1d2a6b; letter-spacing: 6px; }
 .vignette { background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 35%, rgba(0,0,0,.55) 100%); }
 .quote { font-family: "Comic Relief", cursive; font-weight: 700; font-size: 104px; line-height: 1.15; color: #fff;
          text-align: center; text-shadow: 0 6px 0 rgba(0,0,0,.55), 0 0 40px rgba(0,0,0,.6); display: inline-block; }
@@ -308,7 +329,7 @@ def build():
         f.write(html)
     edl = dict(composition=COMP_ID, total=TOTAL, width=W, height=H, cut_to_still=CUT,
                vo_estimated=vo["source"]["estimated"],
-               segments=[dict(id=s, src_in=a, src_out=b, out_start=starts[s]) for s, a, b in SEGMENTS],
+               segments=[dict(id=s, src_in=a, src_out=b, out_start=starts[s]) for s, a, b in SEGMENTS], lead=HOOK_END,
                overlays=[dict(id=x["id"], start=x["start"], end=x["end"]) for x in overlays],
                audio=[dict(file=a["file"], t=a["t"], volume=a["volume"]) for a in audio])
     with open(os.path.join(ROOT, "edit", "edl.json"), "w") as f:

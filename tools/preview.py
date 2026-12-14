@@ -73,7 +73,9 @@ def base_video_reader(edl, w, h, fps):
         parts.append(f"[0:v]trim={s['src_in']}:{s['src_out']},setpts=PTS-STARTPTS,"
                      f"fps={fps},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},setsar=1[v{i}]")
         labels.append(f"[v{i}]")
-    parts.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[vout]")
+    lead = edl.get("lead", 0)
+    pad = f",tpad=start_duration={lead}:start_mode=clone" if lead else ""  # footage starts later (opaque intro on top)
+    parts.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0{pad}[vout]")
     cmd = ["ffmpeg", "-v", "error", "-i", src, "-filter_complex", ";".join(parts), "-map", "[vout]",
            "-f", "rawvideo", "-pix_fmt", "bgr24", "-"]
     return subprocess.Popen(cmd, stdout=subprocess.PIPE)

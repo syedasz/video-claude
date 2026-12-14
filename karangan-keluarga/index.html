@@ -30,6 +30,10 @@ html, body { margin: 0; background: #000; }
 .tick { color: #e53935; font-weight: 900; }
 .marker { width: 100%; height: 100%; background: rgba(255, 214, 0, .42); border-radius: 14px;
           transform-origin: 0 50%; }
+.frost { width: 100%; height: 100%; border-radius: 40px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+         background: rgba(255,255,255,.35); transform-origin: 0 50%; display: flex; align-items: center; justify-content: center;
+         box-shadow: 0 0 0 4px rgba(255,255,255,.6); }
+.qm { font-weight: 900; font-size: 60px; color: #1d2a6b; letter-spacing: 6px; }
 .vignette { background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 35%, rgba(0,0,0,.55) 100%); }
 .quote { font-family: "Comic Relief", cursive; font-weight: 700; font-size: 104px; line-height: 1.15; color: #fff;
          text-align: center; text-shadow: 0 6px 0 rgba(0,0,0,.55), 0 0 40px rgba(0,0,0,.6); display: inline-block; }
@@ -40,48 +44,60 @@ html, body { margin: 0; background: #000; }
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="karangan-keluarga" data-start="0" data-duration="21.083" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="karangan-keluarga" data-start="0" data-duration="22.769" data-width="1080" data-height="1920">
 
   <!-- Track 0: footage, original sound muted (it is only room tone) -->
   <div id="cam">
-    <video id="v-a" class="clip" data-start="0.0" data-duration="4.2" data-track-index="0" data-media-start="0.0" src="assets/source.mp4" muted playsinline></video>
-    <video id="v-b" class="clip" data-start="4.2" data-duration="8.417" data-track-index="0" data-media-start="5.383" src="assets/source.mp4" muted playsinline></video>
+    <video id="v-a" class="clip" data-start="3.925" data-duration="4.2" data-track-index="0" data-media-start="0.0" src="assets/source.mp4" muted playsinline></video>
+    <video id="v-b" class="clip" data-start="8.125" data-duration="5.132" data-track-index="0" data-media-start="8.0" src="assets/source.mp4" muted playsinline></video>
   </div>
 
   <!-- Tracks 1-2: ElevenLabs voiceover + music bed; 20+: SFX -->
-  <audio id="music" data-start="0.0" data-duration="21.083" data-track-index="2" data-volume="0.22" src="assets/music_bed.wav"></audio>
-  <audio id="sfx-00-pop" data-start="2.217" data-duration="0.08" data-track-index="20" data-volume="0.45" src="assets/sfx/pop.wav"></audio>
-  <audio id="sfx-01-shutter" data-start="4.333" data-duration="0.25" data-track-index="20" data-volume="0.7" src="assets/sfx/shutter.wav"></audio>
-  <audio id="sfx-02-pop" data-start="6.45" data-duration="0.08" data-track-index="20" data-volume="0.4" src="assets/sfx/pop.wav"></audio>
-  <audio id="sfx-03-pop" data-start="7.217" data-duration="0.08" data-track-index="20" data-volume="0.4" src="assets/sfx/pop.wav"></audio>
-  <audio id="sfx-04-sparkle" data-start="9.817" data-duration="0.7" data-track-index="20" data-volume="0.3" src="assets/sfx/sparkle.wav"></audio>
-  <audio id="sfx-05-whoosh" data-start="12.367" data-duration="0.5" data-track-index="20" data-volume="0.45" src="assets/sfx/whoosh.wav"></audio>
-  <audio id="sfx-06-sparkle" data-start="14.883" data-duration="0.7" data-track-index="20" data-volume="0.4" src="assets/sfx/sparkle.wav"></audio>
-  <audio id="sfx-07-chime" data-start="16.45" data-duration="1.0" data-track-index="20" data-volume="0.35" src="assets/sfx/chime.wav"></audio>
+  <audio id="vo" data-start="0.3" data-duration="21.394" data-track-index="1" data-volume="1.0" src="assets/vo.mp3"></audio>
+  <audio id="music" data-start="0.0" data-duration="22.769" data-track-index="2" data-volume="0.22" src="assets/music_bed.wav"></audio>
+  <audio id="sfx-00-riser" data-start="0.3" data-duration="0.7" data-track-index="20" data-volume="0.25" src="assets/sfx/riser.wav"></audio>
+  <audio id="sfx-01-whoosh" data-start="3.675" data-duration="0.5" data-track-index="20" data-volume="0.45" src="assets/sfx/whoosh.wav"></audio>
+  <audio id="sfx-02-pop" data-start="5.004" data-duration="0.08" data-track-index="20" data-volume="0.45" src="assets/sfx/pop.wav"></audio>
+  <audio id="sfx-03-shutter" data-start="6.272" data-duration="0.25" data-track-index="20" data-volume="0.7" src="assets/sfx/shutter.wav"></audio>
+  <audio id="sfx-04-pop" data-start="8.203" data-duration="0.08" data-track-index="20" data-volume="0.4" src="assets/sfx/pop.wav"></audio>
+  <audio id="sfx-05-pop" data-start="9.011" data-duration="0.08" data-track-index="20" data-volume="0.4" src="assets/sfx/pop.wav"></audio>
+  <audio id="sfx-06-sparkle" data-start="11.598" data-duration="0.7" data-track-index="20" data-volume="0.3" src="assets/sfx/sparkle.wav"></audio>
+  <audio id="sfx-07-whoosh" data-start="13.007" data-duration="0.5" data-track-index="20" data-volume="0.45" src="assets/sfx/whoosh.wav"></audio>
+  <audio id="sfx-08-sparkle" data-start="15.415" data-duration="0.7" data-track-index="20" data-volume="0.4" src="assets/sfx/sparkle.wav"></audio>
+  <audio id="sfx-09-chime" data-start="16.985" data-duration="1.0" data-track-index="20" data-volume="0.35" src="assets/sfx/chime.wav"></audio>
 
   <!-- Tracks 3+: graphics and captions -->
-  <div id="ov-hook" class="clip ov" data-start="0.0" data-duration="4.333" data-track-index="3">
-<div class="layer" style="top:150px"><div id="hookchip" class="chip">Tunggu ayat terakhir dia&#8230; <span class="emo">&#x1F97A;</span></div></div>
+  <div id="ov-hook" class="clip ov" data-start="0.0" data-duration="3.925" data-track-index="3">
+<div id="hookcam" style="position:absolute;inset:0;transform-origin:625px 803px">
+  <img src="assets/still_ayat.jpg" alt="" style="position:absolute;left:0;top:-300px;width:1080px;height:2520px">
+  <div style="position:absolute;left:355px;top:753px;width:540px;height:100px;transform:rotate(112deg)">
+    <div id="frost" class="frost"><span class="qm">? ? ?</span></div>
   </div>
-  <div id="ov-title" class="clip ov" data-start="2.217" data-duration="2.116" data-track-index="4">
+</div>
+<div class="full vignette"></div>
+<div class="layer" style="top:170px"><div id="hookchip" class="chip">Ayat terakhir dia&#8230; <span class="emo">&#x1F97A;</span></div></div>
+  </div>
+  <div id="ov-hookflash" class="clip ov" data-start="3.925" data-duration="0.35" data-track-index="3"><div id="hflash" class="full" style="background:#fff"></div>
+  </div>
+  <div id="ov-title" class="clip ov" data-start="5.004" data-duration="1.268" data-track-index="3">
 <div class="layer" style="top:330px"><div class="tilt-l"><div id="title" class="tape">&#x201C;Keluarga Saya&#x201D;</div></div></div>
   </div>
-  <div id="ov-polaroid" class="clip ov" data-start="4.333" data-duration="5.234" data-track-index="3">
+  <div id="ov-polaroid" class="clip ov" data-start="6.272" data-duration="5.213" data-track-index="3">
 <div class="full" id="pflash" style="background:#fff"></div>
 <div class="layer" style="top:230px"><div class="tilt-r"><div id="polaroid" class="polaroid">
   <img src="assets/photo_crop.jpg" alt="">
   <div class="pcap">keluarga kami <span class="emo">&#x2764;&#xFE0F;</span></div>
 </div></div></div>
   </div>
-  <div id="ov-names" class="clip ov" data-start="6.3" data-duration="3.267" data-track-index="4">
+  <div id="ov-names" class="clip ov" data-start="8.053" data-duration="3.432" data-track-index="4">
 <div class="layer" style="top:870px;flex-direction:row;justify-content:center;gap:36px">
   <div id="c-ibu" class="namechip">ibu <span class="tick">&#x2713;</span></div>
   <div id="c-ayah" class="namechip">ayah <span class="tick">&#x2713;</span></div>
 </div>
   </div>
-  <div id="ov-family" class="clip ov" data-start="9.717" data-duration="2.9" data-track-index="3"><div class="layer" style="top:300px;flex-direction:row;justify-content:center;gap:14px"><span class="emo fam" style="font-size:118px">&#x1F9D1;</span><span class="emo fam" style="font-size:118px">&#x1F9D1;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span></div><div class="layer" style="top:450px"><div id="hearts" class="emo" style="font-size:90px">&#x2764;&#xFE0F;</div></div>
+  <div id="ov-family" class="clip ov" data-start="11.498" data-duration="1.759" data-track-index="3"><div class="layer" style="top:300px;flex-direction:row;justify-content:center;gap:14px"><span class="emo fam" style="font-size:118px">&#x1F9D1;</span><span class="emo fam" style="font-size:118px">&#x1F9D1;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span><span class="emo fam" style="font-size:118px">&#x1F9D2;</span></div><div class="layer" style="top:450px"><div id="hearts" class="emo" style="font-size:90px">&#x2764;&#xFE0F;</div></div>
   </div>
-  <div id="ov-still" class="clip ov" data-start="12.617" data-duration="8.466" data-track-index="3">
+  <div id="ov-still" class="clip ov" data-start="13.257" data-duration="9.512" data-track-index="3">
 <div id="endcam" style="position:absolute;inset:0;transform-origin:625px 803px">
   <img src="assets/still_ayat.jpg" alt="" style="position:absolute;left:0;top:-300px;width:1080px;height:2520px">
   <div style="position:absolute;left:375px;top:771px;width:500px;height:64px;transform:rotate(112deg)">
@@ -91,87 +107,94 @@ html, body { margin: 0; background: #000; }
 <div id="vig" class="full vignette"></div>
 <div id="tflash" class="full" style="background:#fff"></div>
   </div>
-  <div id="ov-quote" class="clip ov" data-start="14.883" data-duration="6.2" data-track-index="4">
+  <div id="ov-quote" class="clip ov" data-start="15.415" data-duration="7.354" data-track-index="4">
 <div class="layer" style="top:230px"><div id="quote" class="quote">&#x201C;Saya sayang<br>keluarga saya.&#x201D; <span id="qheart" class="emo" style="font-size:88px">&#x2764;&#xFE0F;</span></div></div>
   </div>
-  <div id="ov-fade" class="clip ov" data-start="20.383" data-duration="0.7" data-track-index="5"><div id="fadeout" class="full" style="background:#000"></div>
+  <div id="ov-fade" class="clip ov" data-start="22.069" data-duration="0.7" data-track-index="5"><div id="fadeout" class="full" style="background:#000"></div>
   </div>
-  <div id="cap-p1" class="clip ov" data-start="0.25" data-duration="1.917" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Anak</span> <span class="w">aku</span> <span class="w">tulis</span> <span class="w">karangan...</span></div></div>
+  <div id="cap-p1" class="clip ov" data-start="0.25" data-duration="3.725" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Cuba</span> <span class="w">teka</span> <span class="w">apa</span> <span class="w hl">ayat</span> <span class="w hl">terakhir</span> <span class="w">dalam</span> <span class="w">karangan</span> <span class="w">anak</span> <span class="w">aku...</span></div></div>
   </div>
-  <div id="cap-p2" class="clip ov" data-start="2.167" data-duration="2.116" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">tajuk</span> <span class="w">dia,</span> <span class="w">“Keluarga</span> <span class="w">Saya.”</span></div></div>
+  <div id="cap-p2" class="clip ov" data-start="3.975" data-duration="0.979" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Tajuk</span> <span class="w">dia,</span></div></div>
   </div>
-  <div id="cap-p3" class="clip ov" data-start="4.283" data-duration="1.967" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Siap</span> <span class="w">tampal</span> <span class="w hl">gambar</span> <span class="w hl">keluarga.</span></div></div>
+  <div id="cap-p3" class="clip ov" data-start="4.954" data-duration="1.268" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w hl">“Keluarga</span> <span class="w hl">Saya.”</span></div></div>
   </div>
-  <div id="cap-p4" class="clip ov" data-start="6.25" data-duration="1.817" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Nama</span> <span class="w hl">ibu,</span> <span class="w">nama</span> <span class="w hl">ayah...</span></div></div>
+  <div id="cap-p4" class="clip ov" data-start="6.222" data-duration="1.781" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Siap</span> <span class="w">tampal</span> <span class="w hl">gambar</span> <span class="w hl">keluarga.</span></div></div>
   </div>
-  <div id="cap-p5" class="clip ov" data-start="8.067" data-duration="1.6" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">satu-satu</span> <span class="w">dia</span> <span class="w hl">eja.</span></div></div>
+  <div id="cap-p5" class="clip ov" data-start="8.003" data-duration="2.025" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Nama</span> <span class="w hl">ibu,</span> <span class="w">nama</span> <span class="w hl">ayah...</span></div></div>
   </div>
-  <div id="cap-p6" class="clip ov" data-start="9.667" data-duration="2.95" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Perlahan-lahan,</span> <span class="w">tapi</span> <span class="w">tak</span> <span class="w">tertinggal</span> <span class="w hl">seorang</span> <span class="w hl">pun.</span></div></div>
+  <div id="cap-p6" class="clip ov" data-start="10.028" data-duration="1.42" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">satu-satu</span> <span class="w">dia</span> <span class="w hl">eja,</span></div></div>
   </div>
-  <div id="cap-p7" class="clip ov" data-start="12.617" data-duration="2.216" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Dan</span> <span class="w">ayat</span> <span class="w hl">terakhir</span> <span class="w">dia...</span></div></div>
+  <div id="cap-p7" class="clip ov" data-start="11.448" data-duration="1.809" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">tak</span> <span class="w">tertinggal</span> <span class="w hl">seorang</span> <span class="w hl">pun.</span></div></div>
   </div>
-  <div id="cap-p9" class="clip ov" data-start="17.3" data-duration="1.5" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Penat</span> <span class="w">kerja</span> <span class="w">seharian...</span></div></div>
+  <div id="cap-p8" class="clip ov" data-start="13.257" data-duration="2.108" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Dan</span> <span class="w">ayat</span> <span class="w hl">terakhir</span> <span class="w">dia...</span></div></div>
   </div>
-  <div id="cap-p10" class="clip ov" data-start="18.8" data-duration="1.583" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">terus</span> <span class="w hl">hilang.</span></div></div>
+  <div id="cap-p10" class="clip ov" data-start="18.761" data-duration="1.847" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">Penat</span> <span class="w">kerja</span> <span class="w">seharian...</span></div></div>
+  </div>
+  <div id="cap-p11" class="clip ov" data-start="20.608" data-duration="1.461" data-track-index="6"><div class="layer" style="top:1430px"><div class="cap"><span class="w">terus</span> <span class="w hl">hilang.</span></div></div>
   </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
 <script>
   const tl = gsap.timeline({ paused: true });
-  tl.fromTo("#cam", {scale: 1.0}, {scale: 1.1, duration: 12.617, ease: "none"}, 0);
+  tl.fromTo("#cam", {scale: 1.0}, {scale: 1.1, duration: 9.332, ease: "none"}, 3.925);
 
-  // ov-hook  0.0s - 4.333s
-  tl.from("#hookchip", {y: -120, opacity: 0, duration: 0.45, ease: "back.out(1.8)"}, 0.0 + 0.1);
-  tl.to("#hookchip", {scale: 1.06, duration: 0.5, repeat: 3, yoyo: true, ease: "sine.inOut"}, 0.0 + 0.7);
-  tl.to("#hookchip", {y: -140, opacity: 0, duration: 0.3, ease: "power2.in"}, 4.333 - 0.3);
-  // ov-title  2.217s - 4.333s
-  tl.from("#title", {scale: 0.4, opacity: 0, duration: 0.45, ease: "back.out(2)"}, 2.217);
-  tl.to("#title", {y: -40, opacity: 0, duration: 0.25, ease: "power2.in"}, 4.333 - 0.25);
-  // ov-polaroid  4.333s - 9.567s
-  tl.fromTo("#pflash", {opacity: 0.7}, {opacity: 0, duration: 0.3, ease: "power2.out"}, 4.333);
-  tl.from("#polaroid", {y: -900, rotation: -25, duration: 0.6, ease: "back.out(1.3)"}, 4.333);
-  tl.to("#polaroid", {rotation: 2, duration: 1.2, repeat: 1, yoyo: true, ease: "sine.inOut"}, 4.333 + 0.6);
-  tl.to("#polaroid", {y: -1000, duration: 0.35, ease: "power2.in"}, 9.567 - 0.35);
-  // ov-names  6.3s - 9.567s
-  tl.from("#c-ibu", {scale: 0, rotation: -12, duration: 0.35, ease: "back.out(2.5)"}, 6.3 + 0.15);
-  tl.from("#c-ayah", {scale: 0, rotation: 12, duration: 0.35, ease: "back.out(2.5)"}, 6.3 + 0.917);
-  tl.to("#ov-names .namechip", {opacity: 0, y: 40, duration: 0.25, stagger: 0.06}, 9.567 - 0.3);
-  // ov-family  9.717s - 12.617s
-  tl.from("#ov-family .fam", {scale: 0, y: 60, duration: 0.3, stagger: 0.3, ease: "back.out(2.5)"}, 9.717 + 0.1);
-  tl.from("#hearts", {scale: 0, duration: 0.4, ease: "elastic.out(1, 0.5)"}, 11.967);
-  // ov-still  12.617s - 21.083s
-  tl.fromTo("#tflash", {opacity: 0.85}, {opacity: 0, duration: 0.35, ease: "power2.out"}, 12.617);
-  tl.fromTo("#endcam", {scale: 1.0, x: 0, y: 0}, {scale: 1.9, x: -85, y: 177, duration: 2.466, ease: "power2.inOut"}, 12.617);
-  tl.to("#endcam", {scale: 2.05, duration: 6.0, ease: "none"}, 15.083);
-  tl.fromTo("#vig", {opacity: 0}, {opacity: 1, duration: 1.0}, 12.617);
-  tl.fromTo("#marker", {scaleX: 0}, {scaleX: 1, duration: 1.667, ease: "power1.inOut"}, 14.883);
-  // ov-quote  14.883s - 21.083s
-  tl.from("#quote", {y: 50, opacity: 0, duration: 0.6, ease: "power3.out"}, 14.883);
-  tl.from("#qheart", {scale: 0, duration: 0.5, ease: "elastic.out(1, 0.45)"}, 16.45);
-  tl.to("#qheart", {scale: 1.15, duration: 0.35, repeat: 5, yoyo: true, ease: "sine.inOut"}, 17.0);
-  // ov-fade  20.383s - 21.083s
-  tl.fromTo("#fadeout", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "power1.in"}, 20.383);
-  // cap-p1  0.25s - 2.167s
+  // ov-hook  0.0s - 3.925s
+  tl.fromTo("#hookcam", {scale: 1.35, x: -85, y: 177}, {scale: 1.6, x: -85, y: 177, duration: 3.925, ease: "none"}, 0.0);
+  tl.from("#frost", {scaleX: 0, duration: 0.5, ease: "power2.out"}, 0.0 + 0.3);
+  tl.from("#hookchip", {y: -120, opacity: 0, duration: 0.45, ease: "back.out(1.8)"}, 0.0 + 0.15);
+  tl.to("#hookchip", {scale: 1.06, duration: 0.45, repeat: 3, yoyo: true, ease: "sine.inOut"}, 0.0 + 0.8);
+  // ov-hookflash  3.925s - 4.275s
+  tl.fromTo("#hflash", {opacity: 0.85}, {opacity: 0, duration: 0.35, ease: "power2.out"}, 3.925);
+  // ov-title  5.004s - 6.272s
+  tl.from("#title", {scale: 0.4, opacity: 0, duration: 0.45, ease: "back.out(2)"}, 5.004);
+  tl.to("#title", {y: -40, opacity: 0, duration: 0.25, ease: "power2.in"}, 6.272 - 0.25);
+  // ov-polaroid  6.272s - 11.485s
+  tl.fromTo("#pflash", {opacity: 0.7}, {opacity: 0, duration: 0.3, ease: "power2.out"}, 6.272);
+  tl.from("#polaroid", {y: -900, rotation: -25, duration: 0.6, ease: "back.out(1.3)"}, 6.272);
+  tl.to("#polaroid", {rotation: 2, duration: 1.2, repeat: 1, yoyo: true, ease: "sine.inOut"}, 6.272 + 0.6);
+  tl.to("#polaroid", {y: -1000, duration: 0.35, ease: "power2.in"}, 11.485 - 0.35);
+  // ov-names  8.053s - 11.485s
+  tl.from("#c-ibu", {scale: 0, rotation: -12, duration: 0.35, ease: "back.out(2.5)"}, 8.053 + 0.15);
+  tl.from("#c-ayah", {scale: 0, rotation: 12, duration: 0.35, ease: "back.out(2.5)"}, 8.053 + 0.958);
+  tl.to("#ov-names .namechip", {opacity: 0, y: 40, duration: 0.25, stagger: 0.06}, 11.485 - 0.3);
+  // ov-family  11.498s - 13.257s
+  tl.from("#ov-family .fam", {scale: 0, y: 60, duration: 0.3, stagger: 0.137, ease: "back.out(2.5)"}, 11.498 + 0.1);
+  tl.from("#hearts", {scale: 0, duration: 0.4, ease: "elastic.out(1, 0.5)"}, 12.559);
+  // ov-still  13.257s - 22.769s
+  tl.fromTo("#tflash", {opacity: 0.85}, {opacity: 0, duration: 0.35, ease: "power2.out"}, 13.257);
+  tl.fromTo("#endcam", {scale: 1.0, x: 0, y: 0}, {scale: 1.9, x: -85, y: 177, duration: 2.358, ease: "power2.inOut"}, 13.257);
+  tl.to("#endcam", {scale: 2.05, duration: 7.154, ease: "none"}, 15.615);
+  tl.fromTo("#vig", {opacity: 0}, {opacity: 1, duration: 1.0}, 13.257);
+  tl.fromTo("#marker", {scaleX: 0}, {scaleX: 1, duration: 1.67, ease: "power1.inOut"}, 15.415);
+  // ov-quote  15.415s - 22.769s
+  tl.from("#quote", {y: 50, opacity: 0, duration: 0.6, ease: "power3.out"}, 15.415);
+  tl.from("#qheart", {scale: 0, duration: 0.5, ease: "elastic.out(1, 0.45)"}, 16.985);
+  tl.to("#qheart", {scale: 1.15, duration: 0.35, repeat: 5, yoyo: true, ease: "sine.inOut"}, 17.535);
+  // ov-fade  22.069s - 22.769s
+  tl.fromTo("#fadeout", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "power1.in"}, 22.069);
+  // cap-p1  0.25s - 3.975s
   tl.from("#cap-p1 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 0.25);
-  // cap-p2  2.167s - 4.283s
-  tl.from("#cap-p2 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 2.167);
-  // cap-p3  4.283s - 6.25s
-  tl.from("#cap-p3 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 4.283);
-  // cap-p4  6.25s - 8.067s
-  tl.from("#cap-p4 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 6.25);
-  // cap-p5  8.067s - 9.667s
-  tl.from("#cap-p5 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 8.067);
-  // cap-p6  9.667s - 12.617s
-  tl.from("#cap-p6 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 9.667);
-  // cap-p7  12.617s - 14.833s
-  tl.from("#cap-p7 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 12.617);
-  // cap-p9  17.3s - 18.8s
-  tl.from("#cap-p9 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 17.3);
-  // cap-p10  18.8s - 20.383s
-  tl.from("#cap-p10 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 18.8);
+  // cap-p2  3.975s - 4.954s
+  tl.from("#cap-p2 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 3.975);
+  // cap-p3  4.954s - 6.222s
+  tl.from("#cap-p3 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 4.954);
+  // cap-p4  6.222s - 8.003s
+  tl.from("#cap-p4 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 6.222);
+  // cap-p5  8.003s - 10.028s
+  tl.from("#cap-p5 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 8.003);
+  // cap-p6  10.028s - 11.448s
+  tl.from("#cap-p6 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 10.028);
+  // cap-p7  11.448s - 13.257s
+  tl.from("#cap-p7 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 11.448);
+  // cap-p8  13.257s - 15.365s
+  tl.from("#cap-p8 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 13.257);
+  // cap-p10  18.761s - 20.608s
+  tl.from("#cap-p10 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 18.761);
+  // cap-p11  20.608s - 22.069s
+  tl.from("#cap-p11 .w", {y: 26, opacity: 0, duration: 0.18, stagger: 0.05, ease: "power2.out"}, 20.608);
 
-  tl.set({}, {}, 21.083);
+  tl.set({}, {}, 22.769);
   window.__timelines = window.__timelines || {};
   window.__timelines["karangan-keluarga"] = tl;
 </script>

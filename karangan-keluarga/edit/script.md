@@ -14,33 +14,40 @@ Isi visual mengikut masa sumber:
 | 4.2–8.0 | **Jeda:** pensel diletak, dia capai dan tengok telefon. Bahagian ini dipotong, dan hanya ekornya diambil semula jika VO perlukan masa. |
 | 8.0–13.8 | Sambung menulis. |
 
-## Skrip voiceover (ElevenLabs, suara **Ijam**, model eleven_v4)
+## Skrip voiceover (ElevenLabs, suara **Ijam**, model eleven_v4, "Versi 2")
 
-Prompt yang dihantar ke ElevenLabs:
+Take yang digunakan ialah `assets/vo.mp3`, sepanjang 21.4 s. Takenya ada 11 bahagian ucapan, dan setiap satu sepadan dengan satu frasa (lihat `edit/vo_timing.json`).
 
-> [warmly] Anak aku tulis karangan... tajuk dia, "Keluarga Saya." Siap tampal gambar keluarga. Nama ibu, nama ayah... satu-satu dia eja. Perlahan-lahan, tapi tak tertinggal seorang pun. Dan ayat terakhir dia... [softly] "Saya sayang keluarga saya." [pause] Penat kerja seharian... terus hilang.
+```
+[curious] Cuba teka apa ayat terakhir dalam karangan anak aku...
+[warmly] Tajuk dia, "Keluarga Saya." Siap tampal gambar keluarga.
+Nama ibu, nama ayah... satu-satu dia eja, tak tertinggal seorang pun.
+[pause] Dan ayat terakhir dia...
+[softly] "Saya sayang keluarga saya."
+[long pause] [emotional] Penat kerja seharian... terus hilang.
+```
 
-| # | Baris | Visual / grafik | SFX |
+| Masa (output) | Baris | Visual / grafik | SFX |
 |---|---|---|---|
-| hook | (teks atas skrin) *Tunggu ayat terakhir dia… 🥹* | Chip berdenyut di atas | – |
-| p1 | Anak aku tulis karangan... | Rakaman menulis, zoom perlahan | – |
-| p2 | tajuk dia, "Keluarga Saya." | Label kertas bergaris "Keluarga Saya" | pop |
-| p3 | Siap tampal gambar keluarga. | Polaroid gambar keluarga (dari buku) jatuh masuk + kilat | shutter |
-| p4 | Nama ibu, nama ayah... | Chip "ibu ✓" dan "ayah ✓" ikut perkataan | pop ×2 |
-| p5 | satu-satu dia eja. | (chip kekal) | – |
-| p6 | Perlahan-lahan, tapi tak tertinggal seorang pun. | 6 figura muncul satu-satu + ❤️ | sparkle |
-| p7 | Dan ayat terakhir dia... | Potong ke still karangan; kamera tolak masuk ke baris terakhir | whoosh |
-| p8 | "Saya sayang keluarga saya." | Highlighter kuning dilukis atas tulisan sebenar + quote besar | sparkle, chime |
-| p9–10 | Penat kerja seharian... terus hilang. | ❤️ berdenyut, fade ke hitam | – |
+| 0.0–3.9 | Cuba teka apa ayat terakhir dalam karangan anak aku... | **HOOK:** halaman karangan siap, ayat terakhir disorok bawah kaca kabur "? ? ?", chip "Ayat terakhir dia… 🥹" | riser, whoosh |
+| 4.0 | Tajuk dia, | Kilat putih → rakaman menulis | – |
+| 5.0 | "Keluarga Saya." | Label kertas bergaris | pop |
+| 6.3 | Siap tampal gambar keluarga. | Polaroid gambar keluarga (dari buku) + kilat | shutter |
+| 8.1 | Nama ibu, nama ayah... | Chip "ibu ✓", "ayah ✓" | pop ×2 |
+| 10.1 | satu-satu dia eja, | (chip kekal) | – |
+| 11.5 | tak tertinggal seorang pun. | 6 figura muncul satu-satu + ❤️ | sparkle |
+| 13.3 | Dan ayat terakhir dia... | Kembali ke halaman, kamera tolak masuk | whoosh |
+| 15.4 | "Saya sayang keluarga saya." | **PENDEDAHAN:** highlighter atas tulisan sebenar + quote besar | sparkle, chime |
+| 18.8–22.8 | Penat kerja seharian... terus hilang. | ❤️ berdenyut, fade ke hitam | – |
 
 Muzik latar: piano dan pad lembut (C–Am–F–G) yang disintesis. Ia hanya pengganti sementara; tukar `assets/music_bed.wav` dengan muzik berlesen jika ada.
 
 ## Hook & potongan
 
-- Hook digerakkan oleh rasa ingin tahu: teks *"Tunggu ayat terakhir dia…"* muncul pada saat pertama, dan VO terus masuk tanpa intro.
+- Hook menggunakan teknik *flash-forward*: video dibuka dengan halaman karangan yang dah siap, dan ayat terakhirnya dikaburkan. Penonton perlu tunggu sampai saat ke-15 untuk lihat ayat itu didedahkan.
 - Jeda menyentuh telefon (src 4.2–8.0) dibuang. Hanya ekor jeda itu diambil semula jika VO lebih panjang daripada rakaman menulis.
 - Klimaks menggunakan tulisan sebenar anak dalam buku, bukan teks taip, supaya lebih menyentuh.
 
 ## Timing
 
-Timing VO disimpan dalam `edit/vo_timing.json`. Ia dijana oleh `tools/vo_align.py`. Selagi `assets/vo.mp3` belum ada, fail itu hanya mengandungi **anggaran**.
+Timing VO disimpan dalam `edit/vo_timing.json` dan dijana daripada `assets/vo.mp3` oleh `tools/vo_align.py`.

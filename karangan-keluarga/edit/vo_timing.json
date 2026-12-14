@@ -1,69 +1,75 @@
 {
   "source": {
-    "file": null,
-    "duration": 19.782999999999998,
-    "estimated": true
+    "file": "assets/vo.mp3",
+    "duration": 21.394,
+    "estimated": false
   },
   "phrases": [
     {
       "id": "p1",
-      "text": "Anak aku tulis karangan...",
+      "text": "Cuba teka apa ayat terakhir dalam karangan anak aku...",
       "start": 0.0,
-      "end": 1.667
+      "end": 3.295
     },
     {
       "id": "p2",
-      "text": "tajuk dia, “Keluarga Saya.”",
-      "start": 1.917,
-      "end": 3.583
+      "text": "Tajuk dia,",
+      "start": 3.725,
+      "end": 4.508
     },
     {
       "id": "p3",
-      "text": "Siap tampal gambar keluarga.",
-      "start": 4.033,
-      "end": 5.7
+      "text": "“Keluarga Saya.”",
+      "start": 4.704,
+      "end": 5.638
     },
     {
       "id": "p4",
-      "text": "Nama ibu, nama ayah...",
-      "start": 6.0,
-      "end": 7.667
+      "text": "Siap tampal gambar keluarga.",
+      "start": 5.972,
+      "end": 7.403
     },
     {
       "id": "p5",
-      "text": "satu-satu dia eja.",
-      "start": 7.817,
-      "end": 9.067
+      "text": "Nama ibu, nama ayah...",
+      "start": 7.753,
+      "end": 9.495
     },
     {
       "id": "p6",
-      "text": "Perlahan-lahan, tapi tak tertinggal seorang pun.",
-      "start": 9.417,
-      "end": 11.917
+      "text": "satu-satu dia eja,",
+      "start": 9.778,
+      "end": 10.985
     },
     {
       "id": "p7",
-      "text": "Dan ayat terakhir dia...",
-      "start": 12.367,
-      "end": 14.033
+      "text": "tak tertinggal seorang pun.",
+      "start": 11.198,
+      "end": 12.459
     },
     {
       "id": "p8",
-      "text": "“Saya sayang keluarga saya.”",
-      "start": 14.583,
-      "end": 16.25
+      "text": "Dan ayat terakhir dia...",
+      "start": 13.007,
+      "end": 14.628
     },
     {
       "id": "p9",
-      "text": "Penat kerja seharian...",
-      "start": 17.05,
-      "end": 18.3
+      "text": "“Saya sayang keluarga saya.”",
+      "start": 15.115,
+      "end": 16.785
     },
     {
       "id": "p10",
+      "text": "Penat kerja seharian...",
+      "start": 18.511,
+      "end": 19.847
+    },
+    {
+      "id": "p11",
       "text": "terus hilang.",
-      "start": 18.55,
-      "end": 19.383
+      "start": 20.358,
+      "end": 21.069
     }
   ]
 }
