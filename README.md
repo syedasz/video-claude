@@ -1,0 +1,38 @@
+# video-claude: Livelah cat ad (HyperFrames edit)
+
+Suntingan video iklan Livelah (dua kucing di kedai mamak) yang dibina sebagai komposisi [HyperFrames](https://hyperframes.heygen.com): HTML + GSAP, 1080×1920.
+
+- Transkrip, potongan, hook, grafik dan SFX: [`edit/transcript.md`](edit/transcript.md)
+- Senarai potongan (EDL) dalam bentuk mesin: [`edit/edl.json`](edit/edl.json)
+
+## Struktur
+
+```
+index.html            komposisi HyperFrames (DIJANA, jangan edit terus)
+assets/source.mp4     video asal dari WhatsApp
+assets/sfx/*.wav      kesan bunyi (disintesis, boleh tukar dengan SFX sebenar)
+tools/generate.py     SUMBER SEBENAR: potongan, overlay, kamera, SFX -> index.html
+tools/build_sfx.py    hasilkan semula fail SFX
+tools/preview.py      preview kasar 540x960 tanpa HyperFrames (Chrome + ffmpeg)
+tools/gsap-lite.js    pengganti GSAP kecil, hanya untuk preview.py bila CDN tak boleh dicapai
+```
+
+## Preview dengan HyperFrames (di komputer sendiri)
+
+```bash
+npx hyperframes preview          # buka studio preview dalam browser
+```
+
+Render final hanya bila preview dah lulus:
+
+```bash
+npx hyperframes render --output out/final.mp4
+```
+
+## Ubah suntingan
+
+1. Ubah `SEGMENTS`, `ov(...)`, `CAM_JS` atau `SFX` dalam `tools/generate.py`. Masa cerita ditulis dalam saat **sumber** dan ditukar melalui `o()`, jadi bila satu potongan diubah, cue selepasnya ikut beralih sendiri.
+2. `python3 tools/generate.py`
+3. `python3 tools/preview.py` → `out/preview.mp4`. Guna `--only 5.8,12.6` untuk keluarkan beberapa still sahaja.
+
+Nota: caption dalam video sumber sudah dibakar, jadi grafik diletakkan di bahagian atas. Video sumber hanya 360×640, jadi render 1080×1920 akan nampak agak lembut. Kalau ada fail resolusi lebih tinggi, ganti `assets/source.mp4` dengan fail itu.

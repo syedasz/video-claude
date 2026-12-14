@@ -1,0 +1,281 @@
+{
+  "composition": "livelah-edit",
+  "total": 31.08,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "id": "hook",
+      "src_in": 12.68,
+      "src_out": 14.55,
+      "out_start": 0.0,
+      "note": "COLD OPEN: 'dompet aku dah nazak' moved to the front"
+    },
+    {
+      "id": "a",
+      "src_in": 0.05,
+      "src_out": 4.7,
+      "out_start": 1.87,
+      "note": "'weh aku baru buat video ai' / '3 ketul kredit dah habis' / 'gilalah' (dead air 4.70-5.40 cut)"
+    },
+    {
+      "id": "b",
+      "src_in": 5.4,
+      "src_out": 12.68,
+      "out_start": 6.52,
+      "note": "'ha ha... kau buat video ke bela anak gajah' / 'laju betul duit kau habis' / 'kat flow tu satu video sampai 60 kredit'"
+    },
+    {
+      "id": "c",
+      "src_in": 15.4,
+      "src_out": 19.85,
+      "out_start": 13.8,
+      "note": "'patutlah kau order roti, kuah pun kau minta secara ansuran dengan mamak' (nazak line + pause 14.55-15.40 removed)"
+    },
+    {
+      "id": "d",
+      "src_in": 20.15,
+      "src_out": 24.8,
+      "out_start": 18.25,
+      "note": "'pakai livelah je lah' / 'RM39 sebulan dah boleh buat video ai unlimited' / 'bengong'"
+    },
+    {
+      "id": "e",
+      "src_in": 25.2,
+      "src_out": 30.05,
+      "out_start": 22.9,
+      "note": "'mamak, tambah roti telur 2' / 'aku dah jumpa livelah' / 'tak payah berlapar dah'"
+    },
+    {
+      "id": "end",
+      "src_in": 30.07,
+      "src_out": 33.4,
+      "out_start": 27.75,
+      "note": "End card trimmed from 7.0s to 3.3s"
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov-flash",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "id": "ov-hook",
+      "start": 0.04,
+      "end": 1.87
+    },
+    {
+      "id": "ov-rewind",
+      "start": 1.72,
+      "end": 2.06
+    },
+    {
+      "id": "ov-credit",
+      "start": 3.82,
+      "end": 6.48
+    },
+    {
+      "id": "ov-gila",
+      "start": 5.82,
+      "end": 6.51
+    },
+    {
+      "id": "ov-laugh",
+      "start": 6.57,
+      "end": 7.87
+    },
+    {
+      "id": "ov-gajah",
+      "start": 7.87,
+      "end": 9.57
+    },
+    {
+      "id": "ov-money",
+      "start": 9.62,
+      "end": 11.12
+    },
+    {
+      "id": "ov-stamp",
+      "start": 12.62,
+      "end": 13.78
+    },
+    {
+      "id": "ov-receipt",
+      "start": 16.8,
+      "end": 18.24
+    },
+    {
+      "id": "ov-logo",
+      "start": 18.35,
+      "end": 19.55
+    },
+    {
+      "id": "ov-price",
+      "start": 19.6,
+      "end": 21.08
+    },
+    {
+      "id": "ov-unlim",
+      "start": 21.1,
+      "end": 22.32
+    },
+    {
+      "id": "ov-bengong",
+      "start": 22.35,
+      "end": 22.89
+    },
+    {
+      "id": "ov-telur",
+      "start": 23.7,
+      "end": 24.9
+    },
+    {
+      "id": "ov-jumpa",
+      "start": 24.95,
+      "end": 26.15
+    },
+    {
+      "id": "ov-kenyang",
+      "start": 26.2,
+      "end": 27.74
+    },
+    {
+      "id": "ov-cta",
+      "start": 27.75,
+      "end": 31.07
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.0,
+      "file": "assets/sfx/boom.wav",
+      "volume": 0.9
+    },
+    {
+      "t": 1.7,
+      "file": "assets/sfx/rewind.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 1.84,
+      "file": "assets/sfx/whoosh.wav",
+      "volume": 0.55
+    },
+    {
+      "t": 4.37,
+      "file": "assets/sfx/blip.wav",
+      "volume": 0.45
+    },
+    {
+      "t": 4.77,
+      "file": "assets/sfx/blip.wav",
+      "volume": 0.45
+    },
+    {
+      "t": 5.17,
+      "file": "assets/sfx/buzz.wav",
+      "volume": 0.4
+    },
+    {
+      "t": 5.82,
+      "file": "assets/sfx/boom.wav",
+      "volume": 0.7
+    },
+    {
+      "t": 6.57,
+      "file": "assets/sfx/pop.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 6.69,
+      "file": "assets/sfx/pop.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 6.81,
+      "file": "assets/sfx/pop.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 7.87,
+      "file": "assets/sfx/trumpet.wav",
+      "volume": 0.35
+    },
+    {
+      "t": 9.62,
+      "file": "assets/sfx/whoosh.wav",
+      "volume": 0.55
+    },
+    {
+      "t": 9.67,
+      "file": "assets/sfx/kaching.wav",
+      "volume": 0.35
+    },
+    {
+      "t": 11.04,
+      "file": "assets/sfx/whoosh.wav",
+      "volume": 0.3
+    },
+    {
+      "t": 12.62,
+      "file": "assets/sfx/stamp.wav",
+      "volume": 0.85
+    },
+    {
+      "t": 16.8,
+      "file": "assets/sfx/printer.wav",
+      "volume": 0.45
+    },
+    {
+      "t": 18.35,
+      "file": "assets/sfx/sparkle.wav",
+      "volume": 0.55
+    },
+    {
+      "t": 19.6,
+      "file": "assets/sfx/kaching.wav",
+      "volume": 0.6
+    },
+    {
+      "t": 21.0,
+      "file": "assets/sfx/riser.wav",
+      "volume": 0.45
+    },
+    {
+      "t": 22.35,
+      "file": "assets/sfx/bonk.wav",
+      "volume": 0.75
+    },
+    {
+      "t": 23.7,
+      "file": "assets/sfx/ding.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 24.95,
+      "file": "assets/sfx/sparkle.wav",
+      "volume": 0.45
+    },
+    {
+      "t": 26.2,
+      "file": "assets/sfx/chime.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 27.75,
+      "file": "assets/sfx/whoosh.wav",
+      "volume": 0.5
+    },
+    {
+      "t": 28.6,
+      "file": "assets/sfx/click.wav",
+      "volume": 0.7
+    },
+    {
+      "t": 29.95,
+      "file": "assets/sfx/click.wav",
+      "volume": 0.7
+    }
+  ]
+}
