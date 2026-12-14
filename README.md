@@ -1,4 +1,11 @@
-# video-claude: Livelah cat ad (HyperFrames edit)
+# video-claude: HyperFrames video edits
+
+Projek dalam repo ini:
+
+- **Livelah cat ad**: fail di root repo, diterangkan di bawah.
+- **[Karangan "Keluarga Saya"](karangan-keluarga/)**: video anak menulis + voiceover ElevenLabs.
+
+## Livelah cat ad
 
 Suntingan video iklan Livelah (dua kucing di kedai mamak) yang dibina sebagai komposisi [HyperFrames](https://hyperframes.heygen.com): HTML + GSAP, 1080×1920.
 
@@ -13,7 +20,7 @@ assets/source.mp4     video asal dari WhatsApp
 assets/sfx/*.wav      kesan bunyi (disintesis, boleh tukar dengan SFX sebenar)
 tools/generate.py     SUMBER SEBENAR: potongan, overlay, kamera, SFX -> index.html
 tools/build_sfx.py    hasilkan semula fail SFX
-tools/preview.py      preview kasar 540x960 tanpa HyperFrames (Chrome + ffmpeg)
+tools/preview.py      preview kasar 540x960 tanpa HyperFrames (Chrome + ffmpeg); --root <folder> untuk projek lain
 tools/gsap-lite.js    pengganti GSAP kecil, hanya untuk preview.py bila CDN tak boleh dicapai
 ```
 

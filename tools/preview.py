@@ -23,11 +23,28 @@ import cv2
 import numpy as np
 from playwright.sync_api import sync_playwright
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(TOOLS, ".."))
 OUT = os.path.join(ROOT, "out")
 
 
+def build_audio_list(edl, path):
+    """Projects that list every audio clip in edl["audio"] (VO, music, SFX)."""
+    inputs, parts, mix = [], [], []
+    for j, a in enumerate(edl["audio"]):
+        inputs += ["-i", os.path.join(ROOT, a["file"])]
+        ms = int(round(a["t"] * 1000))
+        parts.append(f"[{j}:a]aformat=sample_rates=44100:channel_layouts=stereo,"
+                     f"volume={a['volume']},adelay={ms}|{ms},apad[f{j}]")
+        mix.append(f"[f{j}]")
+    parts.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=longest,alimiter=limit=0.95[aout]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(parts),
+                    "-map", "[aout]", "-t", str(edl["total"]), path], check=True)
+
+
 def build_audio(edl, path):
+    if "audio" in edl:
+        return build_audio_list(edl, path)
     src = os.path.join(ROOT, "assets", "source.mp4")
     inputs = ["-i", src]
     parts, labels = [], []
@@ -54,7 +71,7 @@ def base_video_reader(edl, w, h, fps):
     parts, labels = [], []
     for i, s in enumerate(edl["segments"]):
         parts.append(f"[0:v]trim={s['src_in']}:{s['src_out']},setpts=PTS-STARTPTS,"
-                     f"fps={fps},scale={w}:{h}:flags=lanczos,setsar=1[v{i}]")
+                     f"fps={fps},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},setsar=1[v{i}]")
         labels.append(f"[v{i}]")
     parts.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[vout]")
     cmd = ["ffmpeg", "-v", "error", "-i", src, "-filter_complex", ";".join(parts), "-map", "[vout]",
@@ -87,7 +104,12 @@ def main():
     ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--scale", type=float, default=0.5)
     ap.add_argument("--only", type=str, default="", help="comma list of times: dump stills instead of a video")
+    ap.add_argument("--root", type=str, default="", help="project folder (default: repo root)")
     args = ap.parse_args()
+    global ROOT, OUT
+    if args.root:
+        ROOT = os.path.abspath(args.root)
+        OUT = os.path.join(ROOT, "out")
 
     edl = json.load(open(os.path.join(ROOT, "edit", "edl.json")))
     W, H = int(edl["width"] * args.scale), int(edl["height"] * args.scale)
@@ -95,7 +117,7 @@ def main():
     n_frames = int(round(edl["total"] * fps))
     os.makedirs(OUT, exist_ok=True)
 
-    gsap_lite = open(os.path.join(ROOT, "tools", "gsap-lite.js")).read()
+    gsap_lite = open(os.path.join(TOOLS, "gsap-lite.js")).read()
 
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path="/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None,
@@ -121,6 +143,8 @@ def main():
                 M[0, 2] += cam["x"] * args.scale
                 M[1, 2] += cam["y"] * args.scale
                 frame = cv2.warpAffine(frame, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+            if ov.ndim == 2 or ov.shape[2] == 3:  # fully opaque frame: PNG saved without alpha
+                ov = cv2.cvtColor(ov, cv2.COLOR_GRAY2BGRA if ov.ndim == 2 else cv2.COLOR_BGR2BGRA)
             if ov.shape[:2] != (H, W):
                 ov = cv2.resize(ov, (W, H), interpolation=cv2.INTER_AREA)
             a = ov[:, :, 3:4].astype(np.uint16)
@@ -132,11 +156,14 @@ def main():
 
         if args.only:
             wanted = sorted(int(round(float(x) * fps)) for x in args.only.split(","))
-            i = 0
+            i, last = 0, None
             while wanted:
                 buf = reader.stdout.read(fsize)
                 if len(buf) < fsize:
-                    break
+                    if last is None or i > n_frames:
+                        break
+                    buf = last  # past the footage: hold the last frame
+                last = buf
                 if i == wanted[0]:
                     frame = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
                     cam, ov = overlay_at(i / fps)

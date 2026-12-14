@@ -1,0 +1,156 @@
+{
+  "composition": "karangan-keluarga",
+  "total": 21.083,
+  "width": 1080,
+  "height": 1920,
+  "cut_to_still": 12.617,
+  "vo_estimated": true,
+  "segments": [
+    {
+      "id": "a",
+      "src_in": 0.0,
+      "src_out": 4.2,
+      "out_start": 0.0
+    },
+    {
+      "id": "b",
+      "src_in": 5.383,
+      "src_out": 13.8,
+      "out_start": 4.2
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov-hook",
+      "start": 0.0,
+      "end": 4.333
+    },
+    {
+      "id": "ov-title",
+      "start": 2.217,
+      "end": 4.333
+    },
+    {
+      "id": "ov-polaroid",
+      "start": 4.333,
+      "end": 9.567
+    },
+    {
+      "id": "ov-names",
+      "start": 6.3,
+      "end": 9.567
+    },
+    {
+      "id": "ov-family",
+      "start": 9.717,
+      "end": 12.617
+    },
+    {
+      "id": "ov-still",
+      "start": 12.617,
+      "end": 21.083
+    },
+    {
+      "id": "ov-quote",
+      "start": 14.883,
+      "end": 21.083
+    },
+    {
+      "id": "ov-fade",
+      "start": 20.383,
+      "end": 21.083
+    },
+    {
+      "id": "cap-p1",
+      "start": 0.25,
+      "end": 2.167
+    },
+    {
+      "id": "cap-p2",
+      "start": 2.167,
+      "end": 4.283
+    },
+    {
+      "id": "cap-p3",
+      "start": 4.283,
+      "end": 6.25
+    },
+    {
+      "id": "cap-p4",
+      "start": 6.25,
+      "end": 8.067
+    },
+    {
+      "id": "cap-p5",
+      "start": 8.067,
+      "end": 9.667
+    },
+    {
+      "id": "cap-p6",
+      "start": 9.667,
+      "end": 12.617
+    },
+    {
+      "id": "cap-p7",
+      "start": 12.617,
+      "end": 14.833
+    },
+    {
+      "id": "cap-p9",
+      "start": 17.3,
+      "end": 18.8
+    },
+    {
+      "id": "cap-p10",
+      "start": 18.8,
+      "end": 20.383
+    }
+  ],
+  "audio": [
+    {
+      "file": "assets/music_bed.wav",
+      "t": 0.0,
+      "volume": 0.22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "t": 2.217,
+      "volume": 0.45
+    },
+    {
+      "file": "assets/sfx/shutter.wav",
+      "t": 4.333,
+      "volume": 0.7
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "t": 6.45,
+      "volume": 0.4
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "t": 7.217,
+      "volume": 0.4
+    },
+    {
+      "file": "assets/sfx/sparkle.wav",
+      "t": 9.817,
+      "volume": 0.3
+    },
+    {
+      "file": "assets/sfx/whoosh.wav",
+      "t": 12.367,
+      "volume": 0.45
+    },
+    {
+      "file": "assets/sfx/sparkle.wav",
+      "t": 14.883,
+      "volume": 0.4
+    },
+    {
+      "file": "assets/sfx/chime.wav",
+      "t": 16.45,
+      "volume": 0.35
+    }
+  ]
+}
