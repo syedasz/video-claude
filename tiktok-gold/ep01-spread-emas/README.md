@@ -22,11 +22,10 @@ atau jana semula dengan tetapan 9:16 / 10s.
 
 ## Fail video
 
-Fail `.mp4` / `.mp3` belum ada dalam repo. Muat turun dari ElevenLabs dan letak di:
+- `assets/scene1.mp4`, `scene2.mp4`, `scene3.mp4`: klip asal ElevenLabs (16:9, 720p, 5s)
+- `out/ep01_spread_emas_9x16.mp4`: video akhir 1080×1920, 30 saat, teks atas skrin,
+  **tanpa voice-over** (trek audio senyap). Tambah VO dalam CapCut, 10 saat setiap babak.
+- `tools/build.sh`: bina semula video akhir (ffmpeg + font Inter). Setiap klip
+  diperlahankan 2× dengan frame blending, crop 9:16 dengan pan perlahan.
 
-```
-tiktok-gold/ep01-spread-emas/assets/scene1.mp4
-tiktok-gold/ep01-spread-emas/assets/scene2.mp4
-tiktok-gold/ep01-spread-emas/assets/scene3.mp4
-tiktok-gold/ep01-spread-emas/assets/vo.mp3
-```
+Voice-over (2 take, Adli Halim) ada dalam flow ElevenLabs, belum dimuat turun.
