@@ -23,9 +23,10 @@ atau jana semula dengan tetapan 9:16 / 10s.
 ## Fail video
 
 - `assets/scene1.mp4`, `scene2.mp4`, `scene3.mp4`: klip asal ElevenLabs (16:9, 720p, 5s)
-- `out/ep01_spread_emas_9x16.mp4`: video akhir 1080×1920, 30 saat, teks atas skrin,
-  **tanpa voice-over** (trek audio senyap). Tambah VO dalam CapCut, 10 saat setiap babak.
-- `tools/build.sh`: bina semula video akhir (ffmpeg + font Inter). Setiap klip
-  diperlahankan 2× dengan frame blending, crop 9:16 dengan pan perlahan.
+- `assets/vo.mp3`: voice-over take 3 (Adli Halim, eleven_v4), 29.5s
+- `out/ep01_spread_emas_9x16.mp4`: video akhir 1080×1920, 30 saat, teks atas skrin + VO
+- `tools/build.sh`: bina semula video akhir (ffmpeg + font Inter)
 
-Voice-over (2 take, Adli Halim) ada dalam flow ElevenLabs, belum dimuat turun.
+Potongan babak diselaraskan dengan VO: 0–8.3s / 8.3–17.3s / 17.3–30s.
+Senyap awal VO (~3s) dibuang (`VO_SHIFT=2.8`). Setiap klip 5s diperlahankan
+dengan frame blending supaya cukup panjang, dan di-crop ke 9:16 dengan pan perlahan.
