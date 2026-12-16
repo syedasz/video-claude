@@ -11,7 +11,7 @@ Iklan 9:16 SmartRoda, 1080×1920, 17 saat. Dibina daripada tiga klip AI (pemandu
 index.html              komposisi HyperFrames (GSAP, 1080x1920, 17 s)
 assets/video/*.mp4      klip sumber 360x640 (audio dibuang; audio ada dalam bed.mp3)
 assets/audio/bed.mp3    muzik + ambien asal dari ketiga-tiga klip (chime notifikasi & hit logo dikekalkan)
-assets/audio/vo.mp3     VO ElevenLabs (BELUM ADA: letak take pilihan di sini)
+assets/audio/vo.mp3     VO ElevenLabs, take 1 (Zain, eleven_v4)
 assets/sfx/*.mp3        boom, tick, whoosh, ding, pop, riser (disintesis)
 tools/render.py         render tempatan frame-demi-frame (Chrome + ffmpeg) bila `npx hyperframes render` tak boleh guna
 tools/preview-runtime.js pemain preview ringan untuk artifact / browser biasa
@@ -31,6 +31,6 @@ npx hyperframes render --output out/final.mp4
 python3 tools/render.py --gsap /path/ke/gsap.min.js --out out/final.mp4
 ```
 
-`render.py` akan naikkan volume `bed.mp3` ke 0.9 kalau `vo.mp3` tiada. Dengan VO, bed kekal 0.55.
+`render.py` akan naikkan volume `bed.mp3` ke 0.9 kalau `vo.mp3` tiada. Dengan VO, bed kekal 0.3 (~10 dB di bawah suara).
 
 Nota: elemen yang dianimasi dengan GSAP (`.chip`, `.wipe`) tak boleh ada `transform` dalam CSS, sebab GSAP akan gabungkan dan kedudukan lari.
