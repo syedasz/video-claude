@@ -4,6 +4,7 @@ Projek dalam repo ini:
 
 - **Livelah cat ad**: fail di root repo, diterangkan di bawah.
 - **[Karangan "Keluarga Saya"](karangan-keluarga/)**: video anak menulis + voiceover ElevenLabs.
+- **[SmartRoda reel](smartroda/)**: iklan app SmartRoda 17 s, hook + ciri app + logo, disegerakkan dengan VO ElevenLabs.
 
 ## Livelah cat ad
 
