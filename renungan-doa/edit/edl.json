@@ -1,0 +1,111 @@
+{
+  "composition": "renungan-doa",
+  "total": 13.55,
+  "width": 1080,
+  "height": 1920,
+  "vo_offset": 0.2,
+  "end_still": 9.5,
+  "phrases": {
+    "p1": [
+      0.25,
+      1.96
+    ],
+    "p2": [
+      2.45,
+      3.67
+    ],
+    "p3": [
+      4.17,
+      4.84
+    ],
+    "p4": [
+      5.24,
+      6.12
+    ],
+    "p5": [
+      6.56,
+      7.49
+    ],
+    "p6": [
+      7.73,
+      8.48
+    ],
+    "p7": [
+      8.92,
+      9.84
+    ],
+    "p8": [
+      10.25,
+      11.15
+    ]
+  },
+  "overlays": [
+    {
+      "id": "ov-open",
+      "start": 0.0,
+      "end": 0.9
+    },
+    {
+      "id": "ov-tag",
+      "start": 0.3,
+      "end": 3.6
+    },
+    {
+      "id": "ov-dawn",
+      "start": 7.9,
+      "end": 13.55
+    },
+    {
+      "id": "ov-still",
+      "start": 9.5,
+      "end": 13.55
+    },
+    {
+      "id": "ov-endcard",
+      "start": 11.3,
+      "end": 13.55
+    },
+    {
+      "id": "ov-fade",
+      "start": 12.95,
+      "end": 13.55
+    },
+    {
+      "id": "cap-1",
+      "start": 0.15,
+      "end": 4.02
+    },
+    {
+      "id": "cap-2",
+      "start": 4.07,
+      "end": 6.41
+    },
+    {
+      "id": "cap-3",
+      "start": 6.46,
+      "end": 8.77
+    },
+    {
+      "id": "cap-4",
+      "start": 8.82,
+      "end": 11.3
+    }
+  ],
+  "audio": [
+    {
+      "file": "assets/vo.mp3",
+      "t": 0.2,
+      "volume": 1.0
+    },
+    {
+      "file": "assets/ambience.wav",
+      "t": 0.0,
+      "volume": 0.55
+    },
+    {
+      "file": "assets/pad.wav",
+      "t": 0.0,
+      "volume": 0.35
+    }
+  ]
+}

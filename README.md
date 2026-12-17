@@ -4,6 +4,7 @@ Projek dalam repo ini:
 
 - **Livelah cat ad**: fail di root repo, diterangkan di bawah.
 - **[Karangan "Keluarga Saya"](karangan-keluarga/)**: video anak menulis + voiceover ElevenLabs.
+- **[Renungan "Kembalilah kepada-Nya"](renungan-doa/)**: klip AI sujud, Quran, doa + voiceover ElevenLabs (suara Imran).
 
 ## Livelah cat ad
 
