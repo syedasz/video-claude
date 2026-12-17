@@ -1,0 +1,75 @@
+{
+  "total": 52.09,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Hari ini Jumaat",
+      "start": 0.0,
+      "end": 8.09,
+      "vo": [
+        0.0,
+        7.14
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Mandi Sunat &amp; Berwangi",
+      "start": 8.09,
+      "end": 16.09,
+      "vo": [
+        7.5,
+        11.55
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Baca Surah <span style=\"white-space:nowrap\">Al-Kahfi</span>",
+      "start": 16.09,
+      "end": 24.09,
+      "vo": [
+        11.94,
+        14.16
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Perbanyak Selawat",
+      "start": 24.09,
+      "end": 32.09,
+      "vo": [
+        14.5,
+        18.58
+      ]
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Solat Jumaat",
+      "start": 32.09,
+      "end": 40.09,
+      "vo": [
+        18.93,
+        22.65
+      ]
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Doa Akhir Petang",
+      "start": 40.09,
+      "end": 48.09,
+      "vo": [
+        22.94,
+        25.81
+      ]
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Jumaat Penuh Berkat",
+      "start": 48.09,
+      "end": 52.09,
+      "vo": [
+        26.07,
+        28.76
+      ]
+    }
+  ]
+}

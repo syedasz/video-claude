@@ -1,0 +1,17 @@
+{
+  "id": "jumaat-18dis",
+  "title": "Peringatan Jumaat 18 Dis 2026 (8 Rejab 1448H)",
+  "kicker": "Peringatan Jumaat",
+  "scene_len": 8.0,
+  "xfade": 0.5,
+  "vo_file": "assets/vo_raw.mp3",
+  "scenes": [
+    {"img": "assets/img/1.jpg", "title": "Hari ini Jumaat", "sub": "Hari yang paling mulia", "vo": [0.0, 7.14], "origin": "68% 62%", "scale": [1.0, 1.08], "x": [0, -15]},
+    {"img": "assets/img/2.jpg", "badge": "1", "title": "Mandi Sunat &amp; Berwangi", "sub": "Pakai pakaian yang terbaik", "vo": [7.5, 11.55], "origin": "70% 58%"},
+    {"img": "assets/img/3.jpg", "badge": "2", "title": "Baca Surah <span style=\"white-space:nowrap\">Al-Kahfi</span>", "sub": "Luangkan masa walau sedikit", "vo": [11.94, 14.16], "origin": "62% 82%"},
+    {"img": "assets/img/4.jpg", "badge": "3", "title": "Perbanyak Selawat", "sub": "Ke atas Nabi Muhammad SAW", "vo": [14.5, 18.58], "origin": "62% 80%"},
+    {"img": "assets/img/5.jpg", "badge": "4", "title": "Solat Jumaat", "sub": "Segerakan ke masjid", "vo": [18.93, 22.65], "origin": "45% 70%"},
+    {"img": "assets/img/6.jpg", "badge": "5", "title": "Doa Akhir Petang", "sub": "Perbanyakkan doa sebelum Maghrib", "vo": [22.94, 25.81], "origin": "58% 78%"}
+  ],
+  "outro": {"img": "assets/img/6.jpg", "title": "Jumaat Penuh Berkat", "sub": "Semoga Allah terima amalan kita", "cta": "Follow untuk peringatan harian", "vo": [26.07, 28.76], "len": 4.0, "origin": "58% 70%", "scale": [1.1, 1.0], "x": [0, 0]}
+}

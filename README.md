@@ -6,6 +6,8 @@ Projek dalam repo ini:
 - **[Karangan "Keluarga Saya"](karangan-keluarga/)**: video anak menulis + voiceover ElevenLabs.
 - **[Renungan "Kembalilah kepada-Nya"](renungan-doa/)**: klip AI sujud, Quran, doa + voiceover ElevenLabs (suara Imran).
 - **[Amalan Rejab, Syaaban & Ramadan](amalan-rejab/)**: 5 ilustrasi dengan motion, doa Rejab + 5 amalan, voiceover ElevenLabs (suara Imran).
+- **[Peringatan Jumaat 18 Dis](jumaat-18dis/)**: 6 ilustrasi, 5 amalan Jumaat, 52s.
+- **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
 
