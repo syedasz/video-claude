@@ -1,0 +1,98 @@
+{
+  "composition": "amalan-rejab",
+  "total": 31.19,
+  "vo": [
+    {
+      "id": "intro",
+      "media_in": 0.0,
+      "media_out": 11.7,
+      "at": 0.3
+    },
+    {
+      "id": "lima",
+      "media_in": 11.85,
+      "media_out": 13.9,
+      "at": 12.1
+    },
+    {
+      "id": "a1",
+      "media_in": 14.05,
+      "media_out": 15.1,
+      "at": 14.45
+    },
+    {
+      "id": "a2",
+      "media_in": 15.15,
+      "media_out": 16.25,
+      "at": 16.95
+    },
+    {
+      "id": "a3",
+      "media_in": 16.3,
+      "media_out": 17.62,
+      "at": 19.45
+    },
+    {
+      "id": "a4",
+      "media_in": 17.64,
+      "media_out": 18.97,
+      "at": 21.95
+    },
+    {
+      "id": "a5",
+      "media_in": 18.98,
+      "media_out": 20.15,
+      "at": 24.45
+    },
+    {
+      "id": "outro",
+      "media_in": 20.2,
+      "media_out": 23.64,
+      "at": 26.85
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-intro",
+      "image": "puasa",
+      "start": 0.0,
+      "end": 14.2
+    },
+    {
+      "id": "s-puasa",
+      "image": "puasa",
+      "start": 14.2,
+      "end": 16.7
+    },
+    {
+      "id": "s-solat",
+      "image": "solat",
+      "start": 16.7,
+      "end": 19.2
+    },
+    {
+      "id": "s-quran",
+      "image": "quran",
+      "start": 19.2,
+      "end": 21.7
+    },
+    {
+      "id": "s-zikir",
+      "image": "zikir",
+      "start": 21.7,
+      "end": 24.2
+    },
+    {
+      "id": "s-sedekah",
+      "image": "sedekah",
+      "start": 24.2,
+      "end": 26.7
+    },
+    {
+      "id": "s-outro",
+      "image": "puasa",
+      "start": 26.7,
+      "end": 31.19
+    }
+  ]
+}

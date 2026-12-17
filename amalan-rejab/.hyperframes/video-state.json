@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "historyId": "2e9e7b77-e594-435e-bea0-72fc863e7dc4",
+  "currentRevision": "e241bab1-4b77-4a41-8133-d85a06c7cd54",
+  "pendingChanges": false,
+  "files": {
+    "assets/chime.wav": {
+      "hash": "2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/2c/2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820"
+    },
+    "assets/fonts/amiri-700.woff2": {
+      "hash": "c775d9f8c3a7cf0d0c2bb5246dd699e8c09bf6f8758e1be0b98939331b18bcce",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/c7/c775d9f8c3a7cf0d0c2bb5246dd699e8c09bf6f8758e1be0b98939331b18bcce"
+    },
+    "assets/img/puasa.jpg": {
+      "hash": "a76c56005d261a90f2ec51de0a0c94740edf8397ffbfe40a722fe88d4d36b4c7",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/a7/a76c56005d261a90f2ec51de0a0c94740edf8397ffbfe40a722fe88d4d36b4c7"
+    },
+    "assets/img/quran.jpg": {
+      "hash": "0ffb0201849e88ed5baf074b9644b815229034bc83c6f23e34fa954732a91a51",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/0f/0ffb0201849e88ed5baf074b9644b815229034bc83c6f23e34fa954732a91a51"
+    },
+    "assets/img/sedekah.jpg": {
+      "hash": "11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/11/11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31"
+    },
+    "assets/img/solat.jpg": {
+      "hash": "7550a917793120b1b19e0758f5969e2f3c472c43588bba9434931635fdd90e70",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/75/7550a917793120b1b19e0758f5969e2f3c472c43588bba9434931635fdd90e70"
+    },
+    "assets/img/zikir.jpg": {
+      "hash": "f42d854d64fc90be4b22525d33f0387c162f9bba0a7670b7876948928949fb99",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/f4/f42d854d64fc90be4b22525d33f0387c162f9bba0a7670b7876948928949fb99"
+    },
+    "assets/vo_raw.mp3": {
+      "hash": "879a7ef1d785bcd79ad39e5ab994aa9c524403a4bc7da6fc30f0010335d8ec62",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/87/879a7ef1d785bcd79ad39e5ab994aa9c524403a4bc7da6fc30f0010335d8ec62"
+    },
+    "edit/edl.json": {
+      "hash": "75efc12b4b5639f5972adeef4eb3028fc08dd35a2a499fbd23d0facf8a5eee2a",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/75/75efc12b4b5639f5972adeef4eb3028fc08dd35a2a499fbd23d0facf8a5eee2a"
+    },
+    "index.html": {
+      "hash": "90d131f53c05a998f56e23bc1ef1869aa850537f49d65d2c031c4cd577f1b759",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/90/90d131f53c05a998f56e23bc1ef1869aa850537f49d65d2c031c4cd577f1b759"
+    },
+    "tools/build_audio.py": {
+      "hash": "894971758e4773ced8ab571c8dcf36ab0a7489bbf8015031eed4b891dbf0bc96",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/89/894971758e4773ced8ab571c8dcf36ab0a7489bbf8015031eed4b891dbf0bc96"
+    },
+    "tools/generate.py": {
+      "hash": "eaa9bc8357009633ba03f47d59b8c23b868045201e6ca2c54a700633b03739e5",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/ea/eaa9bc8357009633ba03f47d59b8c23b868045201e6ca2c54a700633b03739e5"
+    },
+    "assets/pad.wav": {
+      "hash": "8d7da4129a33a0adcbee782d801ae6511c7121a46ee31c32f41fca0e5ce76940",
+      "content": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/8d/8d7da4129a33a0adcbee782d801ae6511c7121a46ee31c32f41fca0e5ce76940"
+    }
+  },
+  "revisions": {
+    "e241bab1-4b77-4a41-8133-d85a06c7cd54": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797520935313,
+      "endedAt": 1797520935317,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/5e/5e1a2354b524e8b7dc712f3317eeab36f729ba6302893e2d4c397588ada69248",
+          "after": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/90/90d131f53c05a998f56e23bc1ef1869aa850537f49d65d2c031c4cd577f1b759"
+        },
+        "tools/generate.py": {
+          "before": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/ed/eda99bb693e3b99034ad5f14169b7e9893b5ad2911b7946c00f452edb4f25f46",
+          "after": "/root/.cache/hyperframes/history/2e9e7b77-e594-435e-bea0-72fc863e7dc4/blobs/ea/eaa9bc8357009633ba03f47d59b8c23b868045201e6ca2c54a700633b03739e5"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "57be4341-729d-4ec1-a74b-83220a4933fb",
+      "completedAt": 1797521061581,
+      "output": "/home/claude/video-claude/amalan-rejab/out/final.mp4",
+      "status": "completed",
+      "revision": "e241bab1-4b77-4a41-8133-d85a06c7cd54"
+    },
+    "retainedRevisions": [
+      "e241bab1-4b77-4a41-8133-d85a06c7cd54"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
