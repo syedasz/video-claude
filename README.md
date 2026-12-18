@@ -9,7 +9,7 @@ Projek dalam repo ini:
 - **[Peringatan Jumaat 18 Dis](jumaat-18dis/)**: 6 ilustrasi, 5 amalan Jumaat, 52s.
 - **[Cara Buat Video AI 18 Dis](cara-video-ai-18dis/)**: @aijanaincome, gambar Gemini + klip Claude Motion + VO ElevenLabs, 3 babak, 30s.
 - **[Doa Rejab 19 Dis](doa-rejab-19dis/)**: 5 ilustrasi, doa Rejab (Arab, rumi, maksud), 30s.
-- **[Beg Kuning Buku Rejab 20 Dis](buku-rejab-20dis/)**: buku Rejab, Syaaban & Ramadan + kartun 5 amalan, 50s.
+- **[Panduan Buku Rejab 20 Dis](buku-rejab-20dis/)**: buku Rejab, Syaaban & Ramadan + kartun 5 amalan, 47s (tanpa beg kuning).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
