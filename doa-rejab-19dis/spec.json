@@ -1,0 +1,16 @@
+{
+  "id": "doa-rejab-19dis",
+  "title": "Doa Rejab 19 Dis 2026 (9 Rejab 1448H)",
+  "kicker": "Rejab 1448H",
+  "scene_len": 6.0,
+  "xfade": 0.5,
+  "vo_file": "assets/vo_raw.mp3",
+  "extra_css": "@font-face { font-family: 'Amiri'; font-weight: 700; src: url('assets/fonts/amiri-700.woff2') format('woff2'); } .ar { display: block; font-family: 'Amiri', serif; font-weight: 700; font-size: 70px; line-height: 1.75; direction: rtl; } .rumi { display: block; font-size: 64px; line-height: 1.25; font-style: italic; font-weight: 700; } .mean { font-size: 44px; line-height: 1.45; }",
+  "scenes": [
+    {"img": "assets/img/1.jpg", "title": "Dah amalkan doa ini?", "sub": "Hari ini 9 Rejab", "vo": [0.0, 3.44], "len": 5.5, "origin": "50% 62%", "scale": [1.0, 1.08], "x": [0, 0]},
+    {"img": "assets/img/2.jpg", "title": "<span class=\"ar\">اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَشَعْبَانَ<br>وَبَلِّغْنَا رَمَضَانَ</span>", "sub": "Doa sepanjang Rejab &amp; Syaaban", "vo": [3.86, 7.04], "len": 6.5, "origin": "42% 72%", "card_top": 240},
+    {"img": "assets/img/3.jpg", "title": "<span class=\"rumi\">Allahumma barik lana fi Rajaba wa Sya'bana wa ballighna Ramadhan</span>", "sub": "Bacalah dengan penuh pengharapan", "vo": [7.47, 9.42], "len": 6.0, "origin": "45% 75%", "card_top": 260},
+    {"img": "assets/img/4.jpg", "title": "Maksudnya", "sub": "<span class=\"mean\">&#8220;Ya Allah, berkatilah kami dalam bulan Rejab dan Syaaban, dan sampaikanlah kami ke bulan Ramadan.&#8221;</span>", "vo": [9.75, 16.77], "len": 7.5, "origin": "45% 72%", "card_top": 260}
+  ],
+  "outro": {"img": "assets/img/5.jpg", "title": "Amalkan setiap hari", "sub": "Semoga kita sampai ke Ramadan", "cta": "Follow untuk peringatan harian", "vo": [17.17, 20.61], "len": 4.5, "origin": "40% 70%", "scale": [1.12, 1.0], "x": [0, 0]}
+}

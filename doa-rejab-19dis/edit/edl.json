@@ -1,0 +1,55 @@
+{
+  "total": 30.47,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Dah amalkan doa ini?",
+      "start": 0.0,
+      "end": 5.5,
+      "vo": [
+        0.0,
+        3.44
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "<span class=\"ar\">اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَشَعْبَانَ<br>وَبَلِّغْنَا رَمَضَانَ</span>",
+      "start": 5.5,
+      "end": 12.0,
+      "vo": [
+        3.86,
+        7.04
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "<span class=\"rumi\">Allahumma barik lana fi Rajaba wa Sya'bana wa ballighna Ramadhan</span>",
+      "start": 12.0,
+      "end": 18.0,
+      "vo": [
+        7.47,
+        9.42
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Maksudnya",
+      "start": 18.0,
+      "end": 25.97,
+      "vo": [
+        9.75,
+        16.77
+      ]
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Amalkan setiap hari",
+      "start": 25.97,
+      "end": 30.47,
+      "vo": [
+        17.17,
+        20.61
+      ]
+    }
+  ]
+}
