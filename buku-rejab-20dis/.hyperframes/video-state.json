@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "historyId": "e12464a9-ca65-4adf-b19b-6ac45804a6be",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/chime.wav": {
+      "hash": "2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/2c/2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820"
+    },
+    "assets/img/1.jpg": {
+      "hash": "db80639b33aae5dd56d2cf543e39e3024708ccf3cac3b7384e21d7312126a525",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/db/db80639b33aae5dd56d2cf543e39e3024708ccf3cac3b7384e21d7312126a525"
+    },
+    "assets/img/2.jpg": {
+      "hash": "1c59e8327388624d739069549b62312cac42d914db6f1517c3a4072828c7f350",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/1c/1c59e8327388624d739069549b62312cac42d914db6f1517c3a4072828c7f350"
+    },
+    "assets/img/3.jpg": {
+      "hash": "a0cfc4009ea2d0ddf16d707708f37bfbc0c0a0af917a39a8e995347b13c7ac51",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/a0/a0cfc4009ea2d0ddf16d707708f37bfbc0c0a0af917a39a8e995347b13c7ac51"
+    },
+    "assets/img/4.jpg": {
+      "hash": "589b3fc66314b40396720730981b79697046f366ee456f8c1753eee9fe3bda01",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/58/589b3fc66314b40396720730981b79697046f366ee456f8c1753eee9fe3bda01"
+    },
+    "assets/img/5.jpg": {
+      "hash": "3fdcab7b33785be3f1b333e936545b09e5398212a1877c9b569fac546bee68ea",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/3f/3fdcab7b33785be3f1b333e936545b09e5398212a1877c9b569fac546bee68ea"
+    },
+    "assets/img/6.jpg": {
+      "hash": "033984c4b44f18c611ea98133a8e980c66205969169afd4ba07053b55a5fdfa7",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/03/033984c4b44f18c611ea98133a8e980c66205969169afd4ba07053b55a5fdfa7"
+    },
+    "assets/img/7.jpg": {
+      "hash": "013d6ec1d35888a024f466149d9555b8bf31516c0832dbddbc050a573375824a",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/01/013d6ec1d35888a024f466149d9555b8bf31516c0832dbddbc050a573375824a"
+    },
+    "assets/vo_raw.mp3": {
+      "hash": "a615786dc71cdc30bfe93ea59be6380559dde24ca7482ae65907ce4290a6b6f3",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/a6/a615786dc71cdc30bfe93ea59be6380559dde24ca7482ae65907ce4290a6b6f3"
+    },
+    "edit/edl.json": {
+      "hash": "657b2f46d4b3f401287840858366f94cd3ea65fab9e3e8594ee762bda6100c41",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/65/657b2f46d4b3f401287840858366f94cd3ea65fab9e3e8594ee762bda6100c41"
+    },
+    "index.html": {
+      "hash": "da3a1b055952b691c052313aca6226091e113a39c52b8e9c32ae3d0ab1b17b1d",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/da/da3a1b055952b691c052313aca6226091e113a39c52b8e9c32ae3d0ab1b17b1d"
+    },
+    "spec.json": {
+      "hash": "4d16bd19562d9f09a5018140614ef1ff43329626c0e1405c77c0fb027dd087e6",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/4d/4d16bd19562d9f09a5018140614ef1ff43329626c0e1405c77c0fb027dd087e6"
+    },
+    "assets/pad.wav": {
+      "hash": "236f38b19ad58f0cb45a8e3116064bd598456c0062d87d936350f831bc29cb5b",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/23/236f38b19ad58f0cb45a8e3116064bd598456c0062d87d936350f831bc29cb5b"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c46793e3-0ce1-4d86-b696-0b7b0c1badfa",
+      "completedAt": 1797607844436,
+      "output": "/home/claude/video-claude/buku-rejab-20dis/out/final.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

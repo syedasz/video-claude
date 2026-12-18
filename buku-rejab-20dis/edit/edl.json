@@ -1,0 +1,75 @@
+{
+  "total": 49.58,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Dah Tahu 5 Amalan Rejab?",
+      "start": 0.0,
+      "end": 10.43,
+      "vo": [
+        0.0,
+        9.48
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Rejab, Syaaban &amp; Ramadan",
+      "start": 10.43,
+      "end": 18.66,
+      "vo": [
+        9.9,
+        17.18
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Sejarah &amp; Keutamaan Rejab",
+      "start": 18.66,
+      "end": 25.12,
+      "vo": [
+        17.5,
+        23.01
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Hadis Sahih, Bukan Palsu",
+      "start": 25.12,
+      "end": 32.06,
+      "vo": [
+        23.37,
+        29.36
+      ]
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Kisah Israk Mikraj",
+      "start": 32.06,
+      "end": 37.06,
+      "vo": [
+        29.69,
+        32.4
+      ]
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Hikmah Ramadan",
+      "start": 37.06,
+      "end": 43.01,
+      "vo": [
+        32.68,
+        37.68
+      ]
+    },
+    {
+      "img": "assets/img/7.jpg",
+      "title": "Tekan Beg Kuning",
+      "start": 43.01,
+      "end": 49.58,
+      "vo": [
+        38.0,
+        43.62
+      ]
+    }
+  ]
+}
