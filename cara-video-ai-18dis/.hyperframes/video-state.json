@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "historyId": "1abd705c-6303-4393-9a36-72e20f27d3f8",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/img/1.jpg": {
+      "hash": "1b6b9ba223ac57bd23f3f8a8b0a5ed69b42ce6c15ec68f213dc293a789e2343a",
+      "content": "/root/.cache/hyperframes/history/1abd705c-6303-4393-9a36-72e20f27d3f8/blobs/1b/1b6b9ba223ac57bd23f3f8a8b0a5ed69b42ce6c15ec68f213dc293a789e2343a"
+    },
+    "assets/img/2.jpg": {
+      "hash": "fdf17780715911b46d1435a69dd3e5b263b5e7eb4542b6aa4b37b2c6bfb87ff5",
+      "content": "/root/.cache/hyperframes/history/1abd705c-6303-4393-9a36-72e20f27d3f8/blobs/fd/fdf17780715911b46d1435a69dd3e5b263b5e7eb4542b6aa4b37b2c6bfb87ff5"
+    },
+    "index.html": {
+      "hash": "5c5bdd12b26e41c546fed922130b8f7efd183196c00291aea9b503ca28a9f2e9",
+      "content": "/root/.cache/hyperframes/history/1abd705c-6303-4393-9a36-72e20f27d3f8/blobs/5c/5c5bdd12b26e41c546fed922130b8f7efd183196c00291aea9b503ca28a9f2e9"
+    },
+    "assets/clip/scene2-motion.mp4": {
+      "hash": "b62e055d53255168517df5b8d303347fbde94a5ef968084762c246fc279423a0",
+      "content": "/root/.cache/hyperframes/history/1abd705c-6303-4393-9a36-72e20f27d3f8/blobs/b6/b62e055d53255168517df5b8d303347fbde94a5ef968084762c246fc279423a0"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "31e25fd9-c083-44b3-b383-8d3bd9d5d682",
+      "completedAt": 1797584348967,
+      "output": "/home/claude/video-claude/cara-video-ai-18dis/out/s13.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
