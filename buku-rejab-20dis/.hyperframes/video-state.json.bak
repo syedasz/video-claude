@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "e12464a9-ca65-4adf-b19b-6ac45804a6be",
-  "currentRevision": null,
+  "currentRevision": "03f9b6f6-7773-434c-9018-dfc112d7eeab",
   "pendingChanges": false,
   "files": {
     "assets/chime.wav": {
@@ -41,23 +41,83 @@
       "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/a6/a615786dc71cdc30bfe93ea59be6380559dde24ca7482ae65907ce4290a6b6f3"
     },
     "edit/edl.json": {
-      "hash": "657b2f46d4b3f401287840858366f94cd3ea65fab9e3e8594ee762bda6100c41",
-      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/65/657b2f46d4b3f401287840858366f94cd3ea65fab9e3e8594ee762bda6100c41"
+      "hash": "5c41462eb62f1a51a7ed9daa8e687b7b0bbc355f0ce6cfc293b9271911889ec7",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/5c/5c41462eb62f1a51a7ed9daa8e687b7b0bbc355f0ce6cfc293b9271911889ec7"
     },
     "index.html": {
-      "hash": "da3a1b055952b691c052313aca6226091e113a39c52b8e9c32ae3d0ab1b17b1d",
-      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/da/da3a1b055952b691c052313aca6226091e113a39c52b8e9c32ae3d0ab1b17b1d"
+      "hash": "b9c354730c77a45ba847b055debbc29a6e5befb9c8a9a4937ace8287138f3259",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/b9/b9c354730c77a45ba847b055debbc29a6e5befb9c8a9a4937ace8287138f3259"
     },
     "spec.json": {
-      "hash": "4d16bd19562d9f09a5018140614ef1ff43329626c0e1405c77c0fb027dd087e6",
-      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/4d/4d16bd19562d9f09a5018140614ef1ff43329626c0e1405c77c0fb027dd087e6"
+      "hash": "81ab761142ae2daa37028b4d731c7ebefa8e32ae68d7647387cd4aa7d124c386",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/81/81ab761142ae2daa37028b4d731c7ebefa8e32ae68d7647387cd4aa7d124c386"
     },
     "assets/pad.wav": {
-      "hash": "236f38b19ad58f0cb45a8e3116064bd598456c0062d87d936350f831bc29cb5b",
-      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/23/236f38b19ad58f0cb45a8e3116064bd598456c0062d87d936350f831bc29cb5b"
+      "hash": "600530d27a73c3cebcb185f7355469fd1ec5e0846ff78f7287f0e1309cc1f11e",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/60/600530d27a73c3cebcb185f7355469fd1ec5e0846ff78f7287f0e1309cc1f11e"
+    },
+    "buku-rejab-20dis-final.mp4": {
+      "hash": "c2712c40da26f6f400e11a6be96548e913b0c63c91d0c9c1ea545d9c4841d162",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/c2/c2712c40da26f6f400e11a6be96548e913b0c63c91d0c9c1ea545d9c4841d162"
+    },
+    "compose.py": {
+      "hash": "e6c56078bf09ab3bd833b0eda59a9ff7207f9e413adff63478ff7eb73b648bff",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/e6/e6c56078bf09ab3bd833b0eda59a9ff7207f9e413adff63478ff7eb73b648bff"
+    },
+    "README.md": {
+      "hash": "9ec28e62a8a9c9dfa8463ca7a5dd1f3b6d9dc0fd0766e942786ef4f8484c7541",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/9e/9ec28e62a8a9c9dfa8463ca7a5dd1f3b6d9dc0fd0766e942786ef4f8484c7541"
+    },
+    "assets/img/8.jpg": {
+      "hash": "11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31",
+      "content": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/11/11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "03f9b6f6-7773-434c-9018-dfc112d7eeab": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797608015514,
+      "endedAt": 1797608015543,
+      "files": {
+        "assets/img/8.jpg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/11/11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31"
+        },
+        "assets/pad.wav": {
+          "before": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/23/236f38b19ad58f0cb45a8e3116064bd598456c0062d87d936350f831bc29cb5b",
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/60/600530d27a73c3cebcb185f7355469fd1ec5e0846ff78f7287f0e1309cc1f11e"
+        },
+        "buku-rejab-20dis-final.mp4": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/c2/c2712c40da26f6f400e11a6be96548e913b0c63c91d0c9c1ea545d9c4841d162"
+        },
+        "compose.py": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/e6/e6c56078bf09ab3bd833b0eda59a9ff7207f9e413adff63478ff7eb73b648bff"
+        },
+        "edit/edl.json": {
+          "before": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/65/657b2f46d4b3f401287840858366f94cd3ea65fab9e3e8594ee762bda6100c41",
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/5c/5c41462eb62f1a51a7ed9daa8e687b7b0bbc355f0ce6cfc293b9271911889ec7"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/da/da3a1b055952b691c052313aca6226091e113a39c52b8e9c32ae3d0ab1b17b1d",
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/b9/b9c354730c77a45ba847b055debbc29a6e5befb9c8a9a4937ace8287138f3259"
+        },
+        "README.md": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/9e/9ec28e62a8a9c9dfa8463ca7a5dd1f3b6d9dc0fd0766e942786ef4f8484c7541"
+        },
+        "spec.json": {
+          "before": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/4d/4d16bd19562d9f09a5018140614ef1ff43329626c0e1405c77c0fb027dd087e6",
+          "after": "/root/.cache/hyperframes/history/e12464a9-ca65-4adf-b19b-6ac45804a6be/blobs/81/81ab761142ae2daa37028b4d731c7ebefa8e32ae68d7647387cd4aa7d124c386"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -70,12 +130,15 @@
   },
   "renders": {
     "latest": {
-      "id": "c46793e3-0ce1-4d86-b696-0b7b0c1badfa",
-      "completedAt": 1797607844436,
+      "id": "ecb01ef9-a1d8-4b55-aa23-4d601b65489f",
+      "completedAt": 1797608194708,
       "output": "/home/claude/video-claude/buku-rejab-20dis/out/final.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "03f9b6f6-7773-434c-9018-dfc112d7eeab"
     },
-    "retainedRevisions": []
-  }
+    "retainedRevisions": [
+      "03f9b6f6-7773-434c-9018-dfc112d7eeab"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }

@@ -1,5 +1,5 @@
 {
-  "total": 49.58,
+  "total": 47.51,
   "scenes": [
     {
       "img": "assets/img/1.jpg",
@@ -62,13 +62,13 @@
       ]
     },
     {
-      "img": "assets/img/7.jpg",
-      "title": "Tekan Beg Kuning",
+      "img": "assets/img/8.jpg",
+      "title": "Bacaan Sebelum Ramadan",
       "start": 43.01,
-      "end": 49.58,
+      "end": 47.51,
       "vo": [
         38.0,
-        43.62
+        40.61
       ]
     }
   ]

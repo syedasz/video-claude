@@ -1,18 +1,109 @@
 {
-  "id": "buku-rejab-20dis",
-  "title": "Beg Kuning: Buku Rejab, Syaaban & Ramadan (20 Dis 2026)",
-  "kicker": "Bacaan Rejab",
-  "scene_len": 5.0,
-  "xfade": 0.5,
-  "vo_file": "assets/vo_raw.mp3",
-  "extra_css": ".title{font-size:84px}",
-  "scenes": [
-    {"img": "assets/img/1.jpg", "title": "Dah Tahu 5 Amalan Rejab?", "sub": "Beramal dengan ilmu", "vo": [0.0, 9.48], "origin": "38% 72%", "scale": [1.0, 1.08], "x": [0, -15]},
-    {"img": "assets/img/2.jpg", "title": "Rejab, Syaaban &amp; Ramadan", "sub": "Abu Ahmad Yaasin · Edisi Kemas Kini", "vo": [9.9, 17.18], "origin": "30% 62%", "card_top": 260},
-    {"img": "assets/img/3.jpg", "badge": "1", "title": "Sejarah &amp; Keutamaan Rejab", "sub": "Doa, umrah &amp; puasa sunat", "vo": [17.5, 23.01], "origin": "75% 60%", "card_top": 260},
-    {"img": "assets/img/4.jpg", "badge": "2", "title": "Hadis Sahih, Bukan Palsu", "sub": "Bidaah Rejab dijelaskan", "vo": [23.37, 29.36], "origin": "30% 62%", "card_top": 260},
-    {"img": "assets/img/5.jpg", "badge": "3", "title": "Kisah Israk Mikraj", "sub": "Kisah &amp; hikmah bulan Rejab", "vo": [29.69, 32.4], "origin": "70% 62%", "card_top": 260},
-    {"img": "assets/img/6.jpg", "badge": "4", "title": "Hikmah Ramadan", "sub": "Lailatul Qadar · Zakat Fitrah · Raya", "vo": [32.68, 37.68], "origin": "70% 62%", "card_top": 260}
+ "id": "buku-rejab-20dis",
+ "title": "Panduan: Buku Rejab, Syaaban & Ramadan (20 Dis 2026)",
+ "kicker": "Bacaan Rejab",
+ "scene_len": 5.0,
+ "xfade": 0.5,
+ "vo_file": "assets/vo_raw.mp3",
+ "extra_css": ".title{font-size:84px}",
+ "scenes": [
+  {
+   "img": "assets/img/1.jpg",
+   "title": "Dah Tahu 5 Amalan Rejab?",
+   "sub": "Beramal dengan ilmu",
+   "vo": [
+    0.0,
+    9.48
+   ],
+   "origin": "38% 72%",
+   "scale": [
+    1.0,
+    1.08
+   ],
+   "x": [
+    0,
+    -15
+   ]
+  },
+  {
+   "img": "assets/img/2.jpg",
+   "title": "Rejab, Syaaban &amp; Ramadan",
+   "sub": "Abu Ahmad Yaasin · Edisi Kemas Kini",
+   "vo": [
+    9.9,
+    17.18
+   ],
+   "origin": "30% 62%",
+   "card_top": 260
+  },
+  {
+   "img": "assets/img/3.jpg",
+   "badge": "1",
+   "title": "Sejarah &amp; Keutamaan Rejab",
+   "sub": "Doa, umrah &amp; puasa sunat",
+   "vo": [
+    17.5,
+    23.01
+   ],
+   "origin": "75% 60%",
+   "card_top": 260
+  },
+  {
+   "img": "assets/img/4.jpg",
+   "badge": "2",
+   "title": "Hadis Sahih, Bukan Palsu",
+   "sub": "Bidaah Rejab dijelaskan",
+   "vo": [
+    23.37,
+    29.36
+   ],
+   "origin": "30% 62%",
+   "card_top": 260
+  },
+  {
+   "img": "assets/img/5.jpg",
+   "badge": "3",
+   "title": "Kisah Israk Mikraj",
+   "sub": "Kisah &amp; hikmah bulan Rejab",
+   "vo": [
+    29.69,
+    32.4
+   ],
+   "origin": "70% 62%",
+   "card_top": 260
+  },
+  {
+   "img": "assets/img/6.jpg",
+   "badge": "4",
+   "title": "Hikmah Ramadan",
+   "sub": "Lailatul Qadar · Zakat Fitrah · Raya",
+   "vo": [
+    32.68,
+    37.68
+   ],
+   "origin": "70% 62%",
+   "card_top": 260
+  }
+ ],
+ "outro": {
+  "img": "assets/img/8.jpg",
+  "title": "Bacaan Sebelum Ramadan",
+  "sub": "Semoga bermanfaat untuk keluarga",
+  "cta": "Follow untuk peringatan harian",
+  "vo": [
+   38.0,
+   40.61
   ],
-  "outro": {"img": "assets/img/7.jpg", "title": "Tekan Beg Kuning", "sub": "Bacaan keluarga sebelum Ramadan", "cta": "Dapatkan buku ini sekarang", "vo": [38.0, 43.62], "len": 5.0, "origin": "30% 60%", "scale": [1.08, 1.0], "x": [0, 0], "card_top": 260}
+  "len": 4.5,
+  "origin": "70% 70%",
+  "scale": [
+   1.08,
+   1.0
+  ],
+  "x": [
+   0,
+   0
+  ],
+  "card_top": 300
+ }
 }
