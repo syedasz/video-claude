@@ -1,5 +1,5 @@
 {
-  "total": 47.51,
+  "total": 49.71,
   "scenes": [
     {
       "img": "assets/img/1.jpg",
@@ -65,10 +65,10 @@
       "img": "assets/img/8.jpg",
       "title": "Bacaan Sebelum Ramadan",
       "start": 43.01,
-      "end": 47.51,
+      "end": 49.71,
       "vo": [
         38.0,
-        40.61
+        43.75
       ]
     }
   ]
