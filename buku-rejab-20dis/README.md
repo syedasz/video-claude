@@ -1,6 +1,6 @@
 # Panduan: Buku Rejab, Syaaban & Ramadan (20 Dis 2026)
 
-Video panduan 49.7s (tanpa beg kuning, penutup "Boleh didapati di TikTok Shop"), 1080×1920, untuk buku *Rahsia Keajaiban & Kelebihan Bulan Rejab, Syaaban & Ramadan* (Abu Ahmad Yaasin, Pustaka Azhar, edisi kemas kini). Disambung dengan video "5 amalan Rejab" (tema Google Sheet 20/12) guna semula ilustrasi kartun dari [`amalan-rejab/`](../amalan-rejab/).
+Video panduan 49.9s (tanpa beg kuning, penutup "Boleh didapati di TikTok Shop"), 1080×1920, untuk buku *Rahsia Keajaiban & Kelebihan Bulan Rejab, Syaaban & Ramadan* (Abu Ahmad Yaasin, Pustaka Azhar, edisi kemas kini). Disambung dengan video "5 amalan Rejab" (tema Google Sheet 20/12) guna semula ilustrasi kartun dari [`amalan-rejab/`](../amalan-rejab/).
 
 **Video siap:** [`buku-rejab-20dis-final.mp4`](buku-rejab-20dis-final.mp4)
 
