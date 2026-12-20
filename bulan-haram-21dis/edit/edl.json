@@ -1,0 +1,75 @@
+{
+  "total": 55.0,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Rejab Bulan Haram",
+      "start": 0.0,
+      "end": 8.0,
+      "vo": [
+        0.0,
+        5.1
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "4 Bulan Haram",
+      "start": 8.0,
+      "end": 16.0,
+      "vo": [
+        5.3,
+        10.4
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Surah <span style=\"white-space:nowrap\">At-Taubah</span>: 36",
+      "start": 16.0,
+      "end": 24.0,
+      "vo": [
+        10.5,
+        13.95
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Bulan Dimuliakan",
+      "start": 24.0,
+      "end": 32.0,
+      "vo": [
+        14.0,
+        18.4
+      ]
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Jangan Zalimi Diri",
+      "start": 32.0,
+      "end": 40.0,
+      "vo": [
+        18.45,
+        23.63
+      ]
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Pahala Lebih Besar",
+      "start": 40.0,
+      "end": 48.0,
+      "vo": [
+        23.65,
+        29.7
+      ]
+    },
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Rebut Peluang Rejab",
+      "start": 48.0,
+      "end": 55.0,
+      "vo": [
+        29.75,
+        35.7
+      ]
+    }
+  ]
+}
