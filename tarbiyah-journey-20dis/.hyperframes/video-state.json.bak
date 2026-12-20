@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "historyId": "af6cbbf1-6dd6-4e2a-a567-529ace6ac519",
+  "currentRevision": "f7f75d34-9922-408a-b632-903762033d2d",
+  "pendingChanges": false,
+  "files": {
+    "assets/chime.wav": {
+      "hash": "2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/2c/2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820"
+    },
+    "assets/img/end.jpg": {
+      "hash": "c6327f6706d2a78e43db5ac62d304c27c8e2611413172049e60271bd1792b49c",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/c6/c6327f6706d2a78e43db5ac62d304c27c8e2611413172049e60271bd1792b49c"
+    },
+    "assets/img/puasa.jpg": {
+      "hash": "a76c56005d261a90f2ec51de0a0c94740edf8397ffbfe40a722fe88d4d36b4c7",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/a7/a76c56005d261a90f2ec51de0a0c94740edf8397ffbfe40a722fe88d4d36b4c7"
+    },
+    "assets/img/quran.jpg": {
+      "hash": "0ffb0201849e88ed5baf074b9644b815229034bc83c6f23e34fa954732a91a51",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/0f/0ffb0201849e88ed5baf074b9644b815229034bc83c6f23e34fa954732a91a51"
+    },
+    "assets/img/sedekah.jpg": {
+      "hash": "11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/11/11d4cf102c370a0a818bdb62d6d0a357927289d11cbf950a77100fc44c844d31"
+    },
+    "assets/img/solat.jpg": {
+      "hash": "7550a917793120b1b19e0758f5969e2f3c472c43588bba9434931635fdd90e70",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/75/7550a917793120b1b19e0758f5969e2f3c472c43588bba9434931635fdd90e70"
+    },
+    "assets/img/zikir.jpg": {
+      "hash": "f42d854d64fc90be4b22525d33f0387c162f9bba0a7670b7876948928949fb99",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/f4/f42d854d64fc90be4b22525d33f0387c162f9bba0a7670b7876948928949fb99"
+    },
+    "assets/vo_raw.mp3": {
+      "hash": "0d9d22edcae1ffc7f15b82b0043406fb49d31b6d6064c7c14be3cc1c2bbcd915",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/0d/0d9d22edcae1ffc7f15b82b0043406fb49d31b6d6064c7c14be3cc1c2bbcd915"
+    },
+    "edit/edl.json": {
+      "hash": "6ba48bc282438adff983ad21a78c5bdb0d5b424b56e8ef4b4e2a9ed950bc6ff6",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/6b/6ba48bc282438adff983ad21a78c5bdb0d5b424b56e8ef4b4e2a9ed950bc6ff6"
+    },
+    "index.html": {
+      "hash": "7dd15ab9d254a52ba454192caa80795d0ae0dc0f3975ef6dce61d568cfbe4351",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/7d/7dd15ab9d254a52ba454192caa80795d0ae0dc0f3975ef6dce61d568cfbe4351"
+    },
+    "spec.json": {
+      "hash": "31c823ebc7f48e6d2575dbe7347cd90e933b664978fd8ab972a71620b0654b11",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/31/31c823ebc7f48e6d2575dbe7347cd90e933b664978fd8ab972a71620b0654b11"
+    },
+    "assets/clips/amb1.wav": {
+      "hash": "794f62a22c14981164354696a953c2d592ffaeee0e4489fda9deffa3f05bcfbc",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/79/794f62a22c14981164354696a953c2d592ffaeee0e4489fda9deffa3f05bcfbc"
+    },
+    "assets/clips/amb2.wav": {
+      "hash": "2aeaf352c98a19bf53b32f3b20f813890f760d1e4744b4dda6cd97593b110de2",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/2a/2aeaf352c98a19bf53b32f3b20f813890f760d1e4744b4dda6cd97593b110de2"
+    },
+    "assets/clips/amb3.wav": {
+      "hash": "dacd03a3408133910167954a9dfd9ad05960707a6646d581d764c266fba68134",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/da/dacd03a3408133910167954a9dfd9ad05960707a6646d581d764c266fba68134"
+    },
+    "assets/clips/c1.mp4": {
+      "hash": "68086b9dbe4ca1be60deee222733d5b4df06469c80c7eeb6da9ef6405d09974a",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/68/68086b9dbe4ca1be60deee222733d5b4df06469c80c7eeb6da9ef6405d09974a"
+    },
+    "assets/clips/c2.mp4": {
+      "hash": "2314bc7017c919904eab31838d8e4574fd1806d15f1403d4c38beae04f542501",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/23/2314bc7017c919904eab31838d8e4574fd1806d15f1403d4c38beae04f542501"
+    },
+    "assets/clips/c3.mp4": {
+      "hash": "77c99d28411f9a0d03bc08bf59dcad8e64efca275b3e94170e64dca02eb92540",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/77/77c99d28411f9a0d03bc08bf59dcad8e64efca275b3e94170e64dca02eb92540"
+    },
+    "assets/pad.wav": {
+      "hash": "2e6b6a0cbbafa3dba847954bcd66287fa341f23b14fe1b57b0a1db893f447703",
+      "content": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/2e/2e6b6a0cbbafa3dba847954bcd66287fa341f23b14fe1b57b0a1db893f447703"
+    }
+  },
+  "revisions": {
+    "f7f75d34-9922-408a-b632-903762033d2d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797736879444,
+      "endedAt": 1797736879448,
+      "files": {
+        "assets/img/end.jpg": {
+          "before": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/34/34331a7affccceb5b2cbd7b33b73d2c26dddf77b9fc1e99b003ebc4a0925dfda",
+          "after": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/c6/c6327f6706d2a78e43db5ac62d304c27c8e2611413172049e60271bd1792b49c"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/69/69ac878e30831c094b4831fa0f41ecf17fbf1923e4c27ad145c0234cd3c6a85f",
+          "after": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/7d/7dd15ab9d254a52ba454192caa80795d0ae0dc0f3975ef6dce61d568cfbe4351"
+        },
+        "spec.json": {
+          "before": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/95/95f5073c07f084edd2d9eac7a38a36cd973930388c807812e58bc2a8509efda8",
+          "after": "/root/.cache/hyperframes/history/af6cbbf1-6dd6-4e2a-a567-529ace6ac519/blobs/31/31c823ebc7f48e6d2575dbe7347cd90e933b664978fd8ab972a71620b0654b11"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e1d7e7ed-bd98-42e7-ac12-70a2352f6d98",
+      "completedAt": 1797737036659,
+      "output": "/home/claude/video-claude/tarbiyah-journey-20dis/out/final.mp4",
+      "status": "completed",
+      "revision": "f7f75d34-9922-408a-b632-903762033d2d"
+    },
+    "retainedRevisions": [
+      "f7f75d34-9922-408a-b632-903762033d2d"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

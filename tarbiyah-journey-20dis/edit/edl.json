@@ -1,0 +1,95 @@
+{
+  "total": 40.5,
+  "scenes": [
+    {
+      "img": "assets/clips/c1.mp4",
+      "title": "<span class=\"vt\">Tarbiyah Journey</span>",
+      "start": 0.0,
+      "end": 10.72,
+      "vo": [
+        0.0,
+        9.77
+      ]
+    },
+    {
+      "img": "assets/clips/c2.mp4",
+      "title": "<span class=\"vt\" style=\"font-size:60px\">Topik Penting</span>",
+      "start": 10.72,
+      "end": 18.22,
+      "vo": [
+        10.09,
+        16.44
+      ]
+    },
+    {
+      "img": "assets/img/puasa.jpg",
+      "title": "Puasa Sunat",
+      "start": 18.22,
+      "end": 22.27,
+      "vo": [
+        16.86,
+        19.96
+      ]
+    },
+    {
+      "img": "assets/img/solat.jpg",
+      "title": "Solat Sunat",
+      "start": 22.27,
+      "end": 24.07,
+      "vo": [
+        20.33,
+        21.07
+      ]
+    },
+    {
+      "img": "assets/img/quran.jpg",
+      "title": "Baca Al-Quran",
+      "start": 24.07,
+      "end": 26.0,
+      "vo": [
+        21.49,
+        22.47
+      ]
+    },
+    {
+      "img": "assets/img/zikir.jpg",
+      "title": "Zikir",
+      "start": 26.0,
+      "end": 27.6,
+      "vo": [
+        22.78,
+        23.39
+      ]
+    },
+    {
+      "img": "assets/img/sedekah.jpg",
+      "title": "Sedekah",
+      "start": 27.6,
+      "end": 29.5,
+      "vo": [
+        23.63,
+        24.48
+      ]
+    },
+    {
+      "img": "assets/clips/c3.mp4",
+      "title": "<span class=\"vt\" style=\"font-size:58px\">Panduan Berguna</span>",
+      "start": 29.5,
+      "end": 35.5,
+      "vo": [
+        24.9,
+        28.63
+      ]
+    },
+    {
+      "img": "assets/img/end.jpg",
+      "title": "<span class=\"vt\">Dapatkan Sekarang</span>",
+      "start": 35.5,
+      "end": 40.5,
+      "vo": [
+        28.97,
+        31.79
+      ]
+    }
+  ]
+}

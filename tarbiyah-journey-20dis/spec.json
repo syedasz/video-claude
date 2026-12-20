@@ -1,0 +1,160 @@
+{
+ "id": "tarbiyah-journey-20dis",
+ "title": "Tarbiyah Journey: buku Rejab, Syaaban, Ramadan (beg kuning) 20 Dis 2026",
+ "kicker": "",
+ "scene_len": 6.0,
+ "xfade": 0.4,
+ "dots": false,
+ "vo_file": "assets/vo_raw.mp3",
+ "extra_css": ".vt { display: inline-block; background: rgba(255,248,232,.93); padding: 10px 40px 14px; border-radius: 34px; font-size: 76px; box-shadow: 0 10px 30px rgba(60,40,10,.25); } .bag { position: absolute; left: 70px; top: 1420px; display: flex; align-items: center; gap: 22px; } .bag svg { width: 200px; height: 200px; filter: drop-shadow(0 10px 18px rgba(0,0,0,.3)); } .bubble { background: #1f4d3f; color: #fff7dd; font-weight: 800; font-size: 46px; padding: 18px 34px; border-radius: 40px; border: 4px solid #FFC83D; } .arrow { position: absolute; left: 120px; top: 1640px; width: 100px; height: 90px; filter: drop-shadow(0 6px 10px rgba(0,0,0,.4)); }",
+ "scenes": [
+  {
+   "img": "assets/clips/c1.mp4",
+   "amb": "assets/clips/amb1.wav",
+   "amb_vol": 0.22,
+   "title": "<span class=\"vt\">Tarbiyah Journey</span>",
+   "sub": "Rejab, Syaaban, Ramadan",
+   "vo": [
+    0.0,
+    9.77
+   ],
+   "len": 10.0,
+   "card_top": 1330,
+   "origin": "50% 50%",
+   "scale": [
+    1.0,
+    1.04
+   ],
+   "x": [
+    0,
+    0
+   ]
+  },
+  {
+   "img": "assets/clips/c2.mp4",
+   "amb": "assets/clips/amb2.wav",
+   "amb_vol": 0.22,
+   "title": "<span class=\"vt\" style=\"font-size:60px\">Topik Penting</span>",
+   "sub": "Rejab, Syaaban, Ramadan &amp; hikmah puasa",
+   "vo": [
+    10.09,
+    16.44
+   ],
+   "len": 7.5,
+   "card_top": 1330,
+   "origin": "50% 50%",
+   "scale": [
+    1.02,
+    1.07
+   ],
+   "x": [
+    0,
+    0
+   ]
+  },
+  {
+   "img": "assets/img/puasa.jpg",
+   "badge": "1",
+   "title": "Puasa Sunat",
+   "sub": "5 amalan untuk bersedia",
+   "vo": [
+    16.86,
+    19.96
+   ],
+   "len": 3.6,
+   "origin": "60% 80%",
+   "scale": [
+    1.08,
+    1.16
+   ]
+  },
+  {
+   "img": "assets/img/solat.jpg",
+   "badge": "2",
+   "title": "Solat Sunat",
+   "vo": [
+    20.33,
+    21.07
+   ],
+   "len": 1.8,
+   "origin": "50% 72%"
+  },
+  {
+   "img": "assets/img/quran.jpg",
+   "badge": "3",
+   "title": "Baca Al-Quran",
+   "vo": [
+    21.49,
+    22.47
+   ],
+   "len": 1.9,
+   "origin": "55% 78%"
+  },
+  {
+   "img": "assets/img/zikir.jpg",
+   "badge": "4",
+   "title": "Zikir",
+   "vo": [
+    22.78,
+    23.39
+   ],
+   "len": 1.6,
+   "origin": "62% 76%"
+  },
+  {
+   "img": "assets/img/sedekah.jpg",
+   "badge": "5",
+   "title": "Sedekah",
+   "vo": [
+    23.63,
+    24.48
+   ],
+   "len": 1.9,
+   "origin": "50% 72%"
+  },
+  {
+   "img": "assets/clips/c3.mp4",
+   "amb": "assets/clips/amb3.wav",
+   "amb_vol": 0.22,
+   "title": "<span class=\"vt\" style=\"font-size:58px\">Panduan Berguna</span>",
+   "sub": "Sepanjang Rejab, Syaaban &amp; Ramadan",
+   "vo": [
+    24.9,
+    28.63
+   ],
+   "len": 6.0,
+   "card_top": 1330,
+   "origin": "50% 50%",
+   "scale": [
+    1.0,
+    1.05
+   ],
+   "x": [
+    0,
+    0
+   ]
+  }
+ ],
+ "outro": {
+  "img": "assets/img/end.jpg",
+  "title": "<span class=\"vt\">Dapatkan Sekarang</span>",
+  "sub": "Tarbiyah Journey &#8226; Rejab, Syaaban, Ramadan",
+  "vo": [
+   28.97,
+   31.79
+  ],
+  "len": 5.0,
+  "card_top": 260,
+  "origin": "50% 55%",
+  "scale": [
+   1.0,
+   1.06
+  ],
+  "x": [
+   0,
+   0
+  ],
+  "extra_html": "<div class=\"bag\"><svg viewBox=\"0 0 100 100\"><path d=\"M34 34 C34 18 66 18 66 34\" fill=\"none\" stroke=\"#c98a00\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"32\" width=\"64\" height=\"56\" rx=\"10\" fill=\"#FFC83D\" stroke=\"#c98a00\" stroke-width=\"3\"/><circle cx=\"36\" cy=\"44\" r=\"3.5\" fill=\"#c98a00\"/><circle cx=\"64\" cy=\"44\" r=\"3.5\" fill=\"#c98a00\"/></svg><div class=\"bubble\">Tekan beg kuning</div></div><svg class=\"arrow\" viewBox=\"0 0 100 90\"><path d=\"M10 10 L50 70 L90 10\" fill=\"none\" stroke=\"#FFC83D\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "extra_js": "tl.from(\"#x9 .bag\", {x: -60, opacity: 0, duration: 0.5, ease: \"back.out(2)\"}, {S} + 0.5);\ntl.from(\"#x9 .arrow\", {opacity: 0, duration: 0.3}, {S} + 0.9);\ntl.to(\"#x9 .arrow\", {y: 22, duration: 0.4, repeat: 7, yoyo: true, ease: \"sine.inOut\"}, {S} + 1.0);\ntl.to(\"#x9 .bag svg\", {rotation: -8, duration: 0.25, repeat: 9, yoyo: true, ease: \"sine.inOut\", transformOrigin: \"50% 20%\"}, {S} + 1.0);"
+ }
+}

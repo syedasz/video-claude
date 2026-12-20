@@ -77,7 +77,20 @@ for i, s in enumerate(scenes):
     js = f'tl.fromTo("#{sid} .kb", {{scale: {s0}, x: {x0}}}, {{scale: {s1}, x: {x1}, duration: {r(en - st)}, ease: "none"}}, {{S}});\n'
     js += (f'tl.from("#{sid}", {{opacity: 0, duration: {XF}, ease: "sine.inOut"}}, {{S}});\n' if i > 0
            else 'tl.from("#s1", {opacity: 0, duration: 0.8, ease: "power1.out"}, 0);\n')
-    clip(sid, st, en, f'<div class="kb" style="transform-origin:{org}"><img src="{s["img"]}" alt=""></div>', js)
+    if s["img"].endswith(".mp4"):
+        # Video scene: a timed <video> inside an always-present wrapper (HyperFrames syncs the video itself).
+        vtrack = 100 + i
+        ms = s.get("media_start", 0)
+        js = js.replace("{S}", str(r(st)))
+        js = f'tl.set("#{sid}", {{opacity: 0}}, 0);\ntl.set("#{sid}", {{opacity: 1}}, {r(st)});\n' + js + f'tl.set("#{sid}", {{opacity: 0}}, {r(en)});\n'
+        items.append(dict(id=sid, start=r(st), end=r(en), raw=True,
+                          html=f'  <div id="{sid}" class="vwrap"><div class="kb" style="transform-origin:{org}">'
+                               f'<video class="clip" data-start="{r(st)}" data-duration="{r(en - st)}" data-track-index="{vtrack}" '
+                               f'data-media-start="{ms}" src="{s["img"]}" muted playsinline></video></div></div>', js=js))
+        if s.get("amb"):
+            audio.append(dict(id=f"amb{i + 1}", file=s["amb"], t=r(st), mstart=ms, dur=r(en - st), volume=s.get("amb_vol", 0.25), track=90 + i))
+    else:
+        clip(sid, st, en, f'<div class="kb" style="transform-origin:{org}"><img src="{s["img"]}" alt=""></div>', js)
 
     # text card
     cid = f"c{i + 1}"
@@ -96,6 +109,9 @@ tl.from("#{cid} .sub", {{y: 12, opacity: 0, duration: 0.5, ease: "power2.out"}},
 tl.from("#{cid} .chip", {{scale: 0.6, opacity: 0, duration: 0.5, ease: "back.out(2)"}}, {{S}} + 1.6);
 """ + ("" if s.get("is_outro") else f'tl.to("#{cid} .layer", {{opacity: 0, y: -20, duration: 0.3, ease: "power1.in"}}, {{E}} - 0.3);\n'))
 
+    if s.get("extra_html"):
+        clip(f"x{i + 1}", s["start"], s["end"], s["extra_html"], s.get("extra_js", ""))
+
     if s.get("vo"):
         a, b = s["vo"]
         audio.append(dict(id=f"vo{i + 1}", file=spec["vo_file"], t=r(s["start"] + VO_LEAD), mstart=a, dur=r(b - a), volume=1.0, track=1))
@@ -106,7 +122,8 @@ tl.from("#{cid} .chip", {{scale: 0.6, opacity: 0, duration: 0.5, ease: "back.out
 n = len(spec["scenes"])
 dots = "".join(f'<i id="dot{k}"></i>' for k in range(n))
 djs = "".join(f'tl.to("#dot{k}", {{background: "#b8893a", scale: 1.3, duration: 0.3}}, {scenes[k]["start"]});\n' for k in range(n))
-clip("dots", 0, scenes[n - 1]["end"], f'<div class="layer" style="top:1820px"><div class="dots">{dots}</div></div>', djs)
+if spec.get("dots", True):
+  clip("dots", 0, scenes[n - 1]["end"], f'<div class="layer" style="top:1820px"><div class="dots">{dots}</div></div>', djs)
 
 audio.append(dict(id="pad", file="assets/pad.wav", t=0, mstart=0, dur=TOTAL, volume=0.3, track=2))
 
@@ -116,7 +133,8 @@ html, body { margin: 0; background: #000; }
         font-family: "Poppins", "Montserrat", sans-serif; color: #1f4d3f; }
 .ov { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .kb { position: absolute; inset: 0; }
-.kb img { width: 1080px; height: 1920px; display: block; object-fit: cover; }
+.kb img, .kb video { width: 1080px; height: 1920px; display: block; object-fit: cover; }
+.vwrap { position: absolute; inset: 0; overflow: hidden; }
 .layer { position: absolute; left: 60px; width: 960px; display: flex; flex-direction: column; align-items: center; text-align: center; }
 .kicker { font-weight: 600; font-size: 38px; letter-spacing: 5px; text-transform: uppercase; color: #b8893a; margin-bottom: 18px; }
 .badge { font-weight: 800; font-size: 60px; color: #f6e7c4; background: #1f4d3f; border: 5px solid #d9b26a; border-radius: 28px;
@@ -147,9 +165,15 @@ def assign_tracks(spans, first):
 
 aud = [f'  <audio id="{a["id"]}" data-start="{a["t"]}" data-duration="{a["dur"]}" data-media-start="{a["mstart"]}" '
        f'data-track-index="{a["track"]}" data-volume="{a["volume"]}" src="{a["file"]}"></audio>' for a in audio]
-trs = assign_tracks([(x["start"], x["end"]) for x in items], 4)
+clips_ = [x for x in items if not x.get("raw")]
+trs = dict(zip([x["id"] for x in clips_], assign_tracks([(x["start"], x["end"]) for x in clips_], 4)))
 hp, jp = [], []
-for x, tr in zip(items, trs):
+for x in items:
+    if x.get("raw"):
+        hp.append(x["html"])
+        jp.append(f'  // {x["id"]} (video)  {x["start"]}s - {x["end"]}s\n' + "\n".join("  " + l for l in x["js"].strip().splitlines()))
+        continue
+    tr = trs[x["id"]]
     hp.append(f'  <div id="{x["id"]}" class="clip ov" data-start="{x["start"]}" data-duration="{r(x["end"] - x["start"])}" '
               f'data-track-index="{tr}">{x["html"]}\n  </div>')
     body = x["js"].strip().replace("{S}", str(x["start"])).replace("{E}", str(x["end"]))

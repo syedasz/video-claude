@@ -49,3 +49,7 @@ Ambil caption dan hashtag dari Google Sheet "Kalendar Kandungan Rejab Syaaban Ra
 - Tajuk dengan sengkang (Al-Kahfi): balut dengan `<span style="white-space:nowrap">` supaya tak patah baris.
 - Elak simbol ﷺ (fon tak sokong), guna "SAW".
 - Teks Arab: tambah `extra_css` dalam spec.json dengan @font-face Amiri dan kelas `.ar` (contoh: `doa-rejab-19dis/spec.json`).
+
+## Babak klip video
+
+Dalam spec.json, `img` boleh jadi fail `.mp4` (1080×1920). Tambah `amb` (wav bunyi klip) dan `amb_vol` untuk kekalkan bunyi asal. `extra_html` / `extra_js` untuk elemen tambahan (contoh ikon beg kuning), `"dots": false` untuk buang titik progres. Contoh: `tarbiyah-journey-20dis/spec.json`.
