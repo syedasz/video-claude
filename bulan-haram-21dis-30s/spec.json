@@ -1,0 +1,109 @@
+{
+ "id": "bulan-haram-21dis-30s",
+ "title": "Rejab Bulan Haram 21 Dis 2026 (11 Rejab 1448H) (30s)",
+ "kicker": "Tahukah Anda?",
+ "scene_len": 8.0,
+ "xfade": 0.4,
+ "vo_file": "assets/vo_raw.mp3",
+ "scenes": [
+  {
+   "img": "assets/img/1.jpg",
+   "title": "Rejab Bulan Haram",
+   "sub": "Salah satu daripada empat bulan haram",
+   "vo": [
+    0.0,
+    4.6
+   ],
+   "origin": "35% 70%",
+   "scale": [
+    1.0,
+    1.08
+   ],
+   "x": [
+    0,
+    -10
+   ],
+   "len": 5.3
+  },
+  {
+   "img": "assets/img/2.jpg",
+   "badge": "1",
+   "title": "4 Bulan Haram",
+   "sub": "Zulkaedah, Zulhijjah, Muharram, Rejab",
+   "vo": [
+    4.7,
+    8.5
+   ],
+   "origin": "50% 68%",
+   "len": 4.6
+  },
+  {
+   "img": "assets/img/3.jpg",
+   "badge": "2",
+   "title": "Surah <span style=\"white-space:nowrap\">At-Taubah</span>: 36",
+   "sub": "Disebut jelas dalam Al-Quran",
+   "vo": [
+    8.6,
+    11.8
+   ],
+   "origin": "55% 72%",
+   "len": 4.0
+  },
+  {
+   "img": "assets/img/4.jpg",
+   "badge": "3",
+   "title": "Bulan Dimuliakan",
+   "sub": "Haram bermaksud dihormati dan dimuliakan",
+   "vo": [
+    11.85,
+    14.25
+   ],
+   "origin": "40% 70%",
+   "len": 3.4
+  },
+  {
+   "img": "assets/img/5.jpg",
+   "badge": "4",
+   "title": "Jangan Zalimi Diri",
+   "sub": "Pesan Allah dalam ayat yang sama",
+   "vo": [
+    14.3,
+    17.2
+   ],
+   "origin": "55% 65%",
+   "len": 3.6
+  },
+  {
+   "img": "assets/img/6.jpg",
+   "badge": "5",
+   "title": "Pahala Lebih Besar",
+   "sub": "Dosa juga lebih berat",
+   "vo": [
+    17.25,
+    20.15
+   ],
+   "origin": "45% 72%",
+   "len": 3.6
+  }
+ ],
+ "outro": {
+  "img": "assets/img/1.jpg",
+  "title": "Rebut Peluang Rejab",
+  "sub": "Bersedia menyambut Ramadan",
+  "cta": "Follow untuk peringatan harian",
+  "vo": [
+   20.2,
+   23.2
+  ],
+  "len": 4.5,
+  "origin": "35% 65%",
+  "scale": [
+   1.1,
+   1.0
+  ],
+  "x": [
+   0,
+   0
+  ]
+ }
+}
