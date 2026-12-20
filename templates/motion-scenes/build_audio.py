@@ -19,7 +19,7 @@ def save(name, sig):
 
 
 # Pad: two chords (D add9 -> B minor 7) crossfading, slow swell
-DUR = float(sys.argv[2]) if len(sys.argv) > 2 else 60.0
+DUR = float(sys.argv[2]) if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else 60.0
 t = np.arange(int(SR * DUR)) / SR
 
 
@@ -31,10 +31,24 @@ def chord(freqs):
     return s
 
 
+# Default bed: Islamic nasheed-style humming (vocal only, no instruments, no lyrics).
+# Put a different file at <projek>/assets/bg_nasyid.mp3 to override; --synth uses the old pad.
+import subprocess
+HERE = os.path.dirname(os.path.abspath(__file__))
+bg = os.path.join(ROOT, "assets", "bg_nasyid.mp3")
+if not os.path.exists(bg):
+    bg = os.path.join(HERE, "bg_nasyid.mp3")
+USE_NASYID = "--synth" not in sys.argv and os.path.exists(bg)
+if USE_NASYID:
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-stream_loop", "-1", "-i", bg, "-t", str(DUR), "-af",
+                    f"afade=t=in:d=2,afade=t=out:st={DUR - 3}:d=3,loudnorm=I=-20:TP=-3", "-ar", str(SR), "-ac", "2",
+                    os.path.join(ROOT, "assets", "pad.wav")], check=True)
+
 x = 0.5 + 0.5 * np.sin(2 * np.pi * t / 16.0 - np.pi / 2)
 pad = (1 - x) * chord([146.83, 220.0, 293.66, 369.99, 659.25]) + x * chord([123.47, 185.0, 293.66, 440.0, 554.37])
 pad *= np.clip(t / 2.5, 0, 1) * np.clip((DUR - t) / 2.5, 0, 1)
-save("pad.wav", pad)
+if not USE_NASYID:
+    save("pad.wav", pad)
 
 # Chime: soft bell (inharmonic partials, exponential decay)
 tc = np.arange(int(SR * 1.5)) / SR

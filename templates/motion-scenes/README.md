@@ -25,6 +25,10 @@ Susunan babak: 1 hook, 2–6 lima amalan/poin. Penutup guna semula gambar 1 atau
 python3 ../templates/motion-scenes/vo_chunks.py assets/vo_raw.mp3   # senarai segmen ucapan
 ```
 
+### Muzik latar
+
+Lalai: `bg_nasyid.mp3`, alunan humming gaya nasyid (suara sahaja, tanpa alat muzik, tanpa lirik), dijana dengan ElevenLabs Music. `build_audio.py` potong ikut panjang video, fade masuk/keluar dan normalkan ke -20 LUFS menjadi `assets/pad.wav`. Untuk tukar, letak fail lain di `<projek>/assets/bg_nasyid.mp3`. Tambah `--synth` untuk guna pad synth lama.
+
 ## 3. spec.json
 
 Salin `jumaat-18dis/spec.json`, tukar gambar, tajuk, sub dan julat `vo` (masa dalam vo_raw.mp3) untuk setiap babak. Setiap babak ~8s; VO setiap babak mula 0.35s selepas babak bermula.

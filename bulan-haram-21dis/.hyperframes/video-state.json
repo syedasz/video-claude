@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "3f255329-49d5-4b01-89b9-9bba51cfcc3f",
-  "currentRevision": null,
+  "currentRevision": "2e2869df-7b83-473c-ab39-51646c8408f3",
   "pendingChanges": false,
   "files": {
     "assets/chime.wav": {
@@ -49,11 +49,51 @@
       "content": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/44/440da68220a4f257aa3ddd0a1a3997d57f4afaf62a142885df406f5244ae33c6"
     },
     "assets/pad.wav": {
-      "hash": "9705aa30c4c6b47a91ab255d7fde8d1707532a18b70753ec182d0ce34bea9f55",
-      "content": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/97/9705aa30c4c6b47a91ab255d7fde8d1707532a18b70753ec182d0ce34bea9f55"
+      "hash": "9722a9e97685a89d452cacef3e9767ec2284ec2fed050ef9ef2458387f08e5c4",
+      "content": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/97/9722a9e97685a89d452cacef3e9767ec2284ec2fed050ef9ef2458387f08e5c4"
+    },
+    "bulan-haram-21dis-final.mp4": {
+      "hash": "3f7f17e9c90b95d5373aa1bb1f9d325a4e279a17a7fdd0b2fa114c8f502b602f",
+      "content": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/3f/3f7f17e9c90b95d5373aa1bb1f9d325a4e279a17a7fdd0b2fa114c8f502b602f"
+    },
+    "README.md": {
+      "hash": "3732e249f2a0eaf99e3e1b944eefc905cb3fd7531aeb01212d981a313d571767",
+      "content": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/37/3732e249f2a0eaf99e3e1b944eefc905cb3fd7531aeb01212d981a313d571767"
+    },
+    "assets/bg_nasyid.mp3": {
+      "hash": "b8ef5bd26a71f820d38cfd65d912edf1275f27b1310e949a81f1208ece2ee228",
+      "content": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/b8/b8ef5bd26a71f820d38cfd65d912edf1275f27b1310e949a81f1208ece2ee228"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "2e2869df-7b83-473c-ab39-51646c8408f3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797807900445,
+      "endedAt": 1797807900474,
+      "files": {
+        "assets/bg_nasyid.mp3": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/b8/b8ef5bd26a71f820d38cfd65d912edf1275f27b1310e949a81f1208ece2ee228"
+        },
+        "assets/pad.wav": {
+          "before": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/97/9705aa30c4c6b47a91ab255d7fde8d1707532a18b70753ec182d0ce34bea9f55",
+          "after": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/97/9722a9e97685a89d452cacef3e9767ec2284ec2fed050ef9ef2458387f08e5c4"
+        },
+        "bulan-haram-21dis-final.mp4": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/3f/3f7f17e9c90b95d5373aa1bb1f9d325a4e279a17a7fdd0b2fa114c8f502b602f"
+        },
+        "README.md": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/3f255329-49d5-4b01-89b9-9bba51cfcc3f/blobs/37/3732e249f2a0eaf99e3e1b944eefc905cb3fd7531aeb01212d981a313d571767"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -66,13 +106,15 @@
   },
   "renders": {
     "latest": {
-      "id": "f95ebde6-00e0-43d1-90c9-a13a9027e3b8",
-      "completedAt": 1797807105313,
+      "id": "7456e9f2-19ff-438c-ab5b-4f9156de25f1",
+      "completedAt": 1797808110504,
       "output": "/home/claude/video-claude/bulan-haram-21dis/out/final.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "2e2869df-7b83-473c-ab39-51646c8408f3"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "2e2869df-7b83-473c-ab39-51646c8408f3"
+    ]
   },
   "pendingArtifactCleanup": []
 }
