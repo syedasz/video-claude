@@ -1,0 +1,23 @@
+{
+ "id": "puasa-isnin-khamis-23dis",
+ "title": "Puasa Sunat Isnin dan Khamis 23 Dis 2026 (13 Rejab 1448H) (30s)",
+ "kicker": "13 Rejab 1448H",
+ "scene_len": 8.0,
+ "xfade": 0.4,
+ "vo_file": "assets/vo_raw.mp3",
+ "scenes": [
+  {"img": "assets/img/1.jpg", "title": "Jom Puasa Isnin &amp; Khamis", "sub": "Mula latih diri sebelum Ramadan",
+   "vo": [0.0, 2.56], "origin": "45% 75%", "scale": [1.0, 1.08], "x": [0, -10], "len": 4.0},
+  {"img": "assets/img/2.jpg", "badge": "1", "title": "Sunnah Nabi SAW", "sub": "Amalan yang Baginda sentiasa jaga",
+   "vo": [2.82, 6.47], "origin": "45% 75%", "len": 5.0},
+  {"img": "assets/img/3.jpg", "badge": "2", "title": "Amalan Dibentangkan", "sub": "Setiap Isnin dan Khamis kepada Allah",
+   "vo": [6.81, 10.59], "origin": "40% 72%", "len": 5.0},
+  {"img": "assets/img/4.jpg", "badge": "3", "title": "Bersahur", "sub": "Pada sahur itu ada keberkatan",
+   "vo": [10.87, 14.39], "origin": "60% 75%", "len": 4.8},
+  {"img": "assets/img/5.jpg", "badge": "4", "title": "Latihan Ramadan", "sub": "Biasakan diri dari sekarang",
+   "vo": [14.68, 16.91], "origin": "60% 72%", "len": 4.0}
+ ],
+ "outro": {"img": "assets/img/6.jpg", "title": "Mula Satu Hari Dulu", "sub": "Berdoalah ketika berbuka",
+  "cta": "Follow untuk peringatan harian", "vo": [17.22, 21.6], "len": 7.2, "origin": "60% 75%",
+  "scale": [1.1, 1.0], "x": [0, 0]}
+}

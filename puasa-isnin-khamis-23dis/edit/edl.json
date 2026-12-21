@@ -1,0 +1,65 @@
+{
+  "total": 30.0,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Jom Puasa Isnin &amp; Khamis",
+      "start": 0.0,
+      "end": 4.0,
+      "vo": [
+        0.0,
+        2.56
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Sunnah Nabi SAW",
+      "start": 4.0,
+      "end": 9.0,
+      "vo": [
+        2.82,
+        6.47
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Amalan Dibentangkan",
+      "start": 9.0,
+      "end": 14.0,
+      "vo": [
+        6.81,
+        10.59
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Bersahur",
+      "start": 14.0,
+      "end": 18.8,
+      "vo": [
+        10.87,
+        14.39
+      ]
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Latihan Ramadan",
+      "start": 18.8,
+      "end": 22.8,
+      "vo": [
+        14.68,
+        16.91
+      ]
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Mula Satu Hari Dulu",
+      "start": 22.8,
+      "end": 30.0,
+      "vo": [
+        17.22,
+        21.6
+      ]
+    }
+  ]
+}
