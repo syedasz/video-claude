@@ -1,0 +1,75 @@
+{
+  "total": 30.1,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Amalan Mana Pilihan Anda?",
+      "start": 0.0,
+      "end": 5.2,
+      "vo": [
+        0.0,
+        4.22
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Puasa Sunat",
+      "start": 5.2,
+      "end": 9.1,
+      "vo": [
+        4.47,
+        6.06
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Baca Al-Quran",
+      "start": 9.1,
+      "end": 13.0,
+      "vo": [
+        6.36,
+        8.07
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Solat Sunat",
+      "start": 13.0,
+      "end": 16.9,
+      "vo": [
+        8.46,
+        9.74
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Zikir",
+      "start": 16.9,
+      "end": 20.8,
+      "vo": [
+        10.07,
+        11.29
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Sedekah",
+      "start": 20.8,
+      "end": 24.7,
+      "vo": [
+        11.51,
+        12.94
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Komen 1 Hingga 5",
+      "start": 24.7,
+      "end": 30.1,
+      "vo": [
+        13.15,
+        17.6
+      ]
+    }
+  ]
+}

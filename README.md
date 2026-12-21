@@ -11,6 +11,7 @@ Projek dalam repo ini:
 - **[Doa Rejab 19 Dis](doa-rejab-19dis/)**: 5 ilustrasi, doa Rejab (Arab, rumi, maksud), 30s.
 - **[Rejab Bulan Haram 21 Dis](bulan-haram-21dis/)**: 6 ilustrasi, 4 bulan haram (At-Taubah: 36), 55s.
 - **[Rejab Bulan Haram 21 Dis (30s)](bulan-haram-21dis-30s/)**: versi pendek, skrip ringkas, latar nasyid, 30s.
+- [`rejab-soalan-22dis/`](rejab-soalan-22dis/): Amalan pilihan Rejab, soalan engagement 1–5 (22 Dis, 30s)
 - **[Panduan Buku Rejab 20 Dis](buku-rejab-20dis/)**: buku Rejab, Syaaban & Ramadan + kartun 5 amalan, 47s (tanpa beg kuning).
 - **[Tarbiyah Journey 20 Dis](tarbiyah-journey-20dis/)**: promo buku beg kuning, 3 klip buku + 5 amalan kartun, VO lelaki, 40s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).

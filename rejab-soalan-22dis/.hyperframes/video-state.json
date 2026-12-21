@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "historyId": "ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/chime.wav": {
+      "hash": "2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/2c/2cf3d6439ea96b489b41eab24e5da4d356e1fcedc643ee8a5428d843cb79e820"
+    },
+    "assets/img/1.jpg": {
+      "hash": "8a9f738c345097620c6655bc51e241d11f5db521d57e6125bc5eb6b6b437f047",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/8a/8a9f738c345097620c6655bc51e241d11f5db521d57e6125bc5eb6b6b437f047"
+    },
+    "assets/img/2.jpg": {
+      "hash": "b7de9533988831acceb48fdd441221834acc050636414497c791484dcbfb156c",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/b7/b7de9533988831acceb48fdd441221834acc050636414497c791484dcbfb156c"
+    },
+    "assets/img/3.jpg": {
+      "hash": "d3e353f19ac10836267784357d61bde9baf6595cdaf608df6596476828481213",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/d3/d3e353f19ac10836267784357d61bde9baf6595cdaf608df6596476828481213"
+    },
+    "assets/img/4.jpg": {
+      "hash": "746ee0547fff8454f3053c750bfe8960c5b5e8fc299d0b1f47b8931030b83ad8",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/74/746ee0547fff8454f3053c750bfe8960c5b5e8fc299d0b1f47b8931030b83ad8"
+    },
+    "assets/vo_raw.mp3": {
+      "hash": "ebcd7c8393c8892d77aaf2755496fe11eedd56ba9666cf1527f56c9f91311d26",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/eb/ebcd7c8393c8892d77aaf2755496fe11eedd56ba9666cf1527f56c9f91311d26"
+    },
+    "edit/edl.json": {
+      "hash": "6349978f4a7ce6590a35b86b1a04b2e4fa4bf27df4b43945d9f955bc57ea21a4",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/63/6349978f4a7ce6590a35b86b1a04b2e4fa4bf27df4b43945d9f955bc57ea21a4"
+    },
+    "index.html": {
+      "hash": "2902a069690a20ee9487fc1eab9e25a10f5d772d0c8e1fef0ae1363da3fa6e71",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/29/2902a069690a20ee9487fc1eab9e25a10f5d772d0c8e1fef0ae1363da3fa6e71"
+    },
+    "spec.json": {
+      "hash": "69d447b8cab04fc3b03d5d9b396909d48a7b5df3105c5df7a389e58b98cee32b",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/69/69d447b8cab04fc3b03d5d9b396909d48a7b5df3105c5df7a389e58b98cee32b"
+    },
+    "assets/pad.wav": {
+      "hash": "9dcdf1071dd7318df8e2bece50e00eb69a8f979f0bfe4bc7a287674fcb00bb82",
+      "content": "/root/.cache/hyperframes/history/ba21d8fc-9c57-4fe6-8b8c-787fbaa4ba7c/blobs/9d/9dcdf1071dd7318df8e2bece50e00eb69a8f979f0bfe4bc7a287674fcb00bb82"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e263732f-1735-4de0-8a9d-0e81f47fc467",
+      "completedAt": 1797818402169,
+      "output": "/home/claude/video-claude/rejab-soalan-22dis/out/final.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

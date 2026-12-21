@@ -1,0 +1,156 @@
+{
+ "id": "rejab-soalan-22dis",
+ "title": "Amalan Pilihan Rejab 22 Dis 2026 (12 Rejab 1448H) (30s)",
+ "kicker": "12 Rejab 1448H",
+ "scene_len": 8.0,
+ "xfade": 0.4,
+ "vo_file": "assets/vo_raw.mp3",
+ "scenes": [
+  {
+   "img": "assets/img/1.jpg",
+   "title": "Amalan Mana Pilihan Anda?",
+   "sub": "Pilih satu untuk istiqamah bulan ni",
+   "vo": [
+    0.0,
+    4.22
+   ],
+   "origin": "45% 72%",
+   "scale": [
+    1.0,
+    1.08
+   ],
+   "x": [
+    0,
+    -10
+   ],
+   "len": 5.2,
+   "card_top": 140
+  },
+  {
+   "img": "assets/img/2.jpg",
+   "badge": "1",
+   "title": "Puasa Sunat",
+   "sub": "Latih diri sebelum Ramadan",
+   "vo": [
+    4.47,
+    6.06
+   ],
+   "origin": "62% 46%",
+   "scale": [
+    1.04,
+    1.14
+   ],
+   "x": [
+    0,
+    -10
+   ],
+   "len": 3.9,
+   "card_top": 140
+  },
+  {
+   "img": "assets/img/3.jpg",
+   "badge": "2",
+   "title": "Baca Al-Quran",
+   "sub": "Walau satu muka sehari",
+   "vo": [
+    6.36,
+    8.07
+   ],
+   "origin": "45% 45%",
+   "scale": [
+    1.14,
+    1.04
+   ],
+   "x": [
+    -10,
+    10
+   ],
+   "len": 3.9,
+   "card_top": 140
+  },
+  {
+   "img": "assets/img/4.jpg",
+   "badge": "3",
+   "title": "Solat Sunat",
+   "sub": "Dhuha, rawatib atau tahajud",
+   "vo": [
+    8.46,
+    9.74
+   ],
+   "origin": "50% 39%",
+   "scale": [
+    1.2,
+    1.35
+   ],
+   "x": [
+    0,
+    0
+   ],
+   "len": 3.9,
+   "card_top": 120
+  },
+  {
+   "img": "assets/img/3.jpg",
+   "badge": "4",
+   "title": "Zikir",
+   "sub": "Basahkan lidah setiap hari",
+   "vo": [
+    10.07,
+    11.29
+   ],
+   "origin": "55% 80%",
+   "scale": [
+    1.14,
+    1.04
+   ],
+   "x": [
+    -10,
+    10
+   ],
+   "len": 3.9,
+   "card_top": 140
+  },
+  {
+   "img": "assets/img/2.jpg",
+   "badge": "5",
+   "title": "Sedekah",
+   "sub": "Sedikit tapi berterusan",
+   "vo": [
+    11.51,
+    12.94
+   ],
+   "origin": "45% 80%",
+   "scale": [
+    1.04,
+    1.14
+   ],
+   "x": [
+    0,
+    -10
+   ],
+   "len": 3.9,
+   "card_top": 140
+  }
+ ],
+ "outro": {
+  "img": "assets/img/4.jpg",
+  "title": "Komen 1 Hingga 5",
+  "sub": "Amalan mana anda nak istiqamah?",
+  "cta": "Follow untuk peringatan harian",
+  "vo": [
+   13.15,
+   17.6
+  ],
+  "len": 5.3,
+  "origin": "50% 55%",
+  "scale": [
+   1.08,
+   1.0
+  ],
+  "x": [
+   0,
+   0
+  ],
+  "card_top": 110
+ }
+}
