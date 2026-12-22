@@ -17,6 +17,7 @@ Projek dalam repo ini:
 - **[Tarbiyah Journey 20 Dis](tarbiyah-journey-20dis/)**: promo buku beg kuning, 3 klip buku + 5 amalan kartun, VO lelaki, 40s.
 - **[Yang Besar Itu Nafsu](yang-besar-itu-nafsu/)**: motion teks + 20 ilustrasi vektor ikut rentak lagu, 71s.
 - **[Rumah Mak](rumah-mak/)**: motion teks + 10 ilustrasi vektor ikut rentak lagu, 36s.
+- **[Arah Pulang](arah-pulang/)**: motion teks + 8 ilustrasi vektor ikut rentak lagu, 25s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
