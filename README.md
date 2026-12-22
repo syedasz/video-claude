@@ -15,6 +15,7 @@ Projek dalam repo ini:
 - **[Puasa Isnin & Khamis 23 Dis (30s)](puasa-isnin-khamis-23dis/)**: 6 ilustrasi, 4 poin puasa sunat Isnin dan Khamis, latar nasyid, 30s.
 - **[Panduan Buku Rejab 20 Dis](buku-rejab-20dis/)**: buku Rejab, Syaaban & Ramadan + kartun 5 amalan, 47s (tanpa beg kuning).
 - **[Tarbiyah Journey 20 Dis](tarbiyah-journey-20dis/)**: promo buku beg kuning, 3 klip buku + 5 amalan kartun, VO lelaki, 40s.
+- **[Yang Besar Itu Nafsu](yang-besar-itu-nafsu/)**: motion teks + 20 ilustrasi vektor ikut rentak lagu, 71s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
