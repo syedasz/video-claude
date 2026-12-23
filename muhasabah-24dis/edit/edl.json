@@ -1,0 +1,65 @@
+{
+  "total": 30.0,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Bila Hati Terasa Jauh",
+      "start": 0.0,
+      "end": 5.5,
+      "vo": [
+        0.0,
+        4.55
+      ]
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Letak Telefon",
+      "start": 5.5,
+      "end": 9.9,
+      "vo": [
+        4.95,
+        8.15
+      ]
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Beristighfar",
+      "start": 9.9,
+      "end": 13.9,
+      "vo": [
+        8.4,
+        10.45
+      ]
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Buka <span style=\"white-space:nowrap\">Al-Quran</span>",
+      "start": 13.9,
+      "end": 18.2,
+      "vo": [
+        10.62,
+        13.35
+      ]
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Angkat Tangan",
+      "start": 18.2,
+      "end": 23.1,
+      "vo": [
+        13.65,
+        17.12
+      ]
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Kembalilah <span style=\"white-space:nowrap\">kepada-Nya</span>",
+      "start": 23.1,
+      "end": 30.0,
+      "vo": [
+        17.25,
+        20.69
+      ]
+    }
+  ]
+}

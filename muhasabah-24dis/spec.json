@@ -1,0 +1,22 @@
+{
+ "id": "muhasabah-24dis",
+ "title": "Muhasabah: Bila Hati Terasa Jauh, 24 Dis 2026 (14 Rejab 1448H) (30s)",
+ "kicker": "Renungan Malam",
+ "xfade": 0.4,
+ "vo_file": "assets/vo_raw.mp3",
+ "scenes": [
+  {"img": "assets/img/1.jpg", "title": "Bila Hati Terasa Jauh", "sub": "Walaupun hidup nampak baik",
+   "vo": [0.0, 4.55], "origin": "50% 70%", "scale": [1.0, 1.08], "x": [0, -8], "len": 5.5},
+  {"img": "assets/img/2.jpg", "badge": "1", "title": "Letak Telefon", "sub": "Duduk sekejap, tenangkan diri",
+   "vo": [4.95, 8.15], "origin": "50% 75%", "len": 4.4},
+  {"img": "assets/img/3.jpg", "badge": "2", "title": "Beristighfar", "sub": "Perlahan-lahan, dari hati",
+   "vo": [8.4, 10.45], "origin": "50% 72%", "len": 4.0},
+  {"img": "assets/img/4.jpg", "badge": "3", "title": "Buka <span style=\"white-space:nowrap\">Al-Quran</span>", "sub": "Walau satu muka surat",
+   "vo": [10.62, 13.35], "origin": "50% 75%", "len": 4.3},
+  {"img": "assets/img/5.jpg", "badge": "4", "title": "Angkat Tangan", "sub": "Mengadulah kepada Allah",
+   "vo": [13.65, 17.12], "origin": "50% 72%", "len": 4.9}
+ ],
+ "outro": {"img": "assets/img/6.jpg", "title": "Kembalilah <span style=\"white-space:nowrap\">kepada-Nya</span>", "sub": "Semoga hati kita sentiasa tenang",
+  "cta": "Follow untuk peringatan harian", "vo": [17.25, 20.69], "len": 6.9, "origin": "50% 72%",
+  "scale": [1.08, 1.0], "x": [0, 0]}
+}
