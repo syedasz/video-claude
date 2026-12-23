@@ -19,6 +19,7 @@ Projek dalam repo ini:
 - **[Rumah Mak](rumah-mak/)**: motion teks + 10 ilustrasi vektor ikut rentak lagu, 36s.
 - **[Arah Pulang](arah-pulang/)**: motion teks + 8 ilustrasi vektor ikut rentak lagu, 25s.
 - **[Jual Rumah, Kena Zakat?](zakat-jual-rumah/)**: motion teks + 12 babak ilustrasi vektor ikut sebutan ceramah, 55s.
+- **[Block Dengan Kasih Sayang](block-dengan-kasih-sayang/)**: motion teks + 19 babak ilustrasi vektor ikut sebutan voiceover, 85s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
