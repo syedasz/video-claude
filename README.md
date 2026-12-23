@@ -13,6 +13,7 @@ Projek dalam repo ini:
 - **[Rejab Bulan Haram 21 Dis (30s)](bulan-haram-21dis-30s/)**: versi pendek, skrip ringkas, latar nasyid, 30s.
 - **[Amalan Pilihan Rejab 22 Dis (30s)](rejab-soalan-22dis/)**: 4 ilustrasi, soalan engagement komen 1–5, latar nasyid, 30s.
 - **[Puasa Isnin & Khamis 23 Dis (30s)](puasa-isnin-khamis-23dis/)**: 6 ilustrasi, 4 poin puasa sunat Isnin dan Khamis, latar nasyid, 30s.
+- **[Muhasabah 24 Dis: motion control](muhasabah-24dis-motion-control/)**: 3 prompt Gemini Omni (3 x 10s), skrip VO dan caption. Prompt sahaja, video belum dibuat.
 - **[Panduan Buku Rejab 20 Dis](buku-rejab-20dis/)**: buku Rejab, Syaaban & Ramadan + kartun 5 amalan, 47s (tanpa beg kuning).
 - **[Tarbiyah Journey 20 Dis](tarbiyah-journey-20dis/)**: promo buku beg kuning, 3 klip buku + 5 amalan kartun, VO lelaki, 40s.
 - **[Yang Besar Itu Nafsu](yang-besar-itu-nafsu/)**: motion teks + 20 ilustrasi vektor ikut rentak lagu, 71s.
