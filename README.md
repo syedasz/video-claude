@@ -27,6 +27,7 @@ Projek dalam repo ini:
 - **[Ayah, Rindu](ayah-rindu/)**: motion teks + 10 babak ilustrasi vektor ikut rentak lagu, 54s (versi senyap).
 - **[Suami Yang Tidak Dihargai](suami-tidak-dihargai/)**: motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, 61s.
 - **[Cara Layan Isteri](layan-isteri/)**: motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, muzik latar dibuang, 33s.
+- **[Suara Ayah](suara-ayah/)**: motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 49s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
