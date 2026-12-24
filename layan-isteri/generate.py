@@ -415,7 +415,10 @@ def card(g,cd,t,co,em,al):
         y+=s*.26
 def scene(g,i,t):
     c=g.c;e=ENV[min(len(ENV)-1,int(t*FPS))];u=t-S[i][0];c.set_source_surface(bg(i));c.paint();z=1.01+.004*u+.006*hit(t);c.save();c.translate(540,1300);c.scale(z,z);c.translate(-540,-1300);art(i,g,t,u,e);c.restore();words(i,g,t)
+KREDIT='Kredit: TikTok Firdaus Shurkan'
 def frame(c,t):
+    babak(c,t);g=G(c);c.select_font_face(F,0,1);c.set_font_size(34);w=c.text_extents(KREDIT)[4];g.rr(540-w/2-28,116,w+56,60,30,INK,.5);txt(g,KREDIT,540,158,34,CREAM)
+def babak(c,t):
     g=G(c);i=max(q for q in range(N) if t>=S[q][0]-1e-6);u=t-S[i][0];m=S[i][2];T=.27
     if i and u<T and m!='cut':
         f=sm((u+.02)/T);ex=S[i][0]-.001

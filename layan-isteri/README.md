@@ -4,6 +4,7 @@ Video 9:16, 1080×1920, 30 fps, 33s. Teks dan imej ikut masa sebutan voiceover t
 
 - Hasil: `layan-isteri-final.mp4`
 - Suara: `audio/voiceover-bersih.mp3`. Muzik, nyanyian latar dan bunyi penutup dalam audio asal sudah dibuang. Tiada muzik baharu ditambah.
+- Kredit voiceover: TikTok Firdaus Shurkan (dipaparkan di bahagian atas sepanjang video, ubah di `KREDIT` dalam `generate.py`).
 - Motif: **paip rezeki**. Syiling tersangkut di belakang batu, kanta pembesar mencari puncanya, dan pada babak akhir batu tercabut lalu rezeki mengalir semula.
 
 | Mula | Teks | Imej |
