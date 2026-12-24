@@ -1,0 +1,47 @@
+{
+  "total": 30.0,
+  "scenes": [
+    {
+      "img": "assets/img/1.jpg",
+      "title": "Dah Selawat<br>Hari Ini?",
+      "start": 0.0,
+      "end": 4.6,
+      "vo": null
+    },
+    {
+      "img": "assets/img/2.jpg",
+      "title": "Perintah Allah",
+      "start": 4.6,
+      "end": 9.4,
+      "vo": null
+    },
+    {
+      "img": "assets/img/3.jpg",
+      "title": "Sekali Dibalas 10",
+      "start": 9.4,
+      "end": 14.4,
+      "vo": null
+    },
+    {
+      "img": "assets/img/4.jpg",
+      "title": "Lebihkan Hari Jumaat",
+      "start": 14.4,
+      "end": 19.2,
+      "vo": null
+    },
+    {
+      "img": "assets/img/5.jpg",
+      "title": "Ringkas Sahaja",
+      "start": 19.2,
+      "end": 24.4,
+      "vo": null
+    },
+    {
+      "img": "assets/img/6.jpg",
+      "title": "Mulakan 10 Kali, Sekarang",
+      "start": 24.4,
+      "end": 30.0,
+      "vo": null
+    }
+  ]
+}
