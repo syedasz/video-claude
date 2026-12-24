@@ -25,6 +25,7 @@ Projek dalam repo ini:
 - **[Block Dengan Kasih Sayang](block-dengan-kasih-sayang/)**: motion teks + 19 babak ilustrasi vektor ikut sebutan voiceover, 85s.
 - **[Rezeki Bukan Duit Semata-mata](rezeki-bukan-duit/)**: motion teks + 22 babak ilustrasi vektor ikut sebutan voiceover, 95s.
 - **[Ayah, Rindu](ayah-rindu/)**: motion teks + 10 babak ilustrasi vektor ikut rentak lagu, 54s (versi senyap).
+- **[Suami Yang Tidak Dihargai](suami-tidak-dihargai/)**: motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, 61s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
