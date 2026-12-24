@@ -28,6 +28,7 @@ Projek dalam repo ini:
 - **[Suami Yang Tidak Dihargai](suami-tidak-dihargai/)**: motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, 61s.
 - **[Cara Layan Isteri](layan-isteri/)**: motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, muzik latar dibuang, 33s.
 - **[Suara Ayah](suara-ayah/)**: motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 49s.
+- **[EP02: Kebaikan Isteri](kebaikan-isteri/)**: sambungan Suara Ayah, motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 55s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
