@@ -1,0 +1,26 @@
+{
+  "name": "anniversary-ke-8-remotion",
+  "version": "1.0.0",
+  "description": "Happy Anniversary ke-8: 15s Remotion motion graphics",
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx Anniversary out/happy-anniversary-8-sayang.mp4",
+    "still": "remotion still src/index.tsx Anniversary out/still.png --frame=440",
+    "check": "tsc -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/fonts": "^4.0.551",
+    "@remotion/paths": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/pinyon-script": "^5.3.1",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}

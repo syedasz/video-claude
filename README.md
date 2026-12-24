@@ -30,6 +30,7 @@ Projek dalam repo ini:
 - **[Suara Ayah](suara-ayah/)**: motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 49s.
 - **[EP02: Kebaikan Isteri](kebaikan-isteri/)**: sambungan Suara Ayah, motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 55s.
 - **[Ikhlas, Semut Hitam](ikhlas-semut-hitam/)**: motion teks + 25 babak ilustrasi vektor ikut sebutan voiceover, muzik latar dibuang, 48s.
+- **[Happy Anniversary ke-8 (Remotion)](anniversary-ke-8-remotion/)**: motion graphics prosedural, angka 8, reben, cincin dan hati emas, tanpa bunyi, 15s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
