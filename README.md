@@ -38,6 +38,7 @@ Projek dalam repo ini:
 - **[EP08: Maaf yang Terlihat pada Perbuatan](bulatan-biru/)**: siri Indahnya Rumah Tangga, motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 49s.
 - **[EP09: Sejadah di Sebelahmu](dua-sejadah/)**: siri Indahnya Rumah Tangga, motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 51s.
 - **[EP10: Bila Rambut Kita Sama-Sama Memutih](tangan-yang-sama/)**: siri Indahnya Rumah Tangga, motion teks + 12 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 51s.
+- **[Rumah Pusaka Ayah](rumah-pusaka-ayah/)**: motion teks + 26 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 91s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
