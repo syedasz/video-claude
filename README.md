@@ -49,6 +49,7 @@ Projek dalam repo ini:
 - **[Bunga Cepat Layu? 3 Langkah](bunga-cepat-layu/)**: TFlorist topik 1, tip jaga bunga, motion teks + ilustrasi SVG dalam Remotion, VO Aisyah, 30s.
 - **[Rahsia Boke Bulat dan Tak Senget](boke-tak-senget/)**: TFlorist topik 2, teknik lingkaran, motion teks + boke 3D SVG dalam Remotion, VO Aisyah, 30s.
 - **[TFlorist: Tips Gubah Bunga](tflorist-tips-gubah/)**: 5 slide infografik jadi video motion, 4 langkah, VO Aisyah, 54s.
+- **[Cawan Lama Jadi Gubahan Bunga](bunga-dalam-cawan/)**: TFlorist topik 3, gubahan dalam cawan, motion teks + ilustrasi SVG dalam Remotion, VO Aisyah, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
