@@ -1,0 +1,479 @@
+<!doctype html>
+<!-- DIJANA oleh tools/generate.py. Ubah di sana, jangan di sini. -->
+<html lang="ms"><head><meta charset="utf-8"><title>Tips Gubah Bunga TFlorist</title><style>
+@font-face{font-family:BSC;font-weight:600;src:url(assets/fonts/barlow-semi-condensed-latin-600-normal.woff2)}
+@font-face{font-family:BSC;font-weight:800;src:url(assets/fonts/barlow-semi-condensed-latin-800-normal.woff2)}
+@font-face{font-family:Yt;src:url(assets/fonts/yellowtail-latin-400-normal.woff2)}
+html,body{margin:0;background:#efe8e3}*{box-sizing:border-box}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(160deg,#f2ece8,#efe8e3 50%,#eee4df);font-family:BSC;color:#2c3a17}
+#root>*{position:absolute}
+.cn{width:auto}#tl{left:-14px;top:-14px;width:335px;transform-origin:0 0}#tr{right:-14px;top:-14px;width:325px;transform-origin:100% 0}
+#bl{left:-14px;bottom:-14px;width:440px;transform-origin:0 100%}#br{right:-14px;bottom:-14px;width:380px;transform-origin:100% 100%}
+.petal{top:0;opacity:.85}
+.head{left:0;top:215px;width:1080px;text-align:center}
+.step{display:flex;justify-content:center;align-items:center;gap:18px;font-weight:800;font-size:72px;line-height:1;white-space:nowrap}.step span{display:inline-block}
+.sprig{width:72px;fill:none;stroke:#5c7040;stroke-width:2.6;transform-origin:100% 50%}.flip{scale:-1 1;transform-origin:50% 50%}
+.rib{position:relative;width:700px;height:140px;margin:14px auto 0}.rib svg{position:absolute;inset:0;width:100%;height:100%;fill:#c98683;transform-origin:0 50%}
+.rib b{position:relative;display:block;line-height:134px;font-weight:800;font-size:82px;color:#fff;white-space:nowrap}
+.card{left:90px;top:545px;width:900px;height:705px;border-radius:44px;border:10px solid #fff;background:#fff;box-shadow:0 24px 50px rgba(80,55,40,.22);transform-origin:50% 60%}
+.im{position:absolute;inset:0;border-radius:34px;overflow:hidden}.im img{width:100%;height:100%;object-fit:cover;display:block}
+.half{width:470px;height:660px}.l{left:55px}.rr{left:555px}
+.third{width:322px;height:620px;top:610px}.t0{left:37px}.t1{left:379px}.t2{left:721px}
+.wide{left:210px;width:660px;height:395px}.w1{top:510px}.w2{top:925px}.w1 img,.w2 img{object-position:50% 40%}
+.tall{left:190px;width:700px}
+#c0 img{position:absolute;inset:0}
+.cap{left:70px;top:1300px;width:940px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:70px;line-height:1.16;text-wrap:balance}
+.cap .w{display:inline-block}.cap .k{font-weight:800;color:#b45f62}
+#dots{left:290px;top:1532px;width:500px;display:flex;gap:16px}#dots i{flex:1;height:12px;border-radius:9px;background:#dccfc6;overflow:hidden}#dots u{display:block;height:100%;background:#5c7040;transform-origin:0 0}
+.tag{position:absolute;background:#3b4a22;color:#fff;font-weight:800;font-size:54px;line-height:1;padding:14px 26px 18px;border-radius:40px;text-align:center;box-shadow:0 8px 20px rgba(40,40,20,.25)}
+.big{font-size:120px;background:#c98683;border-radius:50px;padding:14px 34px 24px 44px}.sm{font-size:44px;background:#5f93a8}
+.num{width:110px;height:110px;border-radius:50%;background:#c98683;font-size:76px;padding:12px 0 0;border:6px solid #fff}
+.ic{background:none;padding:0;box-shadow:none;width:112px;height:112px}.ic svg{width:100%;display:block}.st{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.gl{position:absolute;width:150px;left:560px;top:520px;fill:#fff;filter:drop-shadow(0 0 14px #fff)}
+#cut{stroke-dasharray:1}.ov{position:absolute;inset:0;width:100%;height:100%;overflow:visible}#cut{stroke:#c0474c;stroke-width:10;fill:none;stroke-linecap:round}
+.water{position:absolute;border-radius:0 0 34px 34px;overflow:hidden;left:0;bottom:0;width:880px;height:260px}.water svg{position:absolute;left:0;width:1760px;height:260px;fill:#7fb6cc;opacity:.55}
+
+.stp{position:absolute;left:0;right:0;bottom:-48px;display:flex;justify-content:center;gap:34px}.stp i{width:86px;height:86px;border-radius:50%;background:#fff;color:#3b4a22;font:800 54px/80px BSC;text-align:center;box-shadow:0 6px 16px rgba(60,50,30,.3)}
+.lv{position:absolute;left:26px;display:flex;align-items:center}.lv b{background:#c98683;color:#fff;font-weight:800;font-size:46px;line-height:1;padding:10px 24px 15px;border-radius:30px}.lv u{height:0;border-top:5px dashed #7d4d4b;transform-origin:0 0}
+.sw{position:absolute;left:0;right:0;bottom:-18px;display:flex;justify-content:center;gap:10px}.sw i{width:62px;height:62px;border-radius:50%;border:5px solid #fff;box-shadow:0 4px 10px rgba(60,50,30,.3)}
+.bub{position:absolute;bottom:60px;border-radius:50%;border:3px solid #fff;background:rgba(255,255,255,.4)}
+.day{display:flex;flex-direction:column;align-items:center;background:#5f93a8;border-radius:40px;padding:18px 24px 20px}.day span{width:110px;height:110px;display:block}.rf{fill:none;stroke:#fff;stroke-width:11;stroke-linecap:round}
+.sun{position:absolute;width:210px;left:14px;top:14px;fill:#f2b632;filter:drop-shadow(0 0 16px #ffe9a8)}
+.gas{position:absolute;width:76px;height:76px;border-radius:50%;background:radial-gradient(#a8bf6a,rgba(168,191,106,.15))}
+#hook{left:0;top:0;width:1080px;height:1920px}.arch{position:absolute;left:215px;top:640px;width:650px;height:640px;border-radius:325px 325px 40px 40px;overflow:hidden;border:12px solid #fff;box-shadow:0 26px 60px rgba(80,55,40,.28)}.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.ht{position:absolute;top:135px;width:1080px;text-align:center;line-height:.92}.ht span{display:block}.hs{font-family:Yt;font-size:140px;color:#c27a78;line-height:.9}.hb{font-weight:800;font-size:196px;line-height:.84;letter-spacing:-2px}.pk{color:#b45f62}
+.hchip{position:absolute;left:290px;top:1200px;width:500px;text-align:center;background:#c98683;color:#fff;font-weight:800;font-size:64px;line-height:1;padding:20px 0 28px;border-radius:60px;border:8px solid #fff}
+#out{left:0;top:0;width:1080px;height:1920px;text-align:center}.logo{width:620px;height:620px;margin:215px auto 0;border-radius:50%;overflow:hidden;border:12px solid #fff;box-shadow:0 24px 60px rgba(80,55,40,.2);background:#fdf8f6}.logo img{width:100%;height:100%;object-fit:cover}
+.senang{font-family:Yt;font-size:140px;color:#b96f6e;line-height:1.25;margin-top:24px}
+.btn{width:720px;margin:26px auto 0;display:flex;align-items:center;justify-content:center;gap:22px;background:#3b4a22;color:#fff;font-weight:800;font-size:68px;line-height:1;padding:26px 0 32px;border-radius:70px;box-shadow:0 14px 30px rgba(50,60,20,.28)}.btn svg{width:62px}#bt2{background:#c98683}
+.more{font-weight:600;font-size:50px;margin-top:34px}
+</style></head><body>
+<div id="root" data-composition-id="tflorist" data-start="0" data-duration="53.6" data-width="1080" data-height="1920">
+<audio id="vo" data-start="0.25" data-duration="51.7" data-media-start="0" data-track-index="1" data-volume="1" src="assets/vo.mp3"></audio>
+<audio id="mus" data-start="0" data-duration="53.6" data-media-start="0" data-track-index="2" data-volume="1" src="assets/music-sfx.mp3"></audio>
+<img class="cn" id="tl" src="assets/img/tl.png"><img class="cn" id="tr" src="assets/img/tr.png"><img class="cn" id="bl" src="assets/img/bl.png"><img class="cn" id="br" src="assets/img/br.png">
+<div id="hook"><div class="arch"><img src="assets/img/jambangan.jpg"></div>
+<div class="ht"><span class="hs">Tips</span><span class="hb">GUBAH</span><span class="hb pk">BUNGA</span></div>
+<div class="hchip">4 langkah mudah</div></div>
+<div class="cap" id="cap1"><div><span class="w" data-t="0.25">Nak</span> <span class="w" data-t="0.482">gubah</span> <span class="w" data-t="0.807">bunga</span> <span class="w" data-t="1.132">cantik</span> <span class="w k" data-t="1.503">macam florist?</span></div></div>
+<div class="cap" id="cap2"><div><span class="w" data-t="2.82">Ikut</span> <span class="w k" data-t="3.069">empat langkah</span> <span class="w" data-t="3.775">mudah</span> <span class="w" data-t="4.066">ni!</span></div></div>
+<div class="head" id="h1"><div class="step"><svg class="sprig" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg><span>LANGKAH PERTAMA</span><svg class="sprig flip" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg></div><div class="rib"><svg viewBox="0 0 700 150" preserveAspectRatio="none"><path d="M14 20C120 6 300 14 470 9 560 5 640 12 690 14 676 40 700 60 684 84 700 108 672 124 688 138 520 146 330 134 180 143 110 146 50 140 10 136 30 112 2 92 20 70 0 52 30 38 14 20Z"/></svg><b>Persediaan</b></div></div>
+<div class="card " id="a1" style=""><div class="im"><img src="assets/img/gunting.jpg" style="transform-origin:60% 75%"></div><svg class="gl" viewBox="0 0 100 100"><path d="M50 0C53 38 62 47 100 50 62 53 53 62 50 100 47 62 38 53 0 50 38 47 47 38 50 0Z"/></svg></div>
+<div class="card " id="a2" style=""><div class="im"><img src="assets/img/serong.jpg" style="transform-origin:60% 60%"></div><svg class="ov" viewBox="0 0 900 705"><path id="cut" d="M400 492L850 668" pathLength="1"/></svg><div class="tag big" id="deg" style="right:54px;top:60px">45°</div></div>
+<div class="card " id="a3" style=""><div class="im"><img src="assets/img/daun.jpg" style="transform-origin:50% 60%"></div><div class="im"><div class="water"><svg viewBox="0 0 1800 260" preserveAspectRatio="none"><path d="M0 24Q112 0 225 24T450 24T675 24T900 24T1125 24T1350 24T1575 24T1800 24V260H0Z"/></svg></div></div><div class="tag sm" id="wl" style="left:40px;bottom:232px">Paras air</div></div>
+<div class="cap" id="cap3"><div><span class="w" data-t="6.96">Guna</span> <span class="w" data-t="7.243">gunting</span> <span class="w" data-t="7.666">atau</span> <span class="w" data-t="7.949">pisau</span> <span class="w k" data-t="8.279">yang tajam</span></div></div>
+<div class="cap" id="cap4"><div><span class="w" data-t="9.49">Potong</span> <span class="w" data-t="9.989">batang</span> <span class="w k" data-t="10.488">serong 45 darjah</span></div></div>
+<div class="cap" id="cap5"><div><span class="w k" data-t="12.23">Buang daun</span> <span class="w" data-t="12.901">yang</span> <span class="w" data-t="13.188">akan</span> <span class="w" data-t="13.476">terendam</span> <span class="w" data-t="13.955">dalam</span> <span class="w" data-t="14.29">air</span></div></div>
+<div class="head" id="h2"><div class="step"><svg class="sprig" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg><span>LANGKAH KEDUA</span><svg class="sprig flip" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg></div><div class="rib"><svg viewBox="0 0 700 150" preserveAspectRatio="none"><path d="M14 20C120 6 300 14 470 9 560 5 640 12 690 14 676 40 700 60 684 84 700 108 672 124 688 138 520 146 330 134 180 143 110 146 50 140 10 136 30 112 2 92 20 70 0 52 30 38 14 20Z"/></svg><b>Bekas &amp; Susunan</b></div></div>
+<div class="card half l" id="b1" style=""><div class="im"><img src="assets/img/pasu-rendah.jpg" style="transform-origin:50% 90%"></div><div class="tag " id="bt1" style="left:50%;margin-left:-105px;top:34px;width:210px">Rendah</div></div>
+<div class="card half rr" id="b2" style=""><div class="im"><img src="assets/img/pasu-tinggi.jpg" style="transform-origin:50% 90%"></div><div class="tag " id="bt2" style="left:50%;margin-left:-105px;top:34px;width:210px">Tinggi</div></div>
+<div class="card" id="c0"><div class="im"><img id="ci1" src="assets/img/susun1.jpg"><img id="ci2" src="assets/img/susun2.jpg"><img id="ci3" src="assets/img/susun3.jpg"></div><div class="stp"><i id="p1">1</i><i id="p2">2</i><i id="p3">3</i></div></div>
+<div class="cap" id="cap6"><div><span class="w k" data-t="17.97">Pasu rendah</span> <span class="w" data-t="18.642">untuk</span> <span class="w" data-t="18.955">gubahan</span> <span class="w" data-t="19.358">lebar</span></div></div>
+<div class="cap" id="cap7"><div><span class="w k" data-t="20.18">Pasu tinggi</span> <span class="w" data-t="20.803">untuk</span> <span class="w" data-t="21.094">gaya</span> <span class="w" data-t="21.343">tegak</span></div></div>
+<div class="cap" id="cap8"><div><span class="w" data-t="22.18">Mula</span> <span class="w" data-t="22.44">dengan</span> <span class="w k" data-t="22.787">daun besar</span></div></div>
+<div class="cap" id="cap9"><div><span class="w" data-t="23.84">Tambah</span> <span class="w k" data-t="24.208">bunga fokus</span></div></div>
+<div class="cap" id="cap10"><div><span class="w" data-t="25.25">Akhiri</span> <span class="w" data-t="25.68">dengan</span> <span class="w k" data-t="26.111">bunga pengisi</span></div></div>
+<div class="head" id="h3"><div class="step"><svg class="sprig" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg><span>LANGKAH KETIGA</span><svg class="sprig flip" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg></div><div class="rib"><svg viewBox="0 0 700 150" preserveAspectRatio="none"><path d="M14 20C120 6 300 14 470 9 560 5 640 12 690 14 676 40 700 60 684 84 700 108 672 124 688 138 520 146 330 134 180 143 110 146 50 140 10 136 30 112 2 92 20 70 0 52 30 38 14 20Z"/></svg><b>Reka Bentuk</b></div></div>
+<div class="card third t0" id="d0" style=""><div class="im"><img src="assets/img/g3.jpg" style="transform-origin:50% 100%"></div><div class="tag num" id="n0" style="left:50%;margin-left:-55px;top:-55px">3</div></div>
+<div class="card third t1" id="d1" style=""><div class="im"><img src="assets/img/g5.jpg" style="transform-origin:50% 100%"></div><div class="tag num" id="n1" style="left:50%;margin-left:-55px;top:-55px">5</div></div>
+<div class="card third t2" id="d2" style=""><div class="im"><img src="assets/img/g7.jpg" style="transform-origin:50% 100%"></div><div class="tag num" id="n2" style="left:50%;margin-left:-55px;top:-55px">7</div></div>
+<div class="card " id="f1" style=""><div class="im"><img src="assets/img/tinggi.jpg" style="transform-origin:70% 100%"></div><div class="lv" id="lv1" style="top:70px"><b>Tinggi</b><u style="width:330px"></u></div><div class="lv" id="lv2" style="top:275px"><b>Sederhana</b><u style="width:190px"></u></div><div class="lv" id="lv3" style="top:480px"><b>Rendah</b><u style="width:130px"></u></div></div>
+<div class="card wide w1" id="g1" style=""><div class="im"><img src="assets/img/seimbang.jpg" style="transform-origin:50% 90%"></div><div class="sw"><i style="background:#d98d88"></i><i style="background:#fff"></i><i style="background:#47552a"></i></div><div class="tag ic" id="ok" style="right:-26px;top:-26px"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#4c7a34"/><path d="M17 31l9 9 18-19" class="st"/></svg></div></div>
+<div class="card wide w2" id="g2" style=""><div class="im"><img src="assets/img/campur.jpg" style="transform-origin:50% 90%"></div><div class="sw"><i style="background:#e9602c"></i><i style="background:#d9372b"></i><i style="background:#efbf3a"></i><i style="background:#6d4596"></i><i style="background:#2f5a92"></i><i style="background:#e8627c"></i></div><div class="tag ic" id="no" style="right:-26px;top:-26px"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#c8282b"/><path d="M20 20l20 20M40 20L20 40" class="st"/></svg></div></div>
+<div class="cap" id="cap11"><div><span class="w" data-t="29.85">Guna</span> <span class="w k" data-t="30.138">nombor ganjil</span></div></div>
+<div class="cap" id="cap12"><div><span class="w k" data-t="31.41">Tiga,</span> <span class="w k" data-t="31.889">lima,</span> <span class="w" data-t="32.368">atau</span> <span class="w k" data-t="32.687">tujuh</span> <span class="w" data-t="33.167">tangkai</span></div></div>
+<div class="cap" id="cap13"><div><span class="w k" data-t="34.23">Pelbagaikan</span> <span class="w" data-t="34.889">ketinggian</span></div></div>
+<div class="cap" id="cap14"><div><span class="w" data-t="35.73">Pilih</span> <span class="w k" data-t="36.149">satu warna</span> <span class="w" data-t="36.986">dominan</span></div></div>
+<div class="head" id="h4"><div class="step"><svg class="sprig" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg><span>LANGKAH AKHIR</span><svg class="sprig flip" viewBox="0 0 90 44"><path d="M4 22H88"/><path d="M70 22C60 4 44 4 36 6 40 18 54 24 70 22ZM70 22C60 40 44 40 36 38 40 26 54 20 70 22ZM40 22C32 8 18 8 10 10 14 20 26 24 40 22ZM40 22C32 36 18 36 10 34 14 24 26 20 40 22Z"/></svg></div><div class="rib"><svg viewBox="0 0 700 150" preserveAspectRatio="none"><path d="M14 20C120 6 300 14 470 9 560 5 640 12 690 14 676 40 700 60 684 84 700 108 672 124 688 138 520 146 330 134 180 143 110 146 50 140 10 136 30 112 2 92 20 70 0 52 30 38 14 20Z"/></svg><b>Penjagaan</b></div></div>
+<div class="card tall" id="k1" style=""><div class="im"><img src="assets/img/jambangan.jpg" style="transform-origin:50% 70%"></div><i class="bub" style="left:235px;width:18px;height:18px"></i><i class="bub" style="left:280px;width:12px;height:12px"></i><i class="bub" style="left:310px;width:22px;height:22px"></i><i class="bub" style="left:345px;width:14px;height:14px"></i><i class="bub" style="left:385px;width:18px;height:18px"></i><i class="bub" style="left:262px;width:10px;height:10px"></i><i class="bub" style="left:330px;width:11px;height:11px"></i><div class="tag day" id="day" style="right:40px;bottom:50px"><span id="rf"><svg viewBox="0 0 100 100"><path d="M82 50A32 32 0 1 1 70 25" class="rf"/><path d="M58 24L80 30 84 8Z" fill="#fff"/></svg></span><b>2 hari</b></div></div>
+<div class="card half l" id="l1" style=""><div class="im"><img src="assets/img/cahaya.jpg" style="transform-origin:50% 60%"></div><svg class="sun" viewBox="-100 -100 200 200"><circle r="38"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(0)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(45)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(90)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(135)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(180)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(225)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(270)"/><rect x="-6" y="-88" width="12" height="32" rx="6" transform="rotate(315)"/></svg><div class="tag ic" id="x1" style="right:-24px;top:-28px"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#c8282b"/><path d="M20 20l20 20M40 20L20 40" class="st"/></svg></div></div>
+<div class="card half rr" id="l2" style=""><div class="im"><img src="assets/img/buah.jpg" style="transform-origin:50% 70%"></div><i class="gas" style="left:190px;top:430px"></i><i class="gas" style="left:260px;top:470px"></i><i class="gas" style="left:320px;top:410px"></i><i class="gas" style="left:230px;top:380px"></i><div class="tag ic" id="x2" style="right:-24px;top:-28px"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#c8282b"/><path d="M20 20l20 20M40 20L20 40" class="st"/></svg></div></div>
+<div class="cap" id="cap15"><div><span class="w" data-t="40.31">Tukar</span> <span class="w" data-t="40.699">air</span> <span class="w k" data-t="40.976">setiap 2 hari</span></div></div>
+<div class="cap" id="cap16"><div><span class="w" data-t="42.33">Jauhkan</span> <span class="w k" data-t="42.84">cahaya matahari</span> <span class="w" data-t="43.917">&amp;</span> <span class="w k" data-t="44.314">buah-buahan</span></div></div>
+<div id="out"><div class="logo"><img src="assets/img/logo.jpg"></div><div class="senang">Senang, kan?</div><div class="btn" id="bt1"><svg viewBox="0 0 40 40"><path d="M10 5h20v30L20 27 10 35Z" fill="#fff"/></svg><span>Simpan video ni</span></div><div class="btn" id="bt2"><svg viewBox="0 0 40 40"><path d="M20 7v26M7 20h26" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg><span>Follow TFLORIST</span></div><div class="more">Lebih banyak tip gubahan bunga</div></div>
+<div id="dots"><i><u id="dt0"></u></i><i><u id="dt1"></u></i><i><u id="dt2"></u></i><i><u id="dt3"></u></i></div>
+<svg class="petal" id="pt0" style="left:504px;width:27px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt1" style="left:22px;width:37px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt2" style="left:147px;width:28px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt3" style="left:205px;width:30px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt4" style="left:796px;width:34px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt5" style="left:63px;width:33px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt6" style="left:30px;width:28px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt7" style="left:989px;width:38px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt8" style="left:762px;width:38px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt9" style="left:272px;width:25px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt10" style="left:100px;width:32px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt11" style="left:91px;width:28px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt12" style="left:946px;width:37px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt13" style="left:567px;width:36px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt14" style="left:102px;width:38px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt15" style="left:0px;width:24px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt16" style="left:988px;width:27px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt17" style="left:204px;width:32px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt18" style="left:250px;width:24px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt19" style="left:42px;width:40px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt20" style="left:304px;width:24px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt21" style="left:927px;width:35px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt22" style="left:986px;width:24px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt23" style="left:99px;width:34px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt24" style="left:40px;width:38px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt25" style="left:39px;width:27px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt26" style="left:399px;width:34px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt27" style="left:778px;width:40px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt28" style="left:112px;width:28px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt29" style="left:643px;width:27px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt30" style="left:563px;width:26px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt31" style="left:1030px;width:31px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt32" style="left:931px;width:31px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt33" style="left:993px;width:38px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt34" style="left:941px;width:36px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt35" style="left:993px;width:38px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt36" style="left:28px;width:25px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt37" style="left:649px;width:34px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt38" style="left:117px;width:32px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt39" style="left:1016px;width:37px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt40" style="left:28px;width:33px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt41" style="left:945px;width:32px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt42" style="left:208px;width:37px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt43" style="left:370px;width:48px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt44" style="left:778px;width:67px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt45" style="left:308px;width:58px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt46" style="left:289px;width:61px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt47" style="left:21px;width:45px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt48" style="left:25px;width:45px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt49" style="left:331px;width:45px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt50" style="left:526px;width:49px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt51" style="left:556px;width:76px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt52" style="left:156px;width:46px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt53" style="left:717px;width:56px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt54" style="left:505px;width:44px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt55" style="left:411px;width:58px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt56" style="left:359px;width:59px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt57" style="left:708px;width:53px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt58" style="left:805px;width:75px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt59" style="left:98px;width:68px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt60" style="left:165px;width:56px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt61" style="left:256px;width:71px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt62" style="left:435px;width:49px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt63" style="left:21px;width:61px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt64" style="left:86px;width:44px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt65" style="left:72px;width:58px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt66" style="left:402px;width:67px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt67" style="left:70px;width:66px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt68" style="left:969px;width:50px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt69" style="left:776px;width:56px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt70" style="left:423px;width:50px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt71" style="left:360px;width:68px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt72" style="left:370px;width:60px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt73" style="left:442px;width:73px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt74" style="left:608px;width:48px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt75" style="left:476px;width:59px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt76" style="left:521px;width:65px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt77" style="left:554px;width:46px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e6b3a6"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt78" style="left:258px;width:42px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt79" style="left:134px;width:59px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt80" style="left:328px;width:57px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt81" style="left:49px;width:59px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt82" style="left:253px;width:63px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#e9a0a8"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt83" style="left:425px;width:58px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt84" style="left:218px;width:54px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#f6d3d2"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt85" style="left:937px;width:66px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt86" style="left:1017px;width:66px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+<svg class="petal" id="pt87" style="left:749px;width:47px" viewBox="0 0 40 50"><path d="M20 2C34 12 40 30 20 48 0 30 6 12 20 2Z" fill="#efb7bb"/><path d="M20 8Q22 28 20 44" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="1.5"/></svg>
+</div>
+<script src="assets/gsap.min.js"></script><script>
+gsap.defaults({transformPerspective:1400});
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#hook .arch",{y:60,scale:.94},{y:0,scale:1,duration:1,ease:"power3.out"},0);tl.fromTo("#hook .arch img",{scale:1.22},{scale:1.02,duration:4.66,ease:"power1.out"},0);
+gsap.utils.toArray("#hook .ht span").forEach((e,i)=>tl.fromTo(e,{y:50,scale:.9,rotation:i%2?2:-3},{y:0,scale:1,rotation:0,duration:.6,ease:"back.out(2)"},i*.09));
+tl.fromTo("#hook .hchip",{scale:0},{scale:1,duration:.5,ease:"back.out(2.2)"},2.82);tl.to("#hook .hchip",{scale:1.07,duration:.25,yoyo:true,repeat:3},3.42);
+tl.to("#hook",{scale:1.08,opacity:0,duration:.32,ease:"power2.in"},4.34);tl.set("#hook",{autoAlpha:0},4.66);
+gsap.set("#cap1",{autoAlpha:0});tl.set("#cap1",{autoAlpha:1},0.2);tl.to("#cap1",{autoAlpha:0,y:-16,duration:.2},2.57);
+document.querySelectorAll("#cap1 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap2",{autoAlpha:0});tl.set("#cap2",{autoAlpha:1},2.77);tl.to("#cap2",{autoAlpha:0,y:-16,duration:.2},4.46);
+document.querySelectorAll("#cap2 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#h1",{autoAlpha:0});tl.set("#h1",{autoAlpha:1},4.74);tl.fromTo("#h1 .step span",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.7)"},4.74);tl.fromTo("#h1 .sprig",{opacity:0,scale:.2},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},4.94);tl.fromTo("#h1 .rib svg",{scaleX:0},{scaleX:1,duration:.45,ease:"power3.out"},5.81);tl.fromTo("#h1 .rib b",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},5.98);tl.to("#h1",{autoAlpha:0,y:-50,duration:.3,ease:"power2.in"},14.8);
+gsap.set("#a1",{autoAlpha:0});tl.set("#a1",{autoAlpha:1},4.99);
+tl.fromTo("#a1",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},4.99);
+tl.to("#a1",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},9.06);tl.set("#a1",{autoAlpha:0},9.41);
+tl.fromTo("#a1 .im img",{scale:1.0},{scale:1.16,duration:4.42,ease:"none"},4.99);
+tl.fromTo("#a1 .gl",{scale:0,rotation:0,opacity:1},{scale:1,rotation:90,duration:.4,ease:"power2.out",yoyo:true,repeat:3},7.96);
+tl.fromTo("#deg",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},10.64);
+gsap.set("#a2",{autoAlpha:0});tl.set("#a2",{autoAlpha:1},9.41);
+tl.fromTo("#a2",{x:-260,rotationY:28,rotation:-3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},9.41);
+tl.to("#a2",{x:200,rotation:3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},11.8);tl.set("#a2",{autoAlpha:0},12.15);
+tl.fromTo("#a2 .im img",{scale:1.0},{scale:1.0,duration:2.74,ease:"none"},9.41);
+tl.fromTo("#cut",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:.7,ease:"power2.inOut"},10.040000000000001);
+tl.fromTo("#wl",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},13.68);
+gsap.set("#a3",{autoAlpha:0});tl.set("#a3",{autoAlpha:1},12.15);
+tl.fromTo("#a3",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},12.15);
+tl.to("#a3",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},14.75);tl.set("#a3",{autoAlpha:0},15.1);
+tl.fromTo("#a3 .im img",{scale:1.02},{scale:1.1,duration:2.95,ease:"none"},12.15);
+tl.fromTo("#a3 .water",{y:270},{y:0,duration:1.1,ease:"power2.out"},12.98);tl.fromTo("#a3 .water svg",{x:0},{x:-450,duration:3.2,ease:"none"},12.23);
+gsap.set("#cap3",{autoAlpha:0});tl.set("#cap3",{autoAlpha:1},6.91);tl.to("#cap3",{autoAlpha:0,y:-16,duration:.2},9.21);
+document.querySelectorAll("#cap3 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap4",{autoAlpha:0});tl.set("#cap4",{autoAlpha:1},9.44);tl.to("#cap4",{autoAlpha:0,y:-16,duration:.2},11.95);
+document.querySelectorAll("#cap4 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap5",{autoAlpha:0});tl.set("#cap5",{autoAlpha:1},12.18);tl.to("#cap5",{autoAlpha:0,y:-16,duration:.2},14.9);
+document.querySelectorAll("#cap5 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#h2",{autoAlpha:0});tl.set("#h2",{autoAlpha:1},15.1);tl.fromTo("#h2 .step span",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.7)"},15.1);tl.fromTo("#h2 .sprig",{opacity:0,scale:.2},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},15.3);tl.fromTo("#h2 .rib svg",{scaleX:0},{scaleX:1,duration:.45,ease:"power3.out"},16.17);tl.fromTo("#h2 .rib b",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},16.34);tl.to("#h2",{autoAlpha:0,y:-50,duration:.3,ease:"power2.in"},27.14);
+tl.fromTo("#bt1",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},17.97);
+gsap.set("#b1",{autoAlpha:0});tl.set("#b1",{autoAlpha:1},15.43);
+tl.fromTo("#b1",{x:-260,rotationY:28,rotation:-3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},15.43);
+tl.to("#b1",{x:200,rotation:3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},21.75);tl.set("#b1",{autoAlpha:0},22.1);
+tl.fromTo("#b1 .im img",{scale:1.02},{scale:1.12,duration:6.67,ease:"none"},15.43);
+tl.fromTo("#bt2",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},20.18);
+gsap.set("#b2",{autoAlpha:0});tl.set("#b2",{autoAlpha:1},15.58);
+tl.fromTo("#b2",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},15.58);
+tl.to("#b2",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},21.75);tl.set("#b2",{autoAlpha:0},22.1);
+tl.fromTo("#b2 .im img",{scale:1.02},{scale:1.12,duration:6.52,ease:"none"},15.58);
+tl.to("#b1",{scale:1.06,duration:.3},17.97);tl.to("#b2",{opacity:.45,duration:.3},17.97);tl.to("#b1",{scale:1,opacity:.45,duration:.3},20.18);tl.to("#b2",{scale:1.06,opacity:1,duration:.3},20.18);
+gsap.set("#c0",{autoAlpha:0});tl.set("#c0",{autoAlpha:1},22.1);
+tl.fromTo("#c0",{y:200,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.5,ease:"back.out(1.4)",immediateRender:false},22.1);
+tl.to("#c0",{x:-200,rotation:-3,opacity:0,duration:0.35,ease:"power2.in"},27.09);tl.set("#c0",{autoAlpha:0},27.44);
+tl.fromTo("#ci1",{scale:.94},{scale:1.03,duration:.9,ease:"back.out(1.5)"},22.1);
+tl.fromTo("#ci2",{clipPath:"circle(0% at 50% 62%)",scale:.95},{clipPath:"circle(85% at 50% 62%)",scale:1.03,duration:.75,ease:"power2.out"},23.84);
+tl.fromTo("#ci3",{clipPath:"circle(0% at 50% 62%)",scale:.95},{clipPath:"circle(85% at 50% 62%)",scale:1.03,duration:.75,ease:"power2.out"},25.25);
+tl.to("#p1",{backgroundColor:"#3b4a22",color:"#fff",scale:1.18,duration:.3,ease:"power2.out"},22.18);
+tl.to("#p2",{backgroundColor:"#3b4a22",color:"#fff",scale:1.18,duration:.3,ease:"power2.out"},23.84);
+tl.to("#p3",{backgroundColor:"#3b4a22",color:"#fff",scale:1.18,duration:.3,ease:"power2.out"},25.25);
+gsap.set("#cap6",{autoAlpha:0});tl.set("#cap6",{autoAlpha:1},17.92);tl.to("#cap6",{autoAlpha:0,y:-16,duration:.2},19.93);
+document.querySelectorAll("#cap6 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap7",{autoAlpha:0});tl.set("#cap7",{autoAlpha:1},20.13);tl.to("#cap7",{autoAlpha:0,y:-16,duration:.2},21.9);
+document.querySelectorAll("#cap7 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap8",{autoAlpha:0});tl.set("#cap8",{autoAlpha:1},22.13);tl.to("#cap8",{autoAlpha:0,y:-16,duration:.2},23.59);
+document.querySelectorAll("#cap8 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap9",{autoAlpha:0});tl.set("#cap9",{autoAlpha:1},23.79);tl.to("#cap9",{autoAlpha:0,y:-16,duration:.2},25.0);
+document.querySelectorAll("#cap9 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap10",{autoAlpha:0});tl.set("#cap10",{autoAlpha:1},25.2);tl.to("#cap10",{autoAlpha:0,y:-16,duration:.2},27.24);
+document.querySelectorAll("#cap10 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#h3",{autoAlpha:0});tl.set("#h3",{autoAlpha:1},27.44);tl.fromTo("#h3 .step span",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.7)"},27.44);tl.fromTo("#h3 .sprig",{opacity:0,scale:.2},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},27.64);tl.fromTo("#h3 .rib svg",{scaleX:0},{scaleX:1,duration:.45,ease:"power3.out"},28.63);tl.fromTo("#h3 .rib b",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},28.8);tl.to("#h3",{autoAlpha:0,y:-50,duration:.3,ease:"power2.in"},37.64);
+tl.fromTo("#n0",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},31.41);
+gsap.set("#d0",{autoAlpha:0});tl.set("#d0",{autoAlpha:1},27.77);
+tl.fromTo("#d0",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},27.77);
+tl.to("#d0",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},33.8);tl.set("#d0",{autoAlpha:0},34.15);
+tl.fromTo("#d0 .im img",{scale:1.0},{scale:1.06,duration:6.38,ease:"none"},27.77);
+tl.to("#d0",{y:-26,scale:1.06,duration:.25,yoyo:true,repeat:1,ease:"power2.out"},31.41);
+tl.fromTo("#n1",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},32.03);
+gsap.set("#d1",{autoAlpha:0});tl.set("#d1",{autoAlpha:1},27.9);
+tl.fromTo("#d1",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},27.9);
+tl.to("#d1",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},33.8);tl.set("#d1",{autoAlpha:0},34.15);
+tl.fromTo("#d1 .im img",{scale:1.0},{scale:1.06,duration:6.25,ease:"none"},27.9);
+tl.to("#d1",{y:-26,scale:1.06,duration:.25,yoyo:true,repeat:1,ease:"power2.out"},32.03);
+tl.fromTo("#n2",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},32.71);
+gsap.set("#d2",{autoAlpha:0});tl.set("#d2",{autoAlpha:1},28.03);
+tl.fromTo("#d2",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},28.03);
+tl.to("#d2",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},33.8);tl.set("#d2",{autoAlpha:0},34.15);
+tl.fromTo("#d2 .im img",{scale:1.0},{scale:1.06,duration:6.12,ease:"none"},28.03);
+tl.to("#d2",{y:-26,scale:1.06,duration:.25,yoyo:true,repeat:1,ease:"power2.out"},32.71);
+gsap.set("#f1",{autoAlpha:0});tl.set("#f1",{autoAlpha:1},34.15);
+tl.fromTo("#f1",{x:-260,rotationY:28,rotation:-3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},34.15);
+tl.to("#f1",{x:200,rotation:3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},35.3);tl.set("#f1",{autoAlpha:0},35.65);
+tl.fromTo("#f1 .im img",{scale:1.0},{scale:1.05,duration:1.5,ease:"none"},34.15);
+tl.fromTo("#lv1 b",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},34.51);tl.fromTo("#lv1 u",{scaleX:0},{scaleX:1,duration:.3},34.63);
+tl.fromTo("#lv2 b",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},34.71);tl.fromTo("#lv2 u",{scaleX:0},{scaleX:1,duration:.3},34.83);
+tl.fromTo("#lv3 b",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},34.91);tl.fromTo("#lv3 u",{scaleX:0},{scaleX:1,duration:.3},35.03);
+tl.fromTo("#ok",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},36.43);
+gsap.set("#g1",{autoAlpha:0});tl.set("#g1",{autoAlpha:1},35.65);
+tl.fromTo("#g1",{x:-260,rotationY:28,rotation:-3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},35.65);
+tl.to("#g1",{x:200,rotation:3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},37.59);tl.set("#g1",{autoAlpha:0},37.94);
+tl.fromTo("#g1 .im img",{scale:1.0},{scale:1.05,duration:2.29,ease:"none"},35.65);
+tl.fromTo("#no",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},36.83);
+gsap.set("#g2",{autoAlpha:0});tl.set("#g2",{autoAlpha:1},35.8);
+tl.fromTo("#g2",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},35.8);
+tl.to("#g2",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},37.59);tl.set("#g2",{autoAlpha:0},37.94);
+tl.fromTo("#g2 .im img",{scale:1.0},{scale:1.05,duration:2.14,ease:"none"},35.8);
+tl.fromTo(".sw i",{scale:0},{scale:1,duration:.3,stagger:.05,ease:"back.out(2.5)"},36.129999999999995);tl.to("#g2 .im",{opacity:.55,duration:.3},36.83);
+gsap.set("#cap11",{autoAlpha:0});tl.set("#cap11",{autoAlpha:1},29.8);tl.to("#cap11",{autoAlpha:0,y:-16,duration:.2},31.16);
+document.querySelectorAll("#cap11 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap12",{autoAlpha:0});tl.set("#cap12",{autoAlpha:1},31.36);tl.to("#cap12",{autoAlpha:0,y:-16,duration:.2},33.95);
+document.querySelectorAll("#cap12 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap13",{autoAlpha:0});tl.set("#cap13",{autoAlpha:1},34.18);tl.to("#cap13",{autoAlpha:0,y:-16,duration:.2},35.45);
+document.querySelectorAll("#cap13 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap14",{autoAlpha:0});tl.set("#cap14",{autoAlpha:1},35.68);tl.to("#cap14",{autoAlpha:0,y:-16,duration:.2},37.74);
+document.querySelectorAll("#cap14 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#h4",{autoAlpha:0});tl.set("#h4",{autoAlpha:1},37.94);tl.fromTo("#h4 .step span",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.7)"},37.94);tl.fromTo("#h4 .sprig",{opacity:0,scale:.2},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},38.14);tl.fromTo("#h4 .rib svg",{scaleX:0},{scaleX:1,duration:.45,ease:"power3.out"},39.07);tl.fromTo("#h4 .rib b",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.45,ease:"back.out(2.2)"},39.24);tl.to("#h4",{autoAlpha:0,y:-50,duration:.3,ease:"power2.in"},45.39);
+tl.fromTo("#day",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},41.06);
+gsap.set("#k1",{autoAlpha:0});tl.set("#k1",{autoAlpha:1},38.22);
+tl.fromTo("#k1",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},38.22);
+tl.to("#k1",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},41.9);tl.set("#k1",{autoAlpha:0},42.25);
+tl.fromTo("#k1 .im img",{scale:1.0},{scale:1.06,duration:4.03,ease:"none"},38.22);
+gsap.utils.toArray(".bub").forEach((e,i)=>tl.fromTo(e,{y:0,opacity:0},{keyframes:[{opacity:.95,y:-30,duration:.25},{y:-120,duration:.7,ease:"none"},{opacity:0,y:-140,duration:.15}]},40.31+i*.17));
+tl.fromTo("#rf",{rotation:-200},{rotation:160,duration:1.3,ease:"power2.out"},41.06);
+tl.fromTo("#x1",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},43.83);
+gsap.set("#l1",{autoAlpha:0});tl.set("#l1",{autoAlpha:1},42.25);
+tl.fromTo("#l1",{x:-260,rotationY:28,rotation:-3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},42.25);
+tl.to("#l1",{x:200,rotation:3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},45.34);tl.set("#l1",{autoAlpha:0},45.69);
+tl.fromTo("#l1 .im img",{scale:1.02},{scale:1.08,duration:3.44,ease:"none"},42.25);
+tl.fromTo("#x2",{scale:0,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(2.4)"},44.73);
+gsap.set("#l2",{autoAlpha:0});tl.set("#l2",{autoAlpha:1},42.4);
+tl.fromTo("#l2",{x:260,rotationY:-28,rotation:3,scale:.86,opacity:0},{x:0,y:0,scale:1,rotation:0,rotationY:0,opacity:1,duration:0.6,ease:"back.out(1.25)",immediateRender:false},42.4);
+tl.to("#l2",{x:-200,rotation:-3,scale:.92,opacity:0,duration:0.35,ease:"power2.in"},45.34);tl.set("#l2",{autoAlpha:0},45.69);
+tl.fromTo("#l2 .im img",{scale:1.02},{scale:1.08,duration:3.29,ease:"none"},42.4);
+tl.fromTo(".sun",{scale:0,rotation:0},{scale:1,duration:.4,ease:"back.out(2)"},43.03);tl.to(".sun",{rotation:120,duration:3,ease:"none"},43.03);
+gsap.utils.toArray(".gas").forEach((e,i)=>tl.fromTo(e,{x:0,y:20,scale:.4,opacity:0},{keyframes:[{opacity:.75,scale:1,duration:.35},{x:-60,y:-90,scale:1.5,opacity:0,duration:.9}]},44.08+i*.2));
+gsap.set("#cap15",{autoAlpha:0});tl.set("#cap15",{autoAlpha:1},40.26);tl.to("#cap15",{autoAlpha:0,y:-16,duration:.2},42.05);
+document.querySelectorAll("#cap15 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#cap16",{autoAlpha:0});tl.set("#cap16",{autoAlpha:1},42.28);tl.to("#cap16",{autoAlpha:0,y:-16,duration:.2},45.49);
+document.querySelectorAll("#cap16 .w").forEach(e=>tl.fromTo(e,{y:26,opacity:0,scale:.86},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(2)"},Math.max(0,+e.dataset.t-.06)));
+gsap.set("#out",{autoAlpha:0});tl.set("#out",{autoAlpha:1},45.69);tl.fromTo("#out .logo",{scale:.4,rotation:-50,opacity:0},{scale:1,rotation:0,opacity:1,duration:.9,ease:"back.out(1.4)"},45.69);tl.fromTo("#out .senang",{y:40,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(2)"},45.870000000000005);tl.fromTo("#bt1",{scale:0},{scale:1,duration:.45,ease:"back.out(2)"},46.93);tl.fromTo("#bt2",{scale:0},{scale:1,duration:.45,ease:"back.out(2)"},48.38);tl.fromTo("#out .more",{y:20,opacity:0},{y:0,opacity:1,duration:.4},49.93);tl.to("#bt2",{scale:1.06,duration:.35,yoyo:true,repeat:7,ease:"sine.inOut"},50.13);tl.to("#out .logo",{rotation:4,duration:5,ease:"sine.inOut"},46.64);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:true},0);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},3.4);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},6.8);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},10.2);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},13.6);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},17.0);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},20.4);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},23.8);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},27.2);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},30.6);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},34.0);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},37.4);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},40.8);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},44.2);
+tl.fromTo("#tl",{rotation:2.2},{rotation:-2.2,duration:3.4,ease:"sine.inOut",immediateRender:false},47.6);
+tl.fromTo("#tl",{rotation:-2.2},{rotation:2.2,duration:2.6,ease:"sine.inOut",immediateRender:false},51.0);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:true},0);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},3.4);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},6.8);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},10.2);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},13.6);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},17.0);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},20.4);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},23.8);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},27.2);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},30.6);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},34.0);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},37.4);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},40.8);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},44.2);
+tl.fromTo("#tr",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},47.6);
+tl.fromTo("#tr",{rotation:1.8},{rotation:-1.8,duration:2.6,ease:"sine.inOut",immediateRender:false},51.0);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:true},0);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},3.4);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},6.8);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},10.2);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},13.6);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},17.0);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},20.4);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},23.8);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},27.2);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},30.6);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},34.0);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},37.4);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},40.8);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:3.4,ease:"sine.inOut",immediateRender:false},44.2);
+tl.fromTo("#bl",{rotation:-2},{rotation:2,duration:3.4,ease:"sine.inOut",immediateRender:false},47.6);
+tl.fromTo("#bl",{rotation:2},{rotation:-2,duration:2.6,ease:"sine.inOut",immediateRender:false},51.0);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:true},0);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},3.4);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},6.8);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},10.2);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},13.6);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},17.0);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},20.4);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},23.8);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},27.2);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},30.6);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},34.0);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},37.4);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},40.8);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},44.2);
+tl.fromTo("#br",{rotation:1.8},{rotation:-1.8,duration:3.4,ease:"sine.inOut",immediateRender:false},47.6);
+tl.fromTo("#br",{rotation:-1.8},{rotation:1.8,duration:2.6,ease:"sine.inOut",immediateRender:false},51.0);
+tl.fromTo("#pt0",{y:-90,rotation:14},{y:2010,rotation:-205,duration:5.621,ease:"none"},0);tl.fromTo("#pt0",{x:0},{x:59,duration:1.405,yoyo:true,repeat:3,ease:"sine.inOut"},0);
+tl.fromTo("#pt1",{y:-90,rotation:31},{y:2010,rotation:-200,duration:6.102,ease:"none"},1.15);tl.fromTo("#pt1",{x:0},{x:54,duration:1.525,yoyo:true,repeat:3,ease:"sine.inOut"},1.15);
+tl.fromTo("#pt2",{y:-90,rotation:36},{y:2010,rotation:-321,duration:5.616,ease:"none"},2.3);tl.fromTo("#pt2",{x:0},{x:17,duration:1.404,yoyo:true,repeat:3,ease:"sine.inOut"},2.3);
+tl.fromTo("#pt3",{y:-90,rotation:140},{y:2010,rotation:-90,duration:6.928,ease:"none"},3.45);tl.fromTo("#pt3",{x:0},{x:-66,duration:1.732,yoyo:true,repeat:3,ease:"sine.inOut"},3.45);
+tl.fromTo("#pt4",{y:-90,rotation:116},{y:2010,rotation:469,duration:6.569,ease:"none"},4.6);tl.fromTo("#pt4",{x:0},{x:59,duration:1.642,yoyo:true,repeat:3,ease:"sine.inOut"},4.6);
+tl.fromTo("#pt5",{y:-90,rotation:114},{y:2010,rotation:351,duration:5.705,ease:"none"},5.75);tl.fromTo("#pt5",{x:0},{x:-3,duration:1.426,yoyo:true,repeat:3,ease:"sine.inOut"},5.75);
+tl.fromTo("#pt6",{y:-90,rotation:10},{y:2010,rotation:-350,duration:7.393,ease:"none"},6.9);tl.fromTo("#pt6",{x:0},{x:17,duration:1.848,yoyo:true,repeat:3,ease:"sine.inOut"},6.9);
+tl.fromTo("#pt7",{y:-90,rotation:69},{y:2010,rotation:302,duration:6.95,ease:"none"},8.05);tl.fromTo("#pt7",{x:0},{x:-67,duration:1.737,yoyo:true,repeat:3,ease:"sine.inOut"},8.05);
+tl.fromTo("#pt8",{y:-90,rotation:171},{y:2010,rotation:382,duration:7.983,ease:"none"},9.2);tl.fromTo("#pt8",{x:0},{x:8,duration:1.996,yoyo:true,repeat:3,ease:"sine.inOut"},9.2);
+tl.fromTo("#pt9",{y:-90,rotation:33},{y:2010,rotation:-370,duration:5.793,ease:"none"},10.35);tl.fromTo("#pt9",{x:0},{x:-17,duration:1.448,yoyo:true,repeat:3,ease:"sine.inOut"},10.35);
+tl.fromTo("#pt10",{y:-90,rotation:140},{y:2010,rotation:552,duration:6.623,ease:"none"},11.5);tl.fromTo("#pt10",{x:0},{x:20,duration:1.656,yoyo:true,repeat:3,ease:"sine.inOut"},11.5);
+tl.fromTo("#pt11",{y:-90,rotation:59},{y:2010,rotation:-389,duration:5.707,ease:"none"},12.65);tl.fromTo("#pt11",{x:0},{x:78,duration:1.427,yoyo:true,repeat:3,ease:"sine.inOut"},12.65);
+tl.fromTo("#pt12",{y:-90,rotation:144},{y:2010,rotation:408,duration:5.51,ease:"none"},13.8);tl.fromTo("#pt12",{x:0},{x:66,duration:1.378,yoyo:true,repeat:3,ease:"sine.inOut"},13.8);
+tl.fromTo("#pt13",{y:-90,rotation:100},{y:2010,rotation:-346,duration:7.495,ease:"none"},14.95);tl.fromTo("#pt13",{x:0},{x:12,duration:1.874,yoyo:true,repeat:3,ease:"sine.inOut"},14.95);
+tl.fromTo("#pt14",{y:-90,rotation:87},{y:2010,rotation:-165,duration:7.962,ease:"none"},16.1);tl.fromTo("#pt14",{x:0},{x:-62,duration:1.99,yoyo:true,repeat:3,ease:"sine.inOut"},16.1);
+tl.fromTo("#pt15",{y:-90,rotation:157},{y:2010,rotation:433,duration:7.872,ease:"none"},17.25);tl.fromTo("#pt15",{x:0},{x:-37,duration:1.968,yoyo:true,repeat:3,ease:"sine.inOut"},17.25);
+tl.fromTo("#pt16",{y:-90,rotation:122},{y:2010,rotation:481,duration:6.685,ease:"none"},18.4);tl.fromTo("#pt16",{x:0},{x:29,duration:1.671,yoyo:true,repeat:3,ease:"sine.inOut"},18.4);
+tl.fromTo("#pt17",{y:-90,rotation:41},{y:2010,rotation:-264,duration:6.357,ease:"none"},19.55);tl.fromTo("#pt17",{x:0},{x:87,duration:1.589,yoyo:true,repeat:3,ease:"sine.inOut"},19.55);
+tl.fromTo("#pt18",{y:-90,rotation:23},{y:2010,rotation:410,duration:6.858,ease:"none"},20.7);tl.fromTo("#pt18",{x:0},{x:74,duration:1.714,yoyo:true,repeat:3,ease:"sine.inOut"},20.7);
+tl.fromTo("#pt19",{y:-90,rotation:57},{y:2010,rotation:-265,duration:6.831,ease:"none"},21.85);tl.fromTo("#pt19",{x:0},{x:72,duration:1.708,yoyo:true,repeat:3,ease:"sine.inOut"},21.85);
+tl.fromTo("#pt20",{y:-90,rotation:120},{y:2010,rotation:419,duration:6.732,ease:"none"},23.0);tl.fromTo("#pt20",{x:0},{x:-19,duration:1.683,yoyo:true,repeat:3,ease:"sine.inOut"},23.0);
+tl.fromTo("#pt21",{y:-90,rotation:26},{y:2010,rotation:-414,duration:7.97,ease:"none"},24.15);tl.fromTo("#pt21",{x:0},{x:-34,duration:1.993,yoyo:true,repeat:3,ease:"sine.inOut"},24.15);
+tl.fromTo("#pt22",{y:-90,rotation:88},{y:2010,rotation:-173,duration:7.06,ease:"none"},25.3);tl.fromTo("#pt22",{x:0},{x:77,duration:1.765,yoyo:true,repeat:3,ease:"sine.inOut"},25.3);
+tl.fromTo("#pt23",{y:-90,rotation:118},{y:2010,rotation:361,duration:6.585,ease:"none"},26.45);tl.fromTo("#pt23",{x:0},{x:11,duration:1.646,yoyo:true,repeat:3,ease:"sine.inOut"},26.45);
+tl.fromTo("#pt24",{y:-90,rotation:152},{y:2010,rotation:531,duration:5.878,ease:"none"},27.6);tl.fromTo("#pt24",{x:0},{x:66,duration:1.469,yoyo:true,repeat:3,ease:"sine.inOut"},27.6);
+tl.fromTo("#pt25",{y:-90,rotation:49},{y:2010,rotation:-165,duration:5.553,ease:"none"},28.75);tl.fromTo("#pt25",{x:0},{x:21,duration:1.388,yoyo:true,repeat:3,ease:"sine.inOut"},28.75);
+tl.fromTo("#pt26",{y:-90,rotation:107},{y:2010,rotation:-124,duration:6.101,ease:"none"},29.9);tl.fromTo("#pt26",{x:0},{x:49,duration:1.525,yoyo:true,repeat:3,ease:"sine.inOut"},29.9);
+tl.fromTo("#pt27",{y:-90,rotation:33},{y:2010,rotation:-176,duration:7.538,ease:"none"},31.05);tl.fromTo("#pt27",{x:0},{x:38,duration:1.884,yoyo:true,repeat:3,ease:"sine.inOut"},31.05);
+tl.fromTo("#pt28",{y:-90,rotation:121},{y:2010,rotation:-110,duration:7.44,ease:"none"},32.2);tl.fromTo("#pt28",{x:0},{x:-54,duration:1.86,yoyo:true,repeat:3,ease:"sine.inOut"},32.2);
+tl.fromTo("#pt29",{y:-90,rotation:48},{y:2010,rotation:269,duration:6.706,ease:"none"},33.35);tl.fromTo("#pt29",{x:0},{x:-27,duration:1.677,yoyo:true,repeat:3,ease:"sine.inOut"},33.35);
+tl.fromTo("#pt30",{y:-90,rotation:156},{y:2010,rotation:-185,duration:5.57,ease:"none"},34.5);tl.fromTo("#pt30",{x:0},{x:-7,duration:1.392,yoyo:true,repeat:3,ease:"sine.inOut"},34.5);
+tl.fromTo("#pt31",{y:-90,rotation:51},{y:2010,rotation:321,duration:6.769,ease:"none"},35.65);tl.fromTo("#pt31",{x:0},{x:53,duration:1.692,yoyo:true,repeat:3,ease:"sine.inOut"},35.65);
+tl.fromTo("#pt32",{y:-90,rotation:54},{y:2010,rotation:316,duration:6.29,ease:"none"},36.8);tl.fromTo("#pt32",{x:0},{x:-72,duration:1.572,yoyo:true,repeat:3,ease:"sine.inOut"},36.8);
+tl.fromTo("#pt33",{y:-90,rotation:101},{y:2010,rotation:384,duration:7.707,ease:"none"},37.95);tl.fromTo("#pt33",{x:0},{x:-66,duration:1.927,yoyo:true,repeat:3,ease:"sine.inOut"},37.95);
+tl.fromTo("#pt34",{y:-90,rotation:50},{y:2010,rotation:413,duration:7.985,ease:"none"},39.1);tl.fromTo("#pt34",{x:0},{x:17,duration:1.996,yoyo:true,repeat:3,ease:"sine.inOut"},39.1);
+tl.fromTo("#pt35",{y:-90,rotation:84},{y:2010,rotation:316,duration:6.885,ease:"none"},40.25);tl.fromTo("#pt35",{x:0},{x:8,duration:1.721,yoyo:true,repeat:3,ease:"sine.inOut"},40.25);
+tl.fromTo("#pt36",{y:-90,rotation:33},{y:2010,rotation:365,duration:6.164,ease:"none"},41.4);tl.fromTo("#pt36",{x:0},{x:-21,duration:1.541,yoyo:true,repeat:3,ease:"sine.inOut"},41.4);
+tl.fromTo("#pt37",{y:-90,rotation:14},{y:2010,rotation:-403,duration:6.926,ease:"none"},42.55);tl.fromTo("#pt37",{x:0},{x:-19,duration:1.732,yoyo:true,repeat:3,ease:"sine.inOut"},42.55);
+tl.fromTo("#pt38",{y:-90,rotation:56},{y:2010,rotation:-279,duration:5.721,ease:"none"},43.7);tl.fromTo("#pt38",{x:0},{x:65,duration:1.43,yoyo:true,repeat:3,ease:"sine.inOut"},43.7);
+tl.fromTo("#pt39",{y:-90,rotation:33},{y:2010,rotation:-289,duration:7.986,ease:"none"},44.85);tl.fromTo("#pt39",{x:0},{x:69,duration:1.996,yoyo:true,repeat:3,ease:"sine.inOut"},44.85);
+tl.fromTo("#pt40",{y:-90,rotation:52},{y:2010,rotation:480,duration:5.953,ease:"none"},46.0);tl.fromTo("#pt40",{x:0},{x:45,duration:1.488,yoyo:true,repeat:3,ease:"sine.inOut"},46.0);
+tl.fromTo("#pt41",{y:-90,rotation:4},{y:2010,rotation:-439,duration:7.509,ease:"none"},47.15);tl.fromTo("#pt41",{x:0},{x:-87,duration:1.877,yoyo:true,repeat:3,ease:"sine.inOut"},47.15);
+tl.fromTo("#pt42",{y:-90,rotation:100},{y:2010,rotation:410,duration:7.547,ease:"none"},48.3);tl.fromTo("#pt42",{x:0},{x:49,duration:1.887,yoyo:true,repeat:3,ease:"sine.inOut"},48.3);
+tl.fromTo("#pt43",{y:-90,rotation:13},{y:2010,rotation:-194,duration:1.659,ease:"none"},4.454);tl.fromTo("#pt43",{x:0},{x:-32,duration:0.415,yoyo:true,repeat:3,ease:"sine.inOut"},4.454);
+tl.fromTo("#pt44",{y:-90,rotation:21},{y:2010,rotation:480,duration:2.204,ease:"none"},4.135);tl.fromTo("#pt44",{x:0},{x:-106,duration:0.551,yoyo:true,repeat:3,ease:"sine.inOut"},4.135);
+tl.fromTo("#pt45",{y:-90,rotation:47},{y:2010,rotation:-290,duration:1.979,ease:"none"},4.345);tl.fromTo("#pt45",{x:0},{x:-3,duration:0.495,yoyo:true,repeat:3,ease:"sine.inOut"},4.345);
+tl.fromTo("#pt46",{y:-90,rotation:8},{y:2010,rotation:319,duration:1.791,ease:"none"},4.266);tl.fromTo("#pt46",{x:0},{x:-58,duration:0.448,yoyo:true,repeat:3,ease:"sine.inOut"},4.266);
+tl.fromTo("#pt47",{y:-90,rotation:128},{y:2010,rotation:-199,duration:1.768,ease:"none"},4.235);tl.fromTo("#pt47",{x:0},{x:-49,duration:0.442,yoyo:true,repeat:3,ease:"sine.inOut"},4.235);
+tl.fromTo("#pt48",{y:-90,rotation:150},{y:2010,rotation:-251,duration:1.573,ease:"none"},4.287);tl.fromTo("#pt48",{x:0},{x:-18,duration:0.393,yoyo:true,repeat:3,ease:"sine.inOut"},4.287);
+tl.fromTo("#pt49",{y:-90,rotation:152},{y:2010,rotation:518,duration:2.004,ease:"none"},4.118);tl.fromTo("#pt49",{x:0},{x:48,duration:0.501,yoyo:true,repeat:3,ease:"sine.inOut"},4.118);
+tl.fromTo("#pt50",{y:-90,rotation:131},{y:2010,rotation:589,duration:1.62,ease:"none"},4.362);tl.fromTo("#pt50",{x:0},{x:91,duration:0.405,yoyo:true,repeat:3,ease:"sine.inOut"},4.362);
+tl.fromTo("#pt51",{y:-90,rotation:175},{y:2010,rotation:-68,duration:2.102,ease:"none"},4.159);tl.fromTo("#pt51",{x:0},{x:91,duration:0.526,yoyo:true,repeat:3,ease:"sine.inOut"},4.159);
+tl.fromTo("#pt52",{y:-90,rotation:115},{y:2010,rotation:-94,duration:2.01,ease:"none"},14.561);tl.fromTo("#pt52",{x:0},{x:93,duration:0.502,yoyo:true,repeat:3,ease:"sine.inOut"},14.561);
+tl.fromTo("#pt53",{y:-90,rotation:17},{y:2010,rotation:-216,duration:1.696,ease:"none"},14.769);tl.fromTo("#pt53",{x:0},{x:-4,duration:0.424,yoyo:true,repeat:3,ease:"sine.inOut"},14.769);
+tl.fromTo("#pt54",{y:-90,rotation:52},{y:2010,rotation:-383,duration:1.702,ease:"none"},14.811);tl.fromTo("#pt54",{x:0},{x:-60,duration:0.425,yoyo:true,repeat:3,ease:"sine.inOut"},14.811);
+tl.fromTo("#pt55",{y:-90,rotation:161},{y:2010,rotation:-78,duration:1.561,ease:"none"},14.723);tl.fromTo("#pt55",{x:0},{x:37,duration:0.39,yoyo:true,repeat:3,ease:"sine.inOut"},14.723);
+tl.fromTo("#pt56",{y:-90,rotation:123},{y:2010,rotation:-325,duration:1.703,ease:"none"},14.76);tl.fromTo("#pt56",{x:0},{x:-117,duration:0.426,yoyo:true,repeat:3,ease:"sine.inOut"},14.76);
+tl.fromTo("#pt57",{y:-90,rotation:132},{y:2010,rotation:569,duration:1.58,ease:"none"},14.644);tl.fromTo("#pt57",{x:0},{x:-46,duration:0.395,yoyo:true,repeat:3,ease:"sine.inOut"},14.644);
+tl.fromTo("#pt58",{y:-90,rotation:21},{y:2010,rotation:229,duration:1.595,ease:"none"},14.713);tl.fromTo("#pt58",{x:0},{x:-41,duration:0.399,yoyo:true,repeat:3,ease:"sine.inOut"},14.713);
+tl.fromTo("#pt59",{y:-90,rotation:53},{y:2010,rotation:-185,duration:2.156,ease:"none"},14.651);tl.fromTo("#pt59",{x:0},{x:-21,duration:0.539,yoyo:true,repeat:3,ease:"sine.inOut"},14.651);
+tl.fromTo("#pt60",{y:-90,rotation:154},{y:2010,rotation:411,duration:2.098,ease:"none"},14.754);tl.fromTo("#pt60",{x:0},{x:-87,duration:0.524,yoyo:true,repeat:3,ease:"sine.inOut"},14.754);
+tl.fromTo("#pt61",{y:-90,rotation:40},{y:2010,rotation:-411,duration:1.898,ease:"none"},27.136);tl.fromTo("#pt61",{x:0},{x:-114,duration:0.475,yoyo:true,repeat:3,ease:"sine.inOut"},27.136);
+tl.fromTo("#pt62",{y:-90,rotation:96},{y:2010,rotation:357,duration:1.742,ease:"none"},27.129);tl.fromTo("#pt62",{x:0},{x:-32,duration:0.435,yoyo:true,repeat:3,ease:"sine.inOut"},27.129);
+tl.fromTo("#pt63",{y:-90,rotation:50},{y:2010,rotation:-298,duration:1.76,ease:"none"},27.184);tl.fromTo("#pt63",{x:0},{x:-90,duration:0.44,yoyo:true,repeat:3,ease:"sine.inOut"},27.184);
+tl.fromTo("#pt64",{y:-90,rotation:109},{y:2010,rotation:333,duration:1.814,ease:"none"},26.979);tl.fromTo("#pt64",{x:0},{x:116,duration:0.454,yoyo:true,repeat:3,ease:"sine.inOut"},26.979);
+tl.fromTo("#pt65",{y:-90,rotation:68},{y:2010,rotation:429,duration:2.168,ease:"none"},26.988);tl.fromTo("#pt65",{x:0},{x:-57,duration:0.542,yoyo:true,repeat:3,ease:"sine.inOut"},26.988);
+tl.fromTo("#pt66",{y:-90,rotation:161},{y:2010,rotation:465,duration:2.128,ease:"none"},26.956);tl.fromTo("#pt66",{x:0},{x:87,duration:0.532,yoyo:true,repeat:3,ease:"sine.inOut"},26.956);
+tl.fromTo("#pt67",{y:-90,rotation:35},{y:2010,rotation:483,duration:2.247,ease:"none"},27.142);tl.fromTo("#pt67",{x:0},{x:37,duration:0.562,yoyo:true,repeat:3,ease:"sine.inOut"},27.142);
+tl.fromTo("#pt68",{y:-90,rotation:87},{y:2010,rotation:439,duration:1.94,ease:"none"},26.907);tl.fromTo("#pt68",{x:0},{x:-14,duration:0.485,yoyo:true,repeat:3,ease:"sine.inOut"},26.907);
+tl.fromTo("#pt69",{y:-90,rotation:61},{y:2010,rotation:508,duration:2.281,ease:"none"},26.98);tl.fromTo("#pt69",{x:0},{x:47,duration:0.57,yoyo:true,repeat:3,ease:"sine.inOut"},26.98);
+tl.fromTo("#pt70",{y:-90,rotation:128},{y:2010,rotation:440,duration:1.596,ease:"none"},37.585);tl.fromTo("#pt70",{x:0},{x:-67,duration:0.399,yoyo:true,repeat:3,ease:"sine.inOut"},37.585);
+tl.fromTo("#pt71",{y:-90,rotation:140},{y:2010,rotation:-184,duration:2.297,ease:"none"},37.549);tl.fromTo("#pt71",{x:0},{x:-85,duration:0.574,yoyo:true,repeat:3,ease:"sine.inOut"},37.549);
+tl.fromTo("#pt72",{y:-90,rotation:66},{y:2010,rotation:-144,duration:1.945,ease:"none"},37.422);tl.fromTo("#pt72",{x:0},{x:-26,duration:0.486,yoyo:true,repeat:3,ease:"sine.inOut"},37.422);
+tl.fromTo("#pt73",{y:-90,rotation:69},{y:2010,rotation:300,duration:1.806,ease:"none"},37.652);tl.fromTo("#pt73",{x:0},{x:-24,duration:0.452,yoyo:true,repeat:3,ease:"sine.inOut"},37.652);
+tl.fromTo("#pt74",{y:-90,rotation:69},{y:2010,rotation:-327,duration:2.274,ease:"none"},37.564);tl.fromTo("#pt74",{x:0},{x:-97,duration:0.569,yoyo:true,repeat:3,ease:"sine.inOut"},37.564);
+tl.fromTo("#pt75",{y:-90,rotation:8},{y:2010,rotation:450,duration:1.845,ease:"none"},37.53);tl.fromTo("#pt75",{x:0},{x:-88,duration:0.461,yoyo:true,repeat:3,ease:"sine.inOut"},37.53);
+tl.fromTo("#pt76",{y:-90,rotation:63},{y:2010,rotation:-251,duration:1.5,ease:"none"},37.729);tl.fromTo("#pt76",{x:0},{x:-6,duration:0.375,yoyo:true,repeat:3,ease:"sine.inOut"},37.729);
+tl.fromTo("#pt77",{y:-90,rotation:141},{y:2010,rotation:-59,duration:2.278,ease:"none"},37.444);tl.fromTo("#pt77",{x:0},{x:-99,duration:0.569,yoyo:true,repeat:3,ease:"sine.inOut"},37.444);
+tl.fromTo("#pt78",{y:-90,rotation:160},{y:2010,rotation:583,duration:1.956,ease:"none"},37.664);tl.fromTo("#pt78",{x:0},{x:-88,duration:0.489,yoyo:true,repeat:3,ease:"sine.inOut"},37.664);
+tl.fromTo("#pt79",{y:-90,rotation:66},{y:2010,rotation:-134,duration:1.58,ease:"none"},45.385);tl.fromTo("#pt79",{x:0},{x:-21,duration:0.395,yoyo:true,repeat:3,ease:"sine.inOut"},45.385);
+tl.fromTo("#pt80",{y:-90,rotation:62},{y:2010,rotation:382,duration:2.297,ease:"none"},45.144);tl.fromTo("#pt80",{x:0},{x:45,duration:0.574,yoyo:true,repeat:3,ease:"sine.inOut"},45.144);
+tl.fromTo("#pt81",{y:-90,rotation:49},{y:2010,rotation:464,duration:2.268,ease:"none"},45.331);tl.fromTo("#pt81",{x:0},{x:-115,duration:0.567,yoyo:true,repeat:3,ease:"sine.inOut"},45.331);
+tl.fromTo("#pt82",{y:-90,rotation:8},{y:2010,rotation:423,duration:2.034,ease:"none"},45.168);tl.fromTo("#pt82",{x:0},{x:6,duration:0.508,yoyo:true,repeat:3,ease:"sine.inOut"},45.168);
+tl.fromTo("#pt83",{y:-90,rotation:126},{y:2010,rotation:-233,duration:1.658,ease:"none"},45.267);tl.fromTo("#pt83",{x:0},{x:-68,duration:0.415,yoyo:true,repeat:3,ease:"sine.inOut"},45.267);
+tl.fromTo("#pt84",{y:-90,rotation:75},{y:2010,rotation:-378,duration:1.685,ease:"none"},45.408);tl.fromTo("#pt84",{x:0},{x:74,duration:0.421,yoyo:true,repeat:3,ease:"sine.inOut"},45.408);
+tl.fromTo("#pt85",{y:-90,rotation:37},{y:2010,rotation:264,duration:1.679,ease:"none"},45.354);tl.fromTo("#pt85",{x:0},{x:32,duration:0.42,yoyo:true,repeat:3,ease:"sine.inOut"},45.354);
+tl.fromTo("#pt86",{y:-90,rotation:15},{y:2010,rotation:-386,duration:1.977,ease:"none"},45.215);tl.fromTo("#pt86",{x:0},{x:61,duration:0.494,yoyo:true,repeat:3,ease:"sine.inOut"},45.215);
+tl.fromTo("#pt87",{y:-90,rotation:42},{y:2010,rotation:339,duration:2.207,ease:"none"},45.297);tl.fromTo("#pt87",{x:0},{x:118,duration:0.552,yoyo:true,repeat:3,ease:"sine.inOut"},45.297);
+tl.fromTo("#dt0",{scaleX:0},{scaleX:1,duration:10.44,ease:"none"},4.66);
+tl.fromTo("#dt1",{scaleX:0},{scaleX:1,duration:12.34,ease:"none"},15.1);
+tl.fromTo("#dt2",{scaleX:0},{scaleX:1,duration:10.5,ease:"none"},27.44);
+tl.fromTo("#dt3",{scaleX:0},{scaleX:1,duration:7.75,ease:"none"},37.94);
+gsap.set("#dots",{autoAlpha:0});tl.to("#dots",{autoAlpha:1,duration:.3},4.66);tl.to("#dots",{autoAlpha:0,duration:.3},45.69);
+tl.set({},{},53.6);
+window.__timelines=window.__timelines||{};window.__timelines["tflorist"]=tl;
+</script></body></html>
