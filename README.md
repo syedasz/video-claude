@@ -36,6 +36,7 @@ Projek dalam repo ini:
 - **[EP05: Rezeki Pertama Selepas Bernikah](dua-cawan-lama/)**: siri Indahnya Rumah Tangga, motion teks + 17 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 54s.
 - **[EP07: Bila Isteri Percaya pada Usaha Suami](benang-usaha/)**: siri Indahnya Rumah Tangga, motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 51s.
 - **[EP08: Maaf yang Terlihat pada Perbuatan](bulatan-biru/)**: siri Indahnya Rumah Tangga, motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 49s.
+- **[EP09: Sejadah di Sebelahmu](dua-sejadah/)**: siri Indahnya Rumah Tangga, motion teks + 13 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 51s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
