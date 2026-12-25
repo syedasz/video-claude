@@ -46,6 +46,7 @@ Projek dalam repo ini:
 - **[Maafkan Ayah](maafkan-ayah/)**: kisah meminta maaf kepada anak, kartun 2D 5 babak, VO Imran, 45s.
 - **[Bekal Hari Pertama](bekal-hari-pertama/)**: kisah hari pertama sekolah, kartun 2D 5 babak, VO Imran + Endun, 45s.
 - **[DIY Mini Bouquet Bawah RM20](diy-mini-bouquet/)**: tutorial florist, motion teks + ilustrasi bunga SVG dalam Remotion, 5 babak, VO Aisyah, 30s.
+- **[Bunga Cepat Layu? 3 Langkah](bunga-cepat-layu/)**: TFlorist topik 1, tip jaga bunga, motion teks + ilustrasi SVG dalam Remotion, VO Aisyah, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
