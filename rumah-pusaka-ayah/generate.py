@@ -1,7 +1,7 @@
 """Motion teks + imej ikut sebutan. python3 generate.py sheet [saat ...] | r <frame_a> <frame_b> <out.mp4>"""
 import json,sys,os,subprocess,numpy as np
 from draw import *
-W,H=1080,1920;FPS=30;DUR=91.4;NF=2742
+W,H=1080,1920;FPS=30;DUR=90.5;NF=2715
 ENV=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'envelope.json')))
 F='Poppins'
 WHITE=(1,1,1);RED=hx('FF5A4A');ROSE=hx('FF8FA3');BLUE=hx('4F86D9');NIGHT=hx('10183A');LITE=hx('FFE9A8');PURP=hx('8E3B6E')
@@ -9,32 +9,35 @@ PAL={'resah':('6A4490','23143A',CREAM,hx('FF9F8F')),'tahu':('345BA6','111B42',CR
 'marah':('DD4A30','74121F',CREAM,GOLD),'tenang':('2C9F8A','0C4548',CREAM,GOLD),'rumah':('FFD27A','EF8B3E',INK,hx('A3203F')),'senja':('E9743F','4A1B4E',CREAM,hx('FFE08A')),'malam':('2B3566','0B1026',CREAM,hx('FFB37A'))}
 # babak: mula, palet, peralihan, kad. kad = (mula sebutan, tamat sebutan, 'baris|baris'); * di hadapan perkataan = ditekankan.
 # Masa setiap perkataan dikira automatik ikut panjang perkataan dalam julat itu.
-S=[(0,'senja',None,[(.02,.5,'*Dulu,'),(.68,2.5,'bila Angah kata|nak balik|*rumah *Umi,'),(2.74,4.27,'semua orang|tahu rumah|*mana.')]),
-(4.6,'rumah','left',[(4.72,6.33,'Rumah|peninggalan|*arwah *ayah,')]),
-(6.68,'tenang','left',[(6.8,8.45,'tempat kami|*empat *beradik|membesar.')]),
-(8.97,'tahu','iris',[(9.09,10.44,'Rumah tu dah|*habis *bayar.')]),
-(10.76,'senja','up',[(10.88,12.65,'Dalam *geran|ada nama *Umi,'),(12.86,13.56,'*Abang *Long,'),(13.8,14.26,'*Angah,'),(14.53,15.54,'*Alang|dan *Acik.')]),
-(16.03,'malam','left',[(16.15,18.07,'Satu hari,|*Abang *Long|beritahu,')]),
-(18.17,'resah','left',[(18.29,20.0,'duit *tabung|keluarga dah|*tak *cukup'),(20.02,21.98,'untuk menampung|keperluan|*Umi dan *Alang.')]),
-(22.47,'tahu','left',[(22.59,24.35,'Jadi, Abang Long|*cadangkan supaya'),(24.37,26.44,'rumah tu dibuat|*pembiayaan|*semula.')]),
-(26.9,'resah','left',[(27.02,28.64,'Masa tu Angah|*tak *setuju.')]),
-(29.04,'tenang','iris',[(29.16,30.0,'Angah|*cadangkan,'),(30.21,32.25,'apa kata kita|*adik-beradik|bagi *Umi'),(32.27,34.46,'*RM200 *seorang|setiap bulan?')]),
-(34.86,'rumah','left',[(34.98,36.5,'Sekurang-|kurangnya|rumah tu'),(36.52,37.91,'kekal *bebas|daripada|*hutang.')]),
-(38.27,'malam','up',[(38.39,40.1,'Akhirnya,|pembiayaan|semula'),(40.12,41.27,'tetap|*diteruskan.')]),
-(41.76,'tahu','left',[(41.88,43.93,'Angah dah terima|*bahagian *pusaka|Angah'),(44.05,46.4,'selepas ditolak|*hutang *Angah|dengan keluarga.')]),
-(46.91,'sayang','left',[(47.03,47.79,'*Setahu *Angah,'),(48.01,49.8,'duit yang|dipotong tu|*sepatutnya'),(49.82,51.05,'diserahkan|*kepada *Umi.')]),
-(51.5,'resah','left',[(51.62,52.14,'*Tapi'),(52.34,54.02,'apa yang|*dirancang|*tak *menjadi.')]),
-(54.45,'malam','iris',[(54.57,56.29,'Rumah tu|terpaksa|*dijual.')]),
-(56.68,'senja','left',[(56.8,58.4,'*Umi *dan *Alang,|adik kami'),(58.42,59.75,'yang tak dapat|*melihat'),(59.77,60.85,'dan tak boleh|*berjalan,')]),
-(60.96,'malam','left',[(61.08,62.89,'terpaksa|berpindah ke|*rumah *sewa.')]),
-(63.4,'tenang','iris',[(63.52,65.64,'Abang Long dah|kata dia akan|*bertanggungjawab.')]),
-(66.17,'sayang','left',[(66.29,68.1,'Angah *hargai|semua yang|Abang Long'),(68.12,69.61,'dah buat untuk|*keluarga *kita.')]),
-(70.08,'malam','iris',[(70.2,70.79,'*Cuma'),(70.93,72.98,'sampai hari ni|Angah masih|*terfikir.')]),
-(73.49,'tenang','iris',[(73.61,75.45,'Kalau dulu kita|*sama-sama|*hulurkan'),(75.47,77.13,'*RM200|*sebulan,')]),
-(77.46,'rumah','iris',[(77.58,78.9,'mungkin|*Umi dan *Alang'),(78.92,80.12,'masih tinggal di|*rumah *ayah.')]),
-(80.59,'sayang','iris',[(80.71,81.17,'*Umi,'),(81.47,83.26,'di mana pun|Umi *tinggal|lepas ni,')]),
-(83.6,'tenang','left',[(83.72,85.5,'Angah harap|kita *adik-beradik'),(85.52,87.24,'*sama-sama *jaga|Umi dan Alang.')]),
-(87.68,'senja','iris',[(87.8,89.67,'Itu|*tanggungjawab|kita *bersama.')])]
+S=[(0, 'senja', None, [(0.02, 0.5, '*Dulu,'), (0.7, 2.55, 'bila Angah kata|nak balik|*rumah *Umi,'), (2.71, 4.27, 'semua orang|tahu rumah|*mana.')]),
+(4.65, 'rumah', 'left', [(4.77, 6.36, 'Rumah|peninggalan|*arwah *Walid,')]),
+(6.73, 'tenang', 'left', [(6.85, 8.55, 'tempat kami|*empat *beradik|membesar.')]),
+(8.98, 'tahu', 'iris', [(9.1, 10.45, 'Rumah tu dah|*habis *bayar.')]),
+(10.73, 'senja', 'up', [(10.85, 12.6, 'Dalam *geran|ada nama *Umi,'), (12.85, 13.57, '*Abang *Long,'), (13.77, 14.24, '*Angah,'), (14.53, 15.57, '*Alang|dan *Acik.')]),
+(16.03, 'malam', 'left', [(16.15, 18.05, 'Satu hari,|*Abang *Long|beritahu,')]),
+(18.26, 'resah', 'left', [(18.38, 19.84, 'duit *tabung|keluarga dah|*tak *cukup'), (19.87, 22.06, 'untuk menampung|keperluan|*Umi dan *Alang.')]),
+(22.4, 'tahu', 'left', [(22.52, 24.38, 'Jadi, Abang Long|*cadangkan supaya'), (24.4, 26.51, 'rumah tu dibuat|*pembiayaan|*semula.')]),
+(26.86, 'resah', 'left', [(26.98, 28.63, 'Masa tu Angah|*tak *setuju.')]),
+(28.96, 'tenang', 'iris', [(29.08, 30.04, 'Angah|*cadangkan,'), (30.2, 32.03, 'apa kata kita|*adik-beradik|bagi *Umi'), (32.05, 34.15, '*RM200 *seorang|setiap bulan?')]),
+(34.53, 'rumah', 'left', [(34.65, 36.13, 'Sekurang-|kurangnya|rumah tu'), (36.15, 37.65, 'kekal *bebas|daripada|*hutang.')]),
+(37.96, 'malam', 'up', [(38.08, 39.93, 'Akhirnya,|pembiayaan|semula'), (39.95, 40.95, 'tetap|*diteruskan.')]),
+(41.35, 'tahu', 'left', [(41.47, 43.42, 'Angah dah terima|*bahagian *pusaka|Angah'), (43.46, 45.86, 'selepas ditolak|*hutang *Angah|dengan keluarga.')]),
+(46.29, 'sayang', 'left', [(46.41, 47.2, '*Setahu *Angah,'), (47.36, 49.12, 'duit yang|dipotong tu|*sepatutnya'), (49.15, 50.5, 'diserahkan|*kepada *Umi.')]),
+(50.94, 'resah', 'left', [(51.06, 51.6, '*Tapi'), (51.76, 53.45, 'apa yang|*dirancang|*tak *menjadi.')]),
+(53.8, 'malam', 'iris', [(53.92, 55.55, 'Rumah tu|terpaksa|*dijual.')]),
+(55.88, 'senja', 'left', [(56.0, 57.45, '*Umi *dan *Alang,|adik kami'), (57.48, 58.72, 'yang tak dapat|*melihat'), (58.78, 60.0, 'dan tak boleh|*berjalan,')]),
+(60.21, 'malam', 'left', [(60.33, 62.25, 'terpaksa|berpindah ke|*rumah *sewa.')]),
+(62.54, 'tenang', 'iris', [(62.66, 64.8, 'Abang Long dah|kata dia akan|*bertanggungjawab.')]),
+(65.2, 'sayang', 'left', [(65.32, 67.08, 'Angah *hargai|semua yang|Abang Long'), (67.1, 68.55, 'dah buat untuk|*keluarga *kita.')]),
+(68.94, 'malam', 'iris', [(69.06, 69.68, '*Cuma'), (69.78, 71.95, 'sampai hari ni|Angah masih|*terfikir.')]),
+(72.36, 'tenang', 'iris', [(72.48, 74.27, 'Kalau dulu kita|*sama-sama|*hulurkan'), (74.3, 75.88, '*RM200|*sebulan,')]),
+(76.21, 'rumah', 'iris', [(76.33, 77.6, 'mungkin|*Umi dan *Alang'), (77.65, 79.0, 'masih tinggal di|*rumah *Walid.')]),
+(79.38, 'sayang', 'iris', [(79.5, 79.95, '*Umi,'), (80.22, 82.15, 'di mana pun|Umi *tinggal|lepas ni,')]),
+(82.46, 'tenang', 'left', [(82.58, 84.28, 'Angah harap|kita *adik-beradik'), (84.32, 86.25, '*sama-sama *jaga|Umi dan Alang.')]),
+(86.8, 'senja', 'iris', [(86.92, 88.64, 'Itu|*tanggungjawab|kita *bersama.')])]
+# Masa dalam art() ditulis ikut rakaman V2. WARP = (saat suara semasa, saat V2), START = mula babak dalam V2.
+WARP=[(0, 0), (0.02, 0.02), (0.5, 0.5), (0.7, 0.68), (2.55, 2.5), (2.71, 2.74), (4.27, 4.27), (4.65, 4.6), (4.77, 4.72), (6.36, 6.33), (6.73, 6.68), (6.85, 6.8), (8.55, 8.45), (8.98, 8.97), (9.1, 9.09), (10.45, 10.44), (10.73, 10.76), (10.85, 10.88), (12.6, 12.65), (12.85, 12.86), (13.57, 13.56), (13.77, 13.8), (14.24, 14.26), (14.53, 14.53), (15.57, 15.54), (16.03, 16.03), (16.15, 16.15), (18.05, 18.07), (18.26, 18.17), (18.38, 18.29), (19.84, 20.0), (19.87, 20.02), (22.06, 21.98), (22.4, 22.47), (22.52, 22.59), (24.38, 24.35), (24.4, 24.37), (26.51, 26.44), (26.86, 26.9), (26.98, 27.02), (28.63, 28.64), (28.96, 29.04), (29.08, 29.16), (30.04, 30.0), (30.2, 30.21), (32.03, 32.25), (32.05, 32.27), (34.15, 34.46), (34.53, 34.86), (34.65, 34.98), (36.13, 36.5), (36.15, 36.52), (37.65, 37.91), (37.96, 38.27), (38.08, 38.39), (39.93, 40.1), (39.95, 40.12), (40.95, 41.27), (41.35, 41.76), (41.47, 41.88), (43.42, 43.93), (43.46, 44.05), (45.86, 46.4), (46.29, 46.91), (46.41, 47.03), (47.2, 47.79), (47.36, 48.01), (49.12, 49.8), (49.15, 49.82), (50.5, 51.05), (50.94, 51.5), (51.06, 51.62), (51.6, 52.14), (51.76, 52.34), (53.45, 54.02), (53.8, 54.45), (53.92, 54.57), (55.55, 56.29), (55.88, 56.68), (56.0, 56.8), (57.45, 58.4), (57.48, 58.42), (58.72, 59.75), (58.78, 59.77), (60.0, 60.85), (60.21, 60.96), (60.33, 61.08), (62.25, 62.89), (62.54, 63.4), (62.66, 63.52), (64.8, 65.64), (65.2, 66.17), (65.32, 66.29), (67.08, 68.1), (67.1, 68.12), (68.55, 69.61), (68.94, 70.08), (69.06, 70.2), (69.68, 70.79), (69.78, 70.93), (71.95, 72.98), (72.36, 73.49), (72.48, 73.61), (74.27, 75.45), (74.3, 75.47), (75.88, 77.13), (76.21, 77.46), (76.33, 77.58), (77.6, 78.9), (77.65, 78.92), (79.0, 80.12), (79.38, 80.59), (79.5, 80.71), (79.95, 81.17), (80.22, 81.47), (82.15, 83.26), (82.46, 83.6), (82.58, 83.72), (84.28, 85.5), (84.32, 85.52), (86.25, 87.24), (86.8, 87.68), (86.92, 87.8), (88.64, 89.67), (90.5, 91.4)]
+START=[0, 4.6, 6.68, 8.97, 10.76, 16.03, 18.17, 22.47, 26.9, 29.04, 34.86, 38.27, 41.76, 46.91, 51.5, 54.45, 56.68, 60.96, 63.4, 66.17, 70.08, 73.49, 77.46, 80.59, 83.6, 87.68]
 def words_of(c):
     a,b,s=c;L=[[(w.lstrip('*'),w[0]=='*') for w in l.split()] for l in s.split('|')];n=[len(w)+1.5 for l in L for w,_ in l];T=sum(n);o=[];p=0;k=0
     for l in L:
@@ -245,7 +248,7 @@ def art(i,g,t,u,e):
     elif i==1: # peninggalan arwah ayah
         g.circ(170,930,70,hx('FFF6DC'));hill(g,1470,22,hx('E59A45'),.4);tree(g,130,1600,1.3,t,hx('7DA24C'));ayahrumah(g,600,1640,1.62,1,t);ground(g,1636,hx('B9642C'))
         a=sm(u/.5)*(.92-.5*sm((t-6.0)/.7));g.glow(250,1540,360,CREAM,.8*a)
-        with A(g,a):org(g,250,1830,600,CREAM,PELUK);songkok(g,250,1830,600)
+        with A(g,a):org(g,250,1830,600,CREAM,PELUK);songkok(g,250,1830,600);label(g,250,1885,'Walid',1,sz=42)
         [g.circ(250+110*sin(q*2.1+t),1780-((t*90+q*110)%620),7,CREAM,.7*sm(u/.5)) for q in range(7)]
     elif i==2: # empat beradik membesar
         g.circ(870,930,80,hx('FFF1BE'));cloud(g,280+14*sin(t),930,.5,WHITE,.7);hill(g,1460,24,hx('3E9A74'),.4);tree(g,930,1600,1.15,t,hx('6CC070'));ayahrumah(g,520,1560,1.3,1,t);ground(g,1556,hx('2F7F62'))
@@ -442,7 +445,7 @@ def card(g,cd,t,co,em,al):
             x+=w+sp*s/100
         y+=s*.26
 def scene(g,i,t):
-    c=g.c;e=ENV[min(len(ENV)-1,int(t*FPS))];u=t-S[i][0];c.set_source_surface(bg(i));c.paint();z=1.01+.004*u+.006*hit(t);c.save();c.translate(540,1300);c.scale(z,z);c.translate(-540,-1370);art(i,g,t,u,e);c.restore();words(i,g,t)
+    c=g.c;e=ENV[min(len(ENV)-1,int(t*FPS))];u=t-S[i][0];c.set_source_surface(bg(i));c.paint();z=1.01+.004*u+.006*hit(t);c.save();c.translate(540,1300);c.scale(z,z);c.translate(-540,-1370);w=max(START[i],float(np.interp(t,*zip(*WARP))));art(i,g,w,w-START[i],e);c.restore();words(i,g,t)
 def frame(c,t):
     g=G(c);i=max(q for q in range(N) if t>=S[q][0]-1e-6);u=t-S[i][0];m=S[i][2];T=.27
     if i and u<T and m!='cut':
