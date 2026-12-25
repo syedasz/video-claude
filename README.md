@@ -31,6 +31,7 @@ Projek dalam repo ini:
 - **[EP02: Kebaikan Isteri](kebaikan-isteri/)**: sambungan Suara Ayah, motion teks + 15 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 55s.
 - **[Ikhlas, Semut Hitam](ikhlas-semut-hitam/)**: motion teks + 25 babak ilustrasi vektor ikut sebutan voiceover, muzik latar dibuang, 48s.
 - **[Rambutan Ibu Mentua](rambutan-ibu-mentua/)**: motion teks + 21 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 48s.
+- **[EP03: Sepinggan Nasi](sepinggan-nasi/)**: siri Indahnya Rumah Tangga, motion teks + 14 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 54s.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Livelah cat ad
