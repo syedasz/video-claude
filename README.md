@@ -40,6 +40,10 @@ Projek dalam repo ini:
 - **[EP10: Bila Rambut Kita Sama-Sama Memutih](tangan-yang-sama/)**: siri Indahnya Rumah Tangga, motion teks + 12 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 51s.
 - **[Rumah Pusaka Arwah Walid](rumah-pusaka-ayah/)**: motion teks + 30 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 106s.
 - **[Siapa Yang Kita Pandang?](siapa-yang-kita-pandang/)**: kisah keluarga, kartun 2D 5 babak, VO Adli Halim + piano, 30s.
+- **[Nasi Masih Panas](nasi-masih-panas/)**: kisah telefon di meja makan, kartun 2D 5 babak, VO Imran, 45s.
+- **[Panggilan Untuk Nenek](panggilan-untuk-nenek/)**: kisah menghubungi orang tua, kartun 2D 5 babak, VO Imran, 45s.
+- **[Ibu Juga Penat](ibu-juga-penat/)**: kisah meringankan kerja ibu, kartun 2D 5 babak, VO Imran, 45s.
+- **[Maafkan Ayah](maafkan-ayah/)**: kisah meminta maaf kepada anak, kartun 2D 5 babak, VO Imran, 45s.
 - **[Bekal Hari Pertama](bekal-hari-pertama/)**: kisah hari pertama sekolah, kartun 2D 5 babak, VO Imran + Endun, 45s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
