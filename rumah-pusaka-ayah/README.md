@@ -1,6 +1,6 @@
 # Rumah Pusaka Arwah Walid (motion teks + imej)
 
-Video 9:16, 1080×1920, 30 fps, 90.5s. Teks dan imej ikut masa sebutan voiceover (versi "Walid"). 26 babak ilustrasi vektor dilukis dengan kod (Python + cairo), tanpa imej AI dan tanpa HyperFrames.
+Video 9:16, 1080×1920, 30 fps, 106.4s. Teks dan imej ikut masa sebutan voiceover (Ijam V2, disambung penutup "Umi, di mana pun Umi tinggal lepas ni" daripada rakaman sebelumnya pada 1:35). 30 babak ilustrasi vektor dilukis dengan kod (Python + cairo), tanpa imej AI dan tanpa HyperFrames.
 
 - Hasil: `rumah-pusaka-ayah-final.mp4`
 - Suara: `audio/voiceover.mp3`. Suara sahaja, **tiada muzik latar**. Aras dinaikkan kepada kira-kira -18 LUFS dan senyap pendek ditambah di hujung.
@@ -8,7 +8,7 @@ Video 9:16, 1080×1920, 30 fps, 90.5s. Teks dan imej ikut masa sebutan voiceover
 
 ## Ubah
 
-Dalam `generate.py`: teks dan masa sebutan di `S` (`*` = perkataan ditekankan), padanan masa animasi dengan suara di `WARP`, warna di `PAL`, imej di `art()`, rumah di `ayahrumah()`, kerusi roda di `kerusi()`. `draw.py` ialah alat lukisan, `envelope.json` ialah kekuatan suara setiap frame.
+Dalam `generate.py`: teks dan masa sebutan di `S` (`*` = perkataan ditekankan), susunan lukisan dan padanan masanya di `SENI`, warna di `PAL`, imej di `art()`, rumah di `ayahrumah()`, kerusi roda di `kerusi()`. `draw.py` ialah alat lukisan, `envelope.json` ialah kekuatan suara setiap frame.
 
 ```bash
 pip install cairocffi numpy             # perlu juga ffmpeg dan font Poppins
