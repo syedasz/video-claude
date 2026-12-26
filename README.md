@@ -54,6 +54,14 @@ Projek dalam repo ini:
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
+## Siri TFlorist
+
+Status, storyboard, caption dan prompt setiap topik ada dalam [Google Sheet TFlorist](https://docs.google.com/spreadsheets/d/1UbP42iurZZEyjdxWLW9TgGTr--Gvo2VLf4LFybASofk/edit) (akses pemilik sahaja):
+
+- Tab `10 Video Motion`: tajuk, caption, hashtag, **status**, tarikh post, link TikTok
+- Tab `Storyboard Motion`: 5 babak bagi setiap topik
+- Tab `Prompt Motion`: prompt penuh, salin satu sel
+
 ## Livelah cat ad
 
 Suntingan video iklan Livelah (dua kucing di kedai mamak) yang dibina sebagai komposisi [HyperFrames](https://hyperframes.heygen.com): HTML + GSAP, 1080×1920.
