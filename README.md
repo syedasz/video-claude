@@ -66,6 +66,8 @@ Projek dalam repo ini:
 - **[Debunga Lily Kotorkan Baju? Buat Ni](debunga-lily/)**: TFlorist topik 16, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Ada Kucing? Jangan Bawa Balik Lily](kucing-lily/)**: TFlorist topik 17, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[4 Perkara Nak Beritahu Florist Sebelum Tempah](tempah-boke/)**: TFlorist topik 18, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Maksud Warna Ros](maksud-warna-ros/)**: TFlorist topik 19, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Paket Kecil Dalam Boke Tu Untuk Apa?](paket-makanan-bunga/)**: TFlorist topik 20, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
