@@ -1,0 +1,22 @@
+{
+  "name": "debunga-lily",
+  "version": "1.0.0",
+  "description": "Video motion Remotion 30s: Debunga Lily Kotorkan Baju? Buat Ni",
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "render": "./render.sh",
+    "audio": "python3 tools/build_audio.py",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}

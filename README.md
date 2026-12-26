@@ -61,6 +61,7 @@ Projek dalam repo ini:
 - **[Kelopak Luar Ros Lebam, Rosak Ke?](kelopak-ros-lebam/)**: TFlorist topik 10, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Jangan Letak Bunga Dekat Buah](bunga-dekat-buah/)**: TFlorist topik 14, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Hydrangea Layu? Cuba Rendam](hydrangea-rendam/)**: TFlorist topik 15, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Debunga Lily Kotorkan Baju? Buat Ni](debunga-lily/)**: TFlorist topik 16, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
