@@ -40,6 +40,7 @@ Projek dalam repo ini:
 - **[EP10: Bila Rambut Kita Sama-Sama Memutih](tangan-yang-sama/)**: siri Indahnya Rumah Tangga, motion teks + 12 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 51s.
 - **[Rumah Pusaka Arwah Walid](rumah-pusaka-ayah/)**: motion teks + 30 babak ilustrasi vektor ikut sebutan voiceover, tanpa muzik latar, 106s.
 - **[Berdamai Dengan Takdir](berdamai-dengan-takdir/)**: motion teks + 22 babak ilustrasi vektor ikut sebutan voiceover, 82s.
+- **[Rise of the Fallen Empire](rise-of-the-fallen-empire/)**: motion cinematic perang legenda, 13 babak ikut rentak lagu, 60s.
 - **[Siapa Yang Kita Pandang?](siapa-yang-kita-pandang/)**: kisah keluarga, kartun 2D 5 babak, VO Adli Halim + piano, 30s.
 - **[Nasi Masih Panas](nasi-masih-panas/)**: kisah telefon di meja makan, kartun 2D 5 babak, VO Imran, 45s.
 - **[Panggilan Untuk Nenek](panggilan-untuk-nenek/)**: kisah menghubungi orang tua, kartun 2D 5 babak, VO Imran, 45s.
