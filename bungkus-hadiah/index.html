@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><title>Bungkus Hadiah 4 Langkah - TFlorist</title><style>
+@font-face{font-family:Fr;font-weight:600;src:url(assets/fonts/fraunces-latin-600-normal.woff2)}
+@font-face{font-family:Fr;font-weight:900;src:url(assets/fonts/fraunces-latin-900-normal.woff2)}
+@font-face{font-family:DM;font-weight:600;src:url(assets/fonts/dm-sans-latin-600-normal.woff2)}
+@font-face{font-family:DM;font-weight:800;src:url(assets/fonts/dm-sans-latin-800-normal.woff2)}
+@font-face{font-family:Yt;src:url(assets/fonts/yellowtail-latin-400-normal.woff2)}
+html,body{margin:0;background:#f7f2ea}*{box-sizing:border-box}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f3e6dc;font-family:DM;color:#2b211e}
+#root>*{position:absolute}
+#satin{left:-60px;top:-60px;width:1200px;height:2040px;background:url(assets/img/satin.jpg) center/cover}
+#veil{inset:0;background:linear-gradient(#f9f3ec 0,#f9f3ecf2 21%,#f9f3ec00 38%,#f9f3ec00 66%,#f9f3ecb0 82%,#f9f3ec 100%)}
+#ray{left:-200px;top:200px;width:1600px;height:1100px;background:linear-gradient(115deg,#fff0 30%,#fffb 38%,#fff0 44%,#fff0 50%,#fff9 56%,#fff0 66%);opacity:.4;mix-blend-mode:soft-light}
+/* tajuk */
+.hd{left:60px;width:960px;top:215px;text-align:center;visibility:hidden}
+.hd b{display:block;font:900 100px/1.02 Fr;letter-spacing:-2px}
+.hd i{display:block;font:400 74px/1 Yt;color:#a3182f;margin-bottom:8px}
+#hook{visibility:visible;top:180px}#hook b{font-size:118px}#hook .q{color:#a3182f;display:inline-block}
+#four{left:0;width:1080px;top:1232px;display:flex;justify-content:center;gap:28px}
+#four u,#bar u{text-decoration:none;display:grid;place-items:center;border-radius:50%;font:900 60px/1 Fr;color:#fff8ee;background:#a3182f}
+#four u{width:112px;height:112px;box-shadow:0 12px 24px #5a1a1a55}
+#bar{left:290px;top:118px;width:500px;display:flex;justify-content:space-between;align-items:center}
+#bar:before{content:"";position:absolute;left:30px;right:30px;top:32px;height:6px;border-radius:9px;background:#e2cfc0}
+#fill{position:absolute;left:30px;top:32px;width:440px;height:6px;border-radius:9px;background:#a3182f;transform-origin:0 0}
+#bar u{position:relative;width:68px;height:68px;font-size:38px;background:#e2cfc0;color:#8a7264}
+/* kapsyen */
+.cap{left:70px;width:940px;top:1392px;height:176px;display:flex;align-items:center;justify-content:center;visibility:hidden}
+.cap p{margin:0;padding:22px 44px 26px;border-radius:38px;background:#fffaf3f2;box-shadow:0 14px 34px #6b3f2a2e;text-align:center;font:600 54px/1.2 DM;text-wrap:balance}
+.cap span{display:inline-block}.cap .k{font-weight:800;color:#a3182f}
+/* pentas 3D */
+#stage{inset:0;perspective:2600px;perspective-origin:540px 860px}
+#stage *{position:absolute}
+.g{transform-style:preserve-3d;left:0;top:0;width:0;height:0}
+.f{backface-visibility:hidden;overflow:hidden}
+.rib{overflow:hidden;background:repeating-linear-gradient(90deg,#0001 0 2px,#fff1 2px 5px),linear-gradient(#8a1027,#c02440 18%,#ad1a35 50%,#c02440 82%,#8a1027);color:#f0cf86;font:400 46px/76px Yt;height:76px;white-space:nowrap;text-indent:12px;word-spacing:2px}
+#gsh{border-radius:60px;background:#4a2415;filter:blur(34px);opacity:.42}
+#fsh{left:210px;top:1165px;width:760px;height:70px;border-radius:50%;background:#4a2415;filter:blur(26px);opacity:0}
+#bag{left:110px;top:470px;width:480px;height:740px;transform-origin:50% 100%}
+#cta{left:190px;top:1262px;width:700px;height:112px;border-radius:60px;background:#a3182f;color:#fff8ee;font:800 50px/108px DM;text-align:center;box-shadow:0 16px 32px #5a1a1a55;visibility:hidden}
+#sprig{left:-40px;top:830px;width:420px;height:560px;transform-origin:20% 100%}
+.sp{width:46px;height:46px;visibility:hidden}
+</style></head><body>
+<div id="root" data-composition-id="bungkus-hadiah" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+<audio id="vo" data-start="0" data-duration="30" data-media-start="0" data-track-index="1" data-volume="1" src="assets/vo.mp3"></audio>
+<audio id="mus" data-start="0" data-duration="30" data-media-start="0" data-track-index="2" data-volume="1" src="assets/music-sfx.mp3"></audio>
+<div id="satin"></div><div id="ray"></div><div id="veil"></div>
+<div id="fsh"></div>
+<svg id="bag" viewBox="0 0 480 740"><defs>
+<linearGradient id="bg1" x2="1" y2=".4"><stop stop-color="#2d6b4c"/><stop offset=".6" stop-color="#235940"/><stop offset="1" stop-color="#1a4732"/></linearGradient>
+<clipPath id="lc"><circle cx="205" cy="290" r="96"/></clipPath></defs>
+<path d="M130 170C125 30 175 10 215 10S305 30 300 170" fill="none" stroke="#a88a5c" stroke-width="13"/>
+<path d="M30 160H400L460 130V716L400 740H30Z" fill="#143a29"/><path d="M400 160L460 130V716L400 740Z" fill="#17402d"/><path d="M430 145V728" stroke="#0e2c1e" stroke-width="3"/>
+<path d="M10 160H400V740H10Z" fill="url(#bg1)"/><path d="M10 160H400V186H10Z" fill="#fff" opacity=".07"/>
+<path d="M118 175C113 60 165 34 205 34S297 60 292 175" fill="none" stroke="#d9bd8b" stroke-width="13"/><circle cx="118" cy="180" r="9" fill="#d9bd8b"/><circle cx="292" cy="180" r="9" fill="#d9bd8b"/>
+<circle cx="205" cy="290" r="103" fill="#d9bd8b"/><image href="assets/img/logo.jpg" x="95" y="180" width="220" height="220" clip-path="url(#lc)"/></svg>
+<svg id="sprig" viewBox="0 0 420 560"></svg>
+<div id="stage"></div>
+<div class="hd" id="hook"><b>TAK RETI</b><b>BUNGKUS</b><b>HADIAH<span class="q">?</span></b></div>
+<div id="four"><u>1</u><u>2</u><u>3</u><u>4</u></div>
+<div id="bar"><div id="fill"></div><u>1</u><u>2</u><u>3</u><u>4</u></div>
+<div class="hd" id="h1"><i>langkah satu</i><b>Buka &amp; Lapik</b></div>
+<div class="hd" id="h2"><i>langkah dua</i><b>Letak &amp; Lipat</b></div>
+<div class="hd" id="h3"><i>langkah tiga</i><b>Lilit &amp; Ikat</b></div>
+<div class="hd" id="h4"><i>langkah empat</i><b>Sentuhan Akhir</b></div>
+<div class="hd" id="h5" style="top:115px"><b style="font-size:150px;line-height:1.2;color:#a3182f">Siap!</b><b style="font:600 56px/1.2 Fr;letter-spacing:-.5px">Hadiah istimewa buat<br>insan tersayang</b></div>
+<div id="cta">Follow @tflorist25</div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+/* ============ SEMUA MASA (saat) DI SINI, ikut suara ============ */
+const CUE={soalan:1.4,tengok:2.94,empat:3.73,undur:4.1,
+ s1:5.05,buka:6.4,lapik:7.35, s2:9.35,letak:10.65,lipat:12.5,
+ s3:14.6,tutup:15.95,lilit:16.98,ikat:17.9, s4:20.25,hati:21.55,beg:22.85, siap:24.8,follow:27.3};
+const CAPTIONS=[
+ [.15,2.75,"Nak bagi *hadiah,* tapi tak reti bungkus?"],[2.9,5,"Tengok ni, *4 langkah* je!"],
+ [6.4,9.15,"Buka kotak, dan lapik dengan *kertas tisu*"],
+ [10.65,12.1,"Letak hadiah *di tengah*"],[12.12,14.4,"kemudian *lipat tisu* menutupinya"],
+ [16,17.9,"Tutup kotak, *lilit reben*"],[17.95,20.05,"dan ikat jadi *simpulan cantik*"],
+ [21.55,22.8,"Tambah *pelekat hati*"],[22.9,24.6,"dan sediakan *beg kertas*"],
+ [25.7,27.2,"Nampak *istimewa,* kan?"],[27.3,29.98,"Follow *T Florist* untuk idea hadiah lain!"]];
+/* =============================================================== */
+const $=s=>document.querySelector(s),W=700,D=470,H=190,NS="http://www.w3.org/2000/svg";
+const g=(p,id,tf="")=>{const e=document.createElement("div");e.className="g";if(id)e.id=id;e.style.transform=tf;p.append(e);return e};
+const f=(p,w,h,bg,tf="",html="",css="")=>{const e=document.createElement("div");e.className="f";e.style.cssText=`left:${-w/2}px;top:${-h/2}px;width:${w}px;height:${h}px;background:${bg};transform:${tf};${css}`;e.innerHTML=html;p.append(e);return e};
+const two=(p,w,h,a,b,tf,css="")=>{f(p,w,h,a,tf,"",css);f(p,w,h,b,tf+" rotateY(180deg)","",css)};
+// kuboid untuk botol hadiah
+const cub=(p,w,d,h,top,side,dark,html="")=>{f(p,w,d,top,`translateZ(${h}px)`,html);f(p,w,h,side,`translate3d(0,${d/2}px,${h/2}px) rotateX(-90deg)`);f(p,w,h,dark,`translate3d(0,${-d/2}px,${h/2}px) rotateX(90deg)`);f(p,h,d,dark,`translate3d(${w/2}px,0,${h/2}px) rotateY(90deg)`);f(p,h,d,side,`translate3d(${-w/2}px,0,${h/2}px) rotateY(-90deg)`)};
+const pos=g($("#stage"),"pos"),cam=g(pos,"cam"),spin=g(cam,"spin"),box=g(spin,"box");
+const gsh=f(spin,W+70,D+90,"#4a2415","translate3d(18px,26px,-3px)");gsh.id="gsh";gsh.style.background="";gsh.style.backfaceVisibility="visible";gsh.style.overflow="visible";
+// badan kotak
+const white="linear-gradient(170deg,#fffefc,#f4ece7)",pink="linear-gradient(90deg,#d42a72,#b51c5c)";
+f(box,W,D,"radial-gradient(#f0bcc6 35%,#cf8f9d)","translateZ(2px)");
+f(box,W,D,"#b9a59c","translateZ(1px) rotateY(180deg)");
+two(box,W,H,"linear-gradient(#f6eee9,#dfd1ca)","linear-gradient(#f3c3cc,#d093a0)",`translate3d(0,${D/2}px,${H/2}px) rotateX(-90deg)`);
+two(box,W,H,"#e6d9d3","linear-gradient(#cf8f9d,#efb9c4)",`translate3d(0,${-D/2}px,${H/2}px) rotateX(90deg)`);
+two(box,H,D,"linear-gradient(90deg,#c92468,#a01650)","linear-gradient(90deg,#efb9c4,#cf8f9d)",`translate3d(${W/2}px,0,${H/2}px) rotateY(90deg)`);
+two(box,H,D,"linear-gradient(90deg,#b51c5c,#dc3279)","linear-gradient(90deg,#cf8f9d,#f2c0ca)",`translate3d(${-W/2}px,0,${H/2}px) rotateY(-90deg)`);
+// penutup berengsel di belakang
+const lidT=g(box,"",`translate3d(0,${-D/2}px,${H+1}px)`),lid=g(lidT,"lid");
+f(lid,W,D,white,`translateY(${D/2}px)`,"","border-radius:3px;box-shadow:inset 0 0 0 2px #e9ddd6");
+f(lid,W,D,"linear-gradient(#d899a6,#f2bfc9 35%,#f8d3da)",`translateY(${D/2}px) rotateY(180deg)`);
+const flapT=g(lid,"",`translate3d(0,${D+2}px,0)`),flap=g(flapT,"flap");
+two(flap,W-14,64,"linear-gradient(#f7f0eb,#e7dbd4)","linear-gradient(#f8d3da,#f0bcc6)","translateY(32px)","border-radius:0 0 26px 26px");
+// kertas tisu
+const crease=(w,h,s)=>{let o="";for(let i=0;i<9;i++){const a=(i*137+s*71)%w,b=(i*211+s*37)%w;o+=`<path d="M${a} 0L${(a+b)/2} ${h*(.3+(i%4)*.13)}L${b} ${h}" stroke="${i%2?'#fff':'#d8c7bd'}" stroke-width="${i%2?4:2.5}" fill="none" opacity=".4"/><path d="M${a} 0L${(a+b)/2} ${h*(.3+(i%4)*.13)}L${a+90} ${h*.2}Z" fill="${i%2?'#fff':'#e6d8cf'}" opacity=".22"/>`}return `<svg width="${w}" height="${h}" style="left:0;top:0">${o}</svg>`};
+const paper="linear-gradient(120deg,#fffdfb,#f3e8e1 45%,#fffaf6 70%,#efe3db)";
+const sheet=(p,w,h,tf,s,clip="")=>{f(p,w,h,paper,tf,crease(w,h,s),clip);f(p,w,h,paper,tf+" rotateY(180deg)",crease(w,h,s+3),clip)};
+const tis=g(box,"tis"),TW=W-22,TD=D-20,SG=H-14,FL=400;
+sheet(tis,TW,TD,"",1);
+const jag="clip-path:polygon(0 2%,22% 0,48% 1.5%,75% 0,99% 2%,97% 20%,100% 38%,97.5% 60%,100% 80%,98% 98%,70% 100%,45% 98.5%,20% 100%,0 98%)";
+const jagL="clip-path:polygon(100% 2%,78% 0,52% 1.5%,25% 0,1% 2%,3% 20%,0 38%,2.5% 60%,0 80%,2% 98%,30% 100%,55% 98.5%,80% 100%,100% 98%)";
+for(const [n,s] of [["L",-1],["R",1]]){const a=g(g(tis,"",`translateX(${s*TW/2}px)`),"sg"+n);sheet(a,SG,TD,`translateX(${s*SG/2}px)`,s+4);const b=g(g(a,"",`translateX(${s*SG}px)`),"fl"+n);
+ f(b,FL,TD,paper,`translateX(${s*FL/2}px)`,crease(FL,TD,s+6),s>0?jag:jagL);f(b,FL,TD,paper,`translateX(${s*FL/2}px) rotateY(180deg)`,crease(FL,TD,s+8),s>0?jagL:jag)}
+// hadiah: botol tanpa jenama
+const gift=g(box,"gift"),gb=g(gift,"","translateX(60px)"),gc=g(gift,"","translateX(-150px)"),gn=g(gift,"","translateX(-88px)");
+cub(gb,280,128,66,"linear-gradient(#f3c9ad,#e5ab8a 55%,#d99a78)","#cf8f6e","#bd7d5d",`<div style="left:14px;top:12px;width:252px;height:22px;border-radius:12px;background:#fff8;"></div><div style="left:58px;top:42px;width:168px;height:60px;border-radius:10px;background:#fff6ec;color:#a3182f;font:400 40px/58px Yt;text-align:center">untuk awak</div>`);
+cub(gn,20,96,54,"#e9c987","#c9a45c","#a98645");cub(gc,108,132,68,"linear-gradient(#4a3a35,#2b211e 50%,#1d1513)","#1d1513","#120c0b",`<div style="left:12px;top:14px;width:84px;height:14px;border-radius:9px;background:#fff3"></div>`);
+// reben
+const txt=n=>"Just for you &hearts; ".repeat(n);
+const rib=(id,len,tf,n)=>{const e=document.createElement("div");e.id=id;e.className="f rib";e.style.cssText=`left:${-len/2}px;top:-38px;width:${len}px;transform:${tf}`;e.innerHTML=txt(n);box.append(e)};
+rib("rh",W+6,`translate3d(0,0,${H+4}px)`,5);rib("rhR",H,`translate3d(${W/2+3}px,0,${H/2}px) rotateY(90deg)`,2);rib("rhL",H,`translate3d(${-W/2-3}px,0,${H/2}px) rotateY(-90deg)`,2);
+rib("rv",D+14,`translate3d(0,0,${H+6}px) rotateZ(90deg)`,3);rib("rvF",H+4,`translate3d(0,${D/2+6}px,${H/2}px) rotateX(-90deg) rotateZ(90deg)`,2);
+// simpulan (bow)
+const bow=g(box,"bow",`translateZ(${H+8}px)`);
+const bsh=f(bow,470,250,"radial-gradient(closest-side,#5a101f99,#5a101f00)","translate3d(8px,24px,1px)");bsh.id="bsh";
+const tail=(id,s,rot)=>{const h=g(bow,"",`translateZ(8px) rotateZ(${rot}deg)`),e=document.createElement("div");e.id=id;e.className="rib";e.style.cssText=`left:${s>0?0:-300}px;top:-38px;width:300px;transform-origin:${s>0?0:100}% 50%;text-indent:${s>0?52:44}px;clip-path:polygon(${s>0?"0 14%,100% 0,90% 50%,100% 100%,0 86%":"100% 14%,0 0,10% 50%,0 100%,100% 86%"})`;e.innerHTML="Just for you &hearts;";h.append(e)};
+tail("tl1",-1,-46);tail("tl2",1,50);
+const loop=(id,s)=>{const h=g(bow,"","translateZ(16px)"),i=g(h,id),e=document.createElement("div"),m=x=>s>0?x:300-x;
+ const P=(...a)=>a.map((v,k)=>k%2?v:m(v)).join(" ");
+ e.style.cssText=`left:${s>0?0:-300}px;top:-128px;width:300px;height:200px`;
+ e.innerHTML=`<svg width="300" height="200" viewBox="0 0 300 200" style="left:0;top:0;overflow:visible"><defs><linearGradient id="lg${id}" x1="${s>0?0:1}" x2="${s>0?1:0}" y2=".3"><stop stop-color="#7d0d22"/><stop offset=".35" stop-color="#b81f3b"/><stop offset=".72" stop-color="#d23a55"/><stop offset="1" stop-color="#97142c"/></linearGradient><path id="tp${id}" d="${s>0?`M58 92C110 42 190 20 262 38`:`M38 38C110 20 190 42 242 92`}"/></defs>
+ <path d="M${P(0,118)}C${P(60,28,190,-22,272,14)}C${P(312,52,300,136,232,164)}C${P(160,188,60,170,0,138)}Z" fill="url(#lg${id})"/>
+ <path d="M${P(46,122)}C${P(110,82,180,66,246,72)}C${P(262,98,244,134,206,146)}C${P(150,158,90,146,46,128)}Z" fill="#5f0919"/><path d="M${P(60,124)}C${P(120,104,190,96,246,104)}C${P(240,130,222,142,206,146)}C${P(150,158,96,146,60,128)}Z" fill="#8a1229"/>
+ <path d="M${P(10,112)}C${P(70,34,190,-12,266,20)}" fill="none" stroke="#ef8a9a" stroke-width="3" opacity=".6"/>
+ <text font-family="Yt" font-size="42" fill="#f0cf86"><textPath href="#tp${id}">Just for you</textPath></text></svg>`;i.append(e)};
+loop("lpL",-1);loop("lpR",1);
+const kn=document.createElement("div");kn.id="knot";kn.style.cssText="left:-40px;top:-42px;width:80px;height:88px;border-radius:26px;background:linear-gradient(90deg,#7d0d22,#c92a47 35%,#d94560 55%,#8a1027);box-shadow:0 8px 14px #3a061266";g(bow,"","translateZ(44px)").append(kn);
+// pelekat hati
+const hz=g(box,"",`translate3d(270px,142px,${H+8}px)`),hrt=g(hz,"hrt"),he=document.createElement("div");he.style.cssText="left:-62px;top:-58px;width:124px;height:116px";
+he.innerHTML=`<svg width="124" height="116" viewBox="0 0 124 116" style="left:0;top:0;overflow:visible"><defs><radialGradient id="hg" cx=".35" cy=".28" r=".85"><stop stop-color="#5cc48b"/><stop offset=".45" stop-color="#1f8a55"/><stop offset="1" stop-color="#0d4c2d"/></radialGradient></defs><path d="M66 116C20 82 4 58 8 34C14 6 50 2 66 30C82 2 118 6 124 34C126 58 110 84 66 116Z" fill="#3a201533" transform="translate(4 5)"/><path d="M62 110C16 76 0 54 4 30C10 2 46 -2 62 26C78 -2 114 2 120 30C124 54 108 76 62 110Z" fill="url(#hg)"/><path d="M20 34C22 20 34 14 44 20" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none" opacity=".75"/></svg>`;hrt.append(he);
+// baby's breath
+{let r=7,q=()=>(r=(r*16807)%2147483647)/2147483647,o="",fl="";const br=(x,y,a,l,n)=>{const X=x+Math.cos(a)*l,Y=y+Math.sin(a)*l;o+=`<path d="M${x} ${y}Q${(x+X)/2+8} ${(y+Y)/2} ${X} ${Y}" stroke="#8d9a72" stroke-width="${n*1.1}" fill="none"/>`;if(n<=1){for(let i=0;i<5;i++){const k=i*1.257;fl+=`<circle cx="${X+Math.cos(k)*5.5}" cy="${Y+Math.sin(k)*5.5}" r="5.6" fill="${q()>.5?'#fffdf7':'#f6ecdc'}"/>`}fl+=`<circle cx="${X}" cy="${Y}" r="3.2" fill="#e6cf9c"/>`;return}for(let i=0;i<3;i++)br(X,Y,a+(i-1)*.55+(q()-.5)*.35,l*(.62+q()*.2),n-1)};
+br(30,560,-1.25,190,4);br(10,540,-.75,150,4);$("#sprig").innerHTML=o+fl}
+// kilauan
+for(let i=0;i<14;i++){const s=document.createElementNS(NS,"svg");s.setAttribute("class","sp");s.setAttribute("viewBox","0 0 40 40");s.style.cssText=`left:${[150,860,300,760,930,110,540,220,880,420,680,960,90,600][i]}px;top:${[620,560,500,1100,820,960,470,1130,1010,560,520,680,780,1160][i]}px`;s.innerHTML='<path d="M20 0C22 15 25 18 40 20C25 22 22 25 20 40C18 25 15 22 0 20C15 18 18 15 20 0Z" fill="#fff6d8" stroke="#d9a94e" stroke-width="1.4"/>';$("#root").insertBefore(s,$("#hook"))}
+
+const tl=gsap.timeline({paused:true}),C=CUE,S=(s,v)=>gsap.set(s,v);
+// ---- keadaan awal: hadiah siap (frame 0 = cover)
+S("#pos",{x:540,y:905});S("#cam",{rotationX:38,rotationY:11});S("#spin",{rotationZ:-14});S("#lid",{rotationX:0});S("#flap",{rotationX:-90});
+S("#tis",{z:6,visibility:"hidden"});S("#sgL",{rotationY:88});S("#sgR",{rotationY:-88});S("#flL",{rotationY:88});S("#flR",{rotationY:-86});S("#gift",{z:12,visibility:"hidden"});
+S("#lpL",{rotationY:16});S("#lpR",{rotationY:-16});S("#bag",{y:-1300});S("#four u",{scale:0});S("#bar",{y:-240});S("#fill",{scaleX:0});S("#sprig",{x:-420});
+// latar hidup
+tl.fromTo("#satin",{scale:1,x:0,y:0},{scale:1.07,x:-22,y:20,duration:30,ease:"none"},0);
+tl.fromTo("#ray",{x:-160},{x:180,duration:30,ease:"none"},0);
+// ---- hook
+tl.fromTo("#spin",{rotationZ:-14},{rotationZ:-6,duration:4,ease:"sine.inOut"},0);
+tl.fromTo("#box",{z:0},{z:22,duration:1,yoyo:true,repeat:3,ease:"sine.inOut"},0);
+tl.to("#hook .q",{keyframes:[{rotation:-16,scale:1.35,duration:.16},{rotation:14,duration:.14},{rotation:-9,duration:.13},{rotation:0,scale:1,duration:.2}]},C.soalan+.55);
+tl.to("#cam",{keyframes:[{rotationY:20,duration:.13},{rotationY:2,duration:.15},{rotationY:16,duration:.13},{rotationY:11,duration:.2}]},C.soalan+.1);
+tl.to("#four u",{scale:1,duration:.4,stagger:.13,ease:"back.out(2.4)"},C.empat);
+// undur: buka balik balutan
+tl.to("#hrt",{z:500,scale:0,duration:.35,ease:"power2.in"},C.undur);
+tl.to("#lpL,#lpR,#tl1,#tl2",{scale:0,duration:.3,stagger:.05,ease:"back.in(1.6)"},C.undur+.12).to("#knot,#bsh",{scale:0,duration:.2},C.undur+.42);
+tl.fromTo("#rvF",{clipPath:"inset(0 0 0 0%)"},{clipPath:"inset(0 100% 0 0%)",duration:.14,ease:"none"},C.undur+.5).fromTo("#rv",{clipPath:"inset(0 0% 0 0)"},{clipPath:"inset(0 100% 0 0)",duration:.24,ease:"none"},C.undur+.62);
+tl.fromTo("#rhR,#rhL",{clipPath:"inset(0 0% 0 0)"},{clipPath:"inset(0 100% 0 0)",duration:.12,ease:"none"},C.undur+.62).fromTo("#rh",{clipPath:"inset(0 0% 0 0%)"},{clipPath:"inset(0 50% 0 50%)",duration:.26,ease:"none"},C.undur+.72);
+tl.to("#hook",{y:-90,autoAlpha:0,duration:.35,ease:"power2.in"},C.s1-.3).to("#four u",{y:120,scale:0,duration:.3,stagger:.03,ease:"power2.in"},C.s1-.35);
+tl.to("#bar",{y:0,duration:.5,ease:"back.out(1.4)"},C.s1);
+const head=(n,a,b)=>{tl.fromTo("#h"+n,{y:60,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:"back.out(1.6)"},a);if(b)tl.to("#h"+n,{y:-50,autoAlpha:0,duration:.22,ease:"power2.in"},b-.22);
+ if(n<5){tl.to(`#bar u:nth-of-type(${n})`,{backgroundColor:"#a3182f",color:"#fff8ee",duration:.2},a+.05).fromTo(`#bar u:nth-of-type(${n})`,{scale:1},{scale:1.3,duration:.18,yoyo:true,repeat:1},a+.05);if(n>1)tl.to("#fill",{scaleX:(n-1)/3,duration:.4},a-.1)}};
+head(1,C.s1+.1,C.s2);head(2,C.s2,C.s3);head(3,C.s3,C.s4);head(4,C.s4,C.siap);head(5,C.siap,0);
+const view=(t,tilt,rz,x,y,s,d=1,ry=11)=>{tl.to("#cam",{rotationX:tilt,rotationY:ry,scale:s,duration:d,ease:"power2.inOut"},t);tl.to("#spin",{rotationZ:rz,duration:d,ease:"power2.inOut"},t);tl.to("#pos",{x,y,duration:d,ease:"power2.inOut"},t)};
+// ---- 1 buka & lapik
+view(C.s1-.05,42,-14,540,1080,.88,1.1);
+tl.to("#lid",{rotationX:99,duration:.8,ease:"back.out(1.25)"},C.buka).to("#flap",{rotationX:-22,duration:.6},C.buka+.1);
+view(C.buka,37,-10,540,1120,.85,1);
+tl.set("#tis",{visibility:"visible"},C.lapik);
+tl.fromTo("#sgL",{rotationY:6},{rotationY:88,duration:.7,ease:"power2.inOut",immediateRender:false},C.lapik+.35).fromTo("#sgR",{rotationY:-6},{rotationY:-88,duration:.7,ease:"power2.inOut",immediateRender:false},C.lapik+.35);
+tl.fromTo("#flL",{rotationY:-14},{rotationY:-24,duration:.9,ease:"back.out(1.5)",immediateRender:false},C.lapik+.45).fromTo("#flR",{rotationY:14},{rotationY:24,duration:.9,ease:"back.out(1.5)",immediateRender:false},C.lapik+.45);
+tl.fromTo("#tis",{z:1500,rotationZ:9},{z:6,rotationZ:0,duration:.95,ease:"power2.out",immediateRender:false},C.lapik);
+tl.to("#flL",{rotationY:-14,duration:.9,yoyo:true,repeat:1,ease:"sine.inOut"},C.lapik+1.5).to("#flR",{rotationY:14,duration:.9,yoyo:true,repeat:1,ease:"sine.inOut"},C.lapik+1.6);
+// ---- 2 letak & lipat
+view(C.s2,35,-6,540,1120,.87,1.4,7);
+tl.set("#gift",{visibility:"visible"},C.letak-.1);
+tl.fromTo("#gift",{z:1500,rotationZ:-50,rotationY:24},{z:12,rotationZ:8,rotationY:0,duration:.85,ease:"bounce.out",immediateRender:false},C.letak-.1);
+tl.to("#gift",{rotationZ:0,duration:.35,ease:"power2.out"},C.letak+.8);
+tl.to("#flL",{rotationY:88,duration:.75,ease:"power2.inOut"},C.lipat+.1).to("#flR",{rotationY:-86,duration:.75,ease:"power2.inOut"},C.lipat+.65);
+tl.fromTo("#box",{scale:1},{scale:1.03,duration:.14,yoyo:true,repeat:1,immediateRender:false},C.lipat+1.4);tl.set("#gift",{visibility:"hidden"},C.lipat+1.42);
+// ---- 3 lilit & ikat
+view(C.s3,37,-12,540,1110,.87,1.1);
+tl.to("#lid",{rotationX:0,duration:.7,ease:"power2.in"},C.tutup).to("#flap",{rotationX:-90,duration:.45,ease:"power1.in"},C.tutup+.25);
+tl.set("#tis,#gift",{visibility:"hidden"},C.tutup+.75);
+tl.fromTo("#box",{z:0},{z:-0.1,scaleX:1.03,scaleY:1.03,duration:.1,yoyo:true,repeat:1,immediateRender:false},C.tutup+.7);
+view(C.lilit-.2,36,-9,540,940,1.05,1.2);
+const wipe=(s,a,b,d,t)=>tl.fromTo(s,{clipPath:a},{clipPath:b,duration:d,ease:"none",immediateRender:false},t);
+wipe("#rhL","inset(0 0 0 100%)","inset(0 0 0 0%)",.12,C.lilit);wipe("#rh","inset(0 100% 0 0%)","inset(0 0% 0 0%)",.3,C.lilit+.1);wipe("#rhR","inset(0 100% 0 0)","inset(0 0% 0 0)",.12,C.lilit+.4);
+wipe("#rv","inset(0 100% 0 0)","inset(0 0% 0 0)",.26,C.lilit+.5);wipe("#rvF","inset(0 100% 0 0%)","inset(0 0% 0 0%)",.13,C.lilit+.76);
+tl.to("#knot",{scale:1,duration:.3,ease:"back.out(2)"},C.ikat).to("#bsh",{scale:1,duration:.5},C.ikat+.2);
+tl.fromTo("#tl1",{scaleX:0,scaleY:.5},{scaleX:1,scaleY:1,duration:.5,ease:"back.out(1.5)",immediateRender:false},C.ikat+.2).fromTo("#tl2",{scaleX:0,scaleY:.5},{scaleX:1,scaleY:1,duration:.5,ease:"back.out(1.5)",immediateRender:false},C.ikat+.35);
+tl.fromTo("#lpL",{scale:0,rotationZ:-50},{scale:1,rotationZ:0,duration:.65,ease:"back.out(1.7)",immediateRender:false},C.ikat+.6).fromTo("#lpR",{scale:0,rotationZ:50},{scale:1,rotationZ:0,duration:.65,ease:"back.out(1.7)",immediateRender:false},C.ikat+.85);
+tl.to("#knot",{scale:1.18,duration:.14,yoyo:true,repeat:1},C.ikat+1.45);
+view(C.ikat+.3,26,-4,540,920,1.12,1.6);
+// ---- 4 pelekat & beg
+view(C.s4,34,-12,540,930,1.12,1.1);
+tl.fromTo("#hrt",{z:900,scale:1.8,rotationZ:-60},{z:0,scale:1,rotationZ:12,duration:.6,ease:"bounce.out",immediateRender:false},C.hati+.1);
+tl.to("#gsh",{opacity:0,duration:.5},C.beg-.25).to("#fsh",{opacity:.5,duration:.6},C.beg+.1);
+view(C.beg-.25,6,0,655,1020,.8,.9,20);
+tl.fromTo("#bag",{y:-1300,rotation:-5},{y:0,rotation:0,duration:.75,ease:"power3.in",immediateRender:false},C.beg-.05).fromTo("#bag",{scaleY:1,scaleX:1},{scaleY:.955,scaleX:1.02,duration:.1,yoyo:true,repeat:1,immediateRender:false},C.beg+.7);
+tl.to("#sprig",{x:0,duration:.8,ease:"back.out(1.3)"},C.beg+.55);
+tl.fromTo("#sprig",{rotation:0},{rotation:4,duration:1.25,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},25);
+// ---- siap
+tl.to("#bar",{y:-240,duration:.35,ease:"power2.in"},C.siap-.3);
+tl.to("#cam",{rotationY:-12,rotationX:5,scale:.84,duration:2.4,ease:"sine.inOut"},C.siap+.1).to("#cam",{rotationY:8,duration:2.7,ease:"sine.inOut"},C.siap+2.5);
+document.querySelectorAll(".sp").forEach((e,i)=>{const t=(i<7?C.siap+.05:C.follow)+i%7*.12;tl.fromTo(e,{autoAlpha:0,scale:0,rotation:0},{autoAlpha:1,scale:1.5,rotation:70,duration:.35,yoyo:true,repeat:i<7?1:3},t)});
+tl.fromTo("#cta",{scale:.3,autoAlpha:0},{scale:1,autoAlpha:1,duration:.5,ease:"back.out(1.9)"},C.follow).to("#cta",{scale:1.06,duration:.3,yoyo:true,repeat:5,ease:"sine.inOut"},C.follow+.6);
+// ---- kapsyen perkataan demi perkataan
+CAPTIONS.forEach(([a,b,s],i)=>{const e=document.createElement("div");e.className="cap";e.id="cp"+i;let k=false;e.innerHTML="<p>"+s.split(" ").map(w=>{if(w[0]=="*"){k=true;w=w.slice(1)}const end=w.endsWith("*");if(end)w=w.slice(0,-1);const h=`<span class="${k?'k':''}">${w}</span>`;if(end)k=false;return h}).join(" ")+"</p>";$("#root").append(e);
+ if(i)tl.fromTo(e,{autoAlpha:0},{autoAlpha:1,duration:.12},a);else S(e,{autoAlpha:1});if(i)tl.fromTo(`#cp${i} span`,{opacity:.12,y:18},{opacity:1,y:0,duration:.22,ease:"power2.out",stagger:Math.min(.26,(b-a-.7)/s.split(" ").length)},a);if(i<CAPTIONS.length-1)tl.to(e,{autoAlpha:0,duration:.1},b-.1)});
+tl.set({},{},30);
+window.__timelines=window.__timelines||{};window.__timelines["bungkus-hadiah"]=tl;
+</script></body></html>
