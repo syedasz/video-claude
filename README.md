@@ -56,6 +56,7 @@ Projek dalam repo ini:
 - **[4 Rahsia Kotak Bunga Nampak Mewah](rahsia-kotak-premium/)**: TFlorist topik 13, 5 poster gubahan kotak premium, motion teks + gambar + ilustrasi SVG dalam Remotion, VO Aisyah, 60s.
 - **[Bawa Boke Naik Kereta Tanpa Rosak](boke-naik-kereta/)**: TFlorist topik 6, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Kenapa Gerbera Tunduk?](gerbera-tunduk/)**: TFlorist topik 7, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Maksud Bilangan Ros](maksud-bilangan-ros/)**: TFlorist topik 8, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
