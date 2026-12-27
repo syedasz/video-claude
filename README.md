@@ -70,6 +70,7 @@ Projek dalam repo ini:
 - **[Paket Kecil Dalam Boke Tu Untuk Apa?](paket-makanan-bunga/)**: TFlorist topik 20, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Bungkus Hadiah 4 Langkah](bungkus-hadiah/)**: TFlorist, kotak hadiah 3D dalam HyperFrames, VO Nurin, 30s.
 - **[Cara Ikat Reben Kemas Macam Florist](cara-ikat-reben/)**: TFlorist topik 22, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Tulip Makin Tinggi Dalam Vas?](tulip-makin-tinggi/)**: TFlorist topik 23, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
