@@ -79,6 +79,7 @@ Projek dalam repo ini:
 - **[Apa Itu Khairat?](smartkhairat-apa-itu-khairat/)**: SmartKhairat video 3, motion SVG 6 babak dengan watak keluarga, VO Adli Halim + latar nasyid, 42s.
 - **[Kisah Pak Mat dan Buku Khairat](smartkhairat-kisah-pak-mat/)**: SmartKhairat video 4, cerita AJK surau, motion SVG 6 babak, VO Adli Halim + latar nasyid, 38.5s.
 - **[SmartRoda: Satu Aplikasi](smartroda-satu-aplikasi/)**: SmartRoda video 1, motion SVG 6 babak dengan peralihan roda bergolek, VO Adli Halim + muzik sintesis, 36.5s.
+- **[SmartHarta: Semua Pakej](smartharta-semua-pakej/)**: SmartHarta video 1, motion SVG 6 babak dengan peralihan pintu, bangunan bertingkap ikut bilangan hartanah, VO Adli Halim + muzik sintesis, 39.3s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
