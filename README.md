@@ -81,6 +81,7 @@ Projek dalam repo ini:
 - **[SmartRoda: Satu Aplikasi](smartroda-satu-aplikasi/)**: SmartRoda video 1, motion SVG 6 babak dengan peralihan roda bergolek, VO Adli Halim + muzik sintesis, 36.5s.
 - **[SmartHarta: Semua Pakej](smartharta-semua-pakej/)**: SmartHarta video 1, motion SVG 6 babak dengan peralihan pintu, bangunan bertingkap ikut bilangan hartanah, VO Adli Halim + muzik sintesis, 39.3s.
 - **[SmartKerja: Satu Platform](smartkerja-satu-platform/)**: SmartKerja video 1, motion SVG 7 babak (CRM, HR, Project) dengan peralihan cakera logo, VO Adli Halim + muzik sintesis, 39s.
+- **[AVTS Ventures: Rakan Teknologi](avtsventures-rakan-teknologi/)**: AVTS Ventures video 1, motion SVG 7 babak (website, app & LMS, cloud) dengan peralihan gelang logo, VO Adli Halim + muzik sintesis, 39s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
@@ -103,6 +104,10 @@ Status, caption, storyboard dan prompt ada dalam [Google Sheet SmartRoda](https:
 ## Siri SmartKerja
 
 Status, caption, storyboard dan prompt ada dalam [Google Sheet SmartKerja](https://docs.google.com/spreadsheets/d/18o_sftp0pcCzZKWGNziXFcVZZQzvY_wgPLhcWtCkR9w/edit) (akses pemilik sahaja).
+
+## Siri AVTS Ventures
+
+Status, caption, storyboard dan prompt ada dalam [Google Sheet AVTS Ventures](https://docs.google.com/spreadsheets/d/1p80SNsPiM8VCGR5AGr9APuwUb2XkEcHcAPIXmx8ymC4/edit) (akses pemilik sahaja).
 
 ## Livelah cat ad
 
