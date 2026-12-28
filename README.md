@@ -87,6 +87,10 @@ Status, storyboard, caption dan prompt setiap topik ada dalam [Google Sheet TFlo
 - Tab `Storyboard Motion`: 5 babak bagi setiap topik
 - Tab `Prompt Motion`: prompt penuh, salin satu sel
 
+## Siri SmartKhairat
+
+Status, caption, storyboard dan prompt ada dalam [Google Sheet SmartKhairat](https://docs.google.com/spreadsheets/d/1va-yFk1s4V2cEIdYn4g1qA3zNIBCzaiyHci_zP8_a4U/edit) (akses pemilik sahaja).
+
 ## Livelah cat ad
 
 Suntingan video iklan Livelah (dua kucing di kedai mamak) yang dibina sebagai komposisi [HyperFrames](https://hyperframes.heygen.com): HTML + GSAP, 1080×1920.
