@@ -76,6 +76,7 @@ Projek dalam repo ini:
 - **[Cara Pegang Boke Masa Bergambar](cara-pegang-boke/)**: TFlorist topik 27, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[SmartKhairat Free](smartkhairat-free/)**: promo daripada poster, motion SVG 6 babak, VO Adli Halim + latar nasyid, 38s.
 - **[SmartKhairat: 4 Ciri](smartkhairat-4-ciri/)**: video 2, motion SVG 7 babak, VO Adli Halim + latar nasyid, 33s.
+- **[Apa Itu Khairat?](smartkhairat-apa-itu-khairat/)**: SmartKhairat video 3, motion SVG 6 babak dengan watak keluarga, VO Adli Halim + latar nasyid, 42s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
