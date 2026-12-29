@@ -89,6 +89,7 @@ Projek dalam repo ini:
 - **[BelajarTakaful: Apa Itu TBE?](belajartakaful-apa-itu-tbe/)**: BelajarTakaful video 2, motion SVG 7 babak (maksud TBE, tangga pendaftaran, laluan Part A/B/C), VO Adli Halim + muzik sintesis, 37s.
 - **[BelajarTakaful: Part A, B dan C, Apa Bezanya?](belajartakaful-part-a-b-c/)**: BelajarTakaful video 3, motion SVG 8 babak dengan watak lelaki (tiga pintu, tapak rumah, payung keluarga, formula laluan), VO Adli Halim + muzik sintesis, 39s.
 - **[PulseOps: Website Down Pukul 3 Pagi](pulseops-website-down/)**: PulseOps video 1, motion SVG 7 babak dengan garis nadi logo, VO Adli Halim, 35.5s.
+- **[PulseOps: Kenapa Website Keluar Not Secure?](pulseops-not-secure/)**: PulseOps video 2, motion SVG 7 babak (sijil SSL tamat, tempoh 200 ke 100 hari, peringatan awal), VO Adli Halim, 37.5s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
