@@ -86,6 +86,7 @@ Projek dalam repo ini:
 - **[bunga-konvo](bunga-konvo/)**: TFlorist topik 26, "Bunga konvo: pilih warna ikut jubah", video motion 30s 9:16 (Remotion, suara Nurin)
 - **[BelajarTakaful: Mula Dari Mana?](belajartakaful-mula-dari-mana/)**: BelajarTakaful video 1, motion SVG 8 babak (soalan latihan, video, kuiz) dengan logo yang ditulis dan peralihan garisan, VO Adli Halim + muzik sintesis, 38s.
 - **[BelajarTakaful: Apa Itu TBE?](belajartakaful-apa-itu-tbe/)**: BelajarTakaful video 2, motion SVG 7 babak (maksud TBE, tangga pendaftaran, laluan Part A/B/C), VO Adli Halim + muzik sintesis, 37s.
+- **[BelajarTakaful: Part A, B dan C, Apa Bezanya?](belajartakaful-part-a-b-c/)**: BelajarTakaful video 3, motion SVG 8 babak dengan watak lelaki (tiga pintu, tapak rumah, payung keluarga, formula laluan), VO Adli Halim + muzik sintesis, 39s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
