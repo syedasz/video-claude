@@ -91,6 +91,7 @@ Projek dalam repo ini:
 - **[PulseOps: Website Down Pukul 3 Pagi](pulseops-website-down/)**: PulseOps video 1, motion SVG 7 babak dengan garis nadi logo, VO Adli Halim, 35.5s.
 - **[PulseOps: Kenapa Website Keluar Not Secure?](pulseops-not-secure/)**: PulseOps video 2, motion SVG 7 babak (sijil SSL tamat, tempoh 200 ke 100 hari, peringatan awal), VO Adli Halim, 37.5s.
 - **[PulseOps: Domain Tamat, Website Hilang](pulseops-domain-tamat/)**: PulseOps video 3, motion SVG 6 babak (kedai dan papan nama, lampu isyarat, kalendar peringatan), VO Adli Halim, 35.5s.
+- **[1000 Fakta: Semut Angkat 50 Kali Berat Badannya](1kfakta-semut-50x/)**: 1000 Fakta video 1, motion SVG 6 babak dengan kapsyen ikut sebutan, VO Shahrul, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
