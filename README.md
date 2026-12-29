@@ -47,6 +47,7 @@ Projek dalam repo ini:
 - **[Ibu Juga Penat](ibu-juga-penat/)**: kisah meringankan kerja ibu, kartun 2D 5 babak, VO Imran, 45s.
 - **[Maafkan Ayah](maafkan-ayah/)**: kisah meminta maaf kepada anak, kartun 2D 5 babak, VO Imran, 45s.
 - **[Bekal Hari Pertama](bekal-hari-pertama/)**: kisah hari pertama sekolah, kartun 2D 5 babak, VO Imran + Endun, 45s.
+- **[Pak Tani dan Cobra](pak-tani-dan-cobra/)**: kisah teladan budi dibalas bisa, kartun 2D 5 babak, VO Adli Halim, 30s.
 - **[DIY Mini Bouquet Bawah RM20](diy-mini-bouquet/)**: tutorial florist, motion teks + ilustrasi bunga SVG dalam Remotion, 5 babak, VO Aisyah, 30s.
 - **[Bunga Cepat Layu? 3 Langkah](bunga-cepat-layu/)**: TFlorist topik 1, tip jaga bunga, motion teks + ilustrasi SVG dalam Remotion, VO Aisyah, 30s.
 - **[Rahsia Boke Bulat dan Tak Senget](boke-tak-senget/)**: TFlorist topik 2, teknik lingkaran, motion teks + boke 3D SVG dalam Remotion, VO Aisyah, 30s.
