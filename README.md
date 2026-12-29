@@ -93,6 +93,7 @@ Projek dalam repo ini:
 - **[PulseOps: Domain Tamat, Website Hilang](pulseops-domain-tamat/)**: PulseOps video 3, motion SVG 6 babak (kedai dan papan nama, lampu isyarat, kalendar peringatan), VO Adli Halim, 35.5s.
 - **[1000 Fakta: Semut Angkat 50 Kali Berat Badannya](1kfakta-semut-50x/)**: 1000 Fakta video 1, motion SVG 6 babak dengan kapsyen ikut sebutan, VO Shahrul, 30s.
 - **[1000 Fakta: Unta Ada 3 Kelopak Mata](1kfakta-unta-3-kelopak/)**: 1000 Fakta video 2, motion SVG 6 babak (mata dekat, kelopak ketiga macam wiper, ribut pasir), VO Shahrul, 30s.
+- **[1000 Fakta: Kuku Tangan Tumbuh Lebih 2 Kali Ganda](1kfakta-kuku-tangan/)**: 1000 Fakta video 3, motion SVG 6 babak (angka 4× dibetulkan, pembaris, kalendar), VO Shahrul, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
