@@ -94,6 +94,7 @@ Projek dalam repo ini:
 - **[1000 Fakta: Semut Angkat 50 Kali Berat Badannya](1kfakta-semut-50x/)**: 1000 Fakta video 1, motion SVG 6 babak dengan kapsyen ikut sebutan, VO Shahrul, 30s.
 - **[1000 Fakta: Unta Ada 3 Kelopak Mata](1kfakta-unta-3-kelopak/)**: 1000 Fakta video 2, motion SVG 6 babak (mata dekat, kelopak ketiga macam wiper, ribut pasir), VO Shahrul, 30s.
 - **[1000 Fakta: Kuku Tangan Tumbuh Lebih 2 Kali Ganda](1kfakta-kuku-tangan/)**: 1000 Fakta video 3, motion SVG 6 babak (angka 4× dibetulkan, pembaris, kalendar), VO Shahrul, 30s.
+- **[AI Jana Income: 3 Langkah](aijanaincome-3-langkah/)**: @aijanaincome video 1, motion SVG 7 babak dengan logo yang dibina, maskot robot dan peralihan anak panah, VO Adli Halim + muzik sintesis, 35s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
@@ -120,6 +121,10 @@ Status, caption, storyboard dan prompt ada dalam [Google Sheet SmartKerja](https
 ## Siri AVTS Ventures
 
 Status, caption, storyboard dan prompt ada dalam [Google Sheet AVTS Ventures](https://docs.google.com/spreadsheets/d/1p80SNsPiM8VCGR5AGr9APuwUb2XkEcHcAPIXmx8ymC4/edit) (akses pemilik sahaja).
+
+## Siri AI Jana Income
+
+Status, caption, storyboard dan prompt ada dalam [Google Sheet AI Jana Income](https://docs.google.com/spreadsheets/d/1McjCEjiA-OlKsfZjXlVNm2ChUgcO3I_uaQvQVHbopk8/edit) (akses pemilik sahaja).
 
 ## Livelah cat ad
 
