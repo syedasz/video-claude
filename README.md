@@ -79,6 +79,7 @@ Projek dalam repo ini:
 - **[SmartKhairat: 4 Ciri](smartkhairat-4-ciri/)**: video 2, motion SVG 7 babak, VO Adli Halim + latar nasyid, 33s.
 - **[Apa Itu Khairat?](smartkhairat-apa-itu-khairat/)**: SmartKhairat video 3, motion SVG 6 babak dengan watak keluarga, VO Adli Halim + latar nasyid, 42s.
 - **[Kisah Pak Mat dan Buku Khairat](smartkhairat-kisah-pak-mat/)**: SmartKhairat video 4, cerita AJK surau, motion SVG 6 babak, VO Adli Halim + latar nasyid, 38.5s.
+- **[Khairat Bukan Untuk Masjid Sahaja](smartkhairat-bukan-untuk-masjid-sahaja/)**: SmartKhairat video 5, jalan bandar dengan 7 bangunan, motion SVG, VO Adli Halim + latar nasyid, 35.5s.
 - **[SmartRoda: Satu Aplikasi](smartroda-satu-aplikasi/)**: SmartRoda video 1, motion SVG 6 babak dengan peralihan roda bergolek, VO Adli Halim + muzik sintesis, 36.5s.
 - **[SmartHarta: Semua Pakej](smartharta-semua-pakej/)**: SmartHarta video 1, motion SVG 6 babak dengan peralihan pintu, bangunan bertingkap ikut bilangan hartanah, VO Adli Halim + muzik sintesis, 39.3s.
 - **[SmartKerja: Satu Platform](smartkerja-satu-platform/)**: SmartKerja video 1, motion SVG 7 babak (CRM, HR, Project) dengan peralihan cakera logo, VO Adli Halim + muzik sintesis, 39s.
