@@ -101,6 +101,7 @@ Projek dalam repo ini:
 - **[Cara Pilih 3 Warna Boke](pilih-3-warna/)**: TFlorist topik 31, konsep foto sepenuh skrin dengan kapsyen satu perkataan, Remotion, VO Nurin, 30s.
 - **[Ros Masih Kuncup? Cara Bagi Kembang](ros-kuncup-kembang/)**: TFlorist topik 29, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Satu Tangkai Pun Nampak Istimewa](setangkai-istimewa/)**: TFlorist topik 30, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Kotak Kopi Jadi Kotak Bunga](kotak-kraft-bunga/)**: TFlorist topik 32, kotak kraft 3D berpusing dalam SVG, Remotion, VO Nurin, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
