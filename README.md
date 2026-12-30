@@ -102,6 +102,7 @@ Projek dalam repo ini:
 - **[Ros Masih Kuncup? Cara Bagi Kembang](ros-kuncup-kembang/)**: TFlorist topik 29, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Satu Tangkai Pun Nampak Istimewa](setangkai-istimewa/)**: TFlorist topik 30, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Kotak Kopi Jadi Kotak Bunga](kotak-kraft-bunga/)**: TFlorist topik 32, kotak kraft 3D berpusing dalam SVG, Remotion, VO Nurin, 30s.
+- **[1000 Fakta: Hujan Jatuh Hanya 11 KM/J?](1kfakta-hujan/)**: 1000 Fakta video 4, motion SVG 6 babak (meter laju, pelari lawan basikal, jatuh tanpa udara, titisan bentuk roti burger), VO Shahrul, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
