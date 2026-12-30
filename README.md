@@ -98,6 +98,7 @@ Projek dalam repo ini:
 - **[AI Jana Income: Apa Itu Affiliate?](aijanaincome-apa-itu-affiliate/)**: @aijanaincome video 2, motion SVG 7 babak (gerai kosong, kedai makan, tiga pihak, tanpa stok), VO Adli Halim + muzik sintesis, 33.5s.
 - **[PulseOps: Disk Server Penuh, Apa Jadi?](pulseops-disk-penuh/)**: PulseOps video 4, motion SVG 7 babak (balang melimpah, database penuh, raksasa pemakan ruang), VO Adli Halim, 33.5s.
 - **[Ros Tunduk Kepala? Cuba Selamatkan](ros-tunduk-kepala/)**: TFlorist topik 28, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
+- **[Cara Pilih 3 Warna Boke](pilih-3-warna/)**: TFlorist topik 31, konsep foto sepenuh skrin dengan kapsyen satu perkataan, Remotion, VO Nurin, 30s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
