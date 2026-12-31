@@ -114,6 +114,7 @@ Projek dalam repo ini:
 - **[1000 Fakta: Berat Matahari = 333,000 Bumi](1kfakta-matahari/)**: 1000 Fakta video 5, motion SVG 6 babak (neraca, 109 Bumi sebaris, 1.3 juta Bumi, Betelgeuse ikut skala), VO Shahrul, 30s.
 - **[GadgetOnTheGoMY: Cara pilih powerbank](gadgetotg-pilih-powerbank/)**: @GadgetOnTheGoMY video 3, motion SVG 7 babak (kapasiti output, tolok watt, port, jongkat-jongkit saiz), VO Adli Halim + muzik sintesis, 34s.
 - **[@syedashadi: Simpan Emas Serendah RM100](syedashadi-simpan-emas-rm100/)**: video 1, komik 6 panel jadi motion SVG dengan watak Syed bercakap, VO Adli Halim, 42.5s.
+- **[@syedashadi: Simpan Emas Serendah RM100 (v2)](syedashadi-simpan-emas-rm100-v2/)**: video 1 dengan watak Syed baharu daripada foto (kemeja putih, tali leher maroon), VO Adli Halim, 42.5s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
