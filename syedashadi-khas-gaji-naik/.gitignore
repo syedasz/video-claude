@@ -1,0 +1,5 @@
+out/
+assets/base.mp4
+assets/audio.wav
+.hyperframes/
+__pycache__/

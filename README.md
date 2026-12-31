@@ -116,6 +116,7 @@ Projek dalam repo ini:
 - **[@syedashadi: Simpan Emas Serendah RM100](syedashadi-simpan-emas-rm100/)**: video 1, komik 6 panel jadi motion SVG dengan watak Syed bercakap, VO Adli Halim, 42.5s.
 - **[@syedashadi: Simpan Emas Serendah RM100 (v2)](syedashadi-simpan-emas-rm100-v2/)**: video 1 dengan watak Syed baharu daripada foto (kemeja putih, tali leher maroon), VO Adli Halim, 42.5s.
 - **[@syedashadi Ep 2: Baru Simpan Emas, Dah Turun?](syedashadi-ep2-emas-turun/)**: sambungan video 1, spread, roller coaster harga 2026 dan 3 soalan, motion SVG 6 babak, VO Adli Halim, 44.5s.
+- **[@syedashadi Khas: Gaji Naik Tapi Masih Tak Cukup](syedashadi-khas-gaji-naik/)**: 3 klip AI + panel poster + motion HyperFrames, VO Adli Halim, 49s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><title>@syedashadi Khas: Gaji Naik Tapi Masih Tak Cukup (HyperFrames)</title>
+<style>
+@font-face{font-family:Fig;src:url(assets/figtree.woff2) format("woff2");font-weight:300 900}
+html,body{margin:0;background:#000}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0c1230;font-family:Fig,sans-serif;color:#17110d}
+.ov{position:absolute;inset:0;overflow:hidden}
+#vw{position:absolute;inset:0;transform-origin:50% 45%}
+#vw video{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.c{position:absolute;left:0;width:1080px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.strip{display:inline-block;background:#17110d;color:#fff;font-weight:900;font-style:normal;letter-spacing:-.02em;line-height:1;padding:20px 38px 26px;transform:skewX(-9deg) rotate(-2deg);white-space:nowrap}
+.strip.y{color:#ffc928}.strip.r{background:#e2263c}.strip.g{background:#0f9d58}.strip.gold{background:#ffc928;color:#17110d;border:8px solid #17110d}
+.box{background:#fff;border:10px solid #17110d;border-radius:40px;box-shadow:0 18px 0 rgba(0,0,0,.28)}
+.burst{position:absolute;left:-760px;top:-340px;width:2600px;height:2600px;border-radius:50%}
+.dots{position:absolute;left:0;right:0;bottom:0;height:760px;background-image:radial-gradient(circle,rgba(0,0,0,.28) 0 11px,transparent 12px);background-size:46px 46px;-webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+.wipe{position:absolute;top:-80px;left:0;width:2500px;height:2080px;transform:translateX(1500px) skewX(-12deg);background:linear-gradient(90deg,#17110d 0 60px,#fff 60px 110px,#ffc928 110px 2390px,#fff 2390px 2440px,#17110d 2440px)}
+.chip{display:flex;align-items:center;gap:24px;background:#fff;border:9px solid #17110d;border-radius:34px;padding:14px 40px 16px 18px;font-weight:900;font-size:72px;letter-spacing:-.02em;box-shadow:0 12px 0 rgba(0,0,0,.3);white-space:nowrap}
+.chip i{display:flex;width:86px;height:86px;border-radius:50%;background:#e2263c;align-items:center;justify-content:center}
+svg{display:block;overflow:visible}
+</style></head><body>
+<div id="root" data-composition-id="gaji-naik" data-start="0" data-duration="49" data-width="1080" data-height="1920" data-fps="30">
+  <audio id="mix" data-start="0" data-duration="49" data-track-index="0" data-volume="1" src="assets/audio.wav"></audio>
+  <div id="vw"><video id="base" class="clip" data-start="0" data-duration="49" data-media-start="0" data-track-index="1" src="assets/base.mp4" muted playsinline></video></div>
+
+  <!-- 1 hook -->
+  <div id="g1" class="clip ov" data-start="0" data-duration="5" data-track-index="2">
+    <div class="ov" style="background:linear-gradient(transparent 55%,rgba(10,12,30,.72))"></div>
+    <div class="c" style="top:1290px;gap:14px"><div id="h1" class="strip y" style="font-size:102px">GAJI NAIK RM1,000</div><div id="h2" class="strip r" style="font-size:98px">MASIH TAK CUKUP?</div></div>
+  </div>
+  <!-- 2 panel poster -->
+  <div id="g2" class="clip ov" data-start="4.75" data-duration="2.35" data-track-index="3" style="background:#ffc928">
+    <div id="b2" class="burst" style="background:repeating-conic-gradient(#ffd95c 0 11.25deg,#ffc928 11.25deg 22.5deg)"></div><div class="dots"></div>
+    <div class="c" style="top:300px"><div id="k2" class="strip" style="font-size:120px">INI CERITA SAYA</div></div>
+    <div class="ov" style="perspective:1600px"><div id="p2" style="position:absolute;left:40px;top:560px;width:976px;height:776px;border:12px solid #17110d;outline:14px solid #fff;overflow:hidden;box-shadow:0 34px 60px rgba(0,0,0,.4)"><img id="p2i" src="assets/panel1.png" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div></div>
+  </div>
+  <!-- 3 slip gaji -->
+  <div id="g3" class="clip ov" data-start="6.85" data-duration="3.3" data-track-index="4" style="background:#1f5cab">
+    <div id="b3" class="burst" style="background:repeating-conic-gradient(#2a6bc0 0 11.25deg,#1f5cab 11.25deg 22.5deg)"></div><div class="dots"></div>
+    <div class="c" style="top:330px"><div id="k3" class="strip gold" style="font-size:170px">DULU…</div></div>
+    <div id="sl" class="box" style="position:absolute;left:110px;top:680px;width:840px;height:640px">
+      <div style="background:#17110d;color:#fff;font-weight:900;font-size:70px;padding:22px 44px 28px;border-radius:26px 26px 0 0">SLIP GAJI</div>
+      <div style="padding:36px 44px;font-weight:700;font-size:56px;color:#5b6780">Gaji bulanan
+        <div id="n3" style="font-weight:900;font-size:176px;letter-spacing:-.04em;color:#1f5cab;line-height:1.15">RM2,500</div>
+        <div style="height:26px;border-radius:13px;background:#e4eaf4;margin-top:16px;width:92%"></div><div style="height:26px;border-radius:13px;background:#e4eaf4;margin-top:26px;width:64%"></div></div>
+    </div>
+  </div>
+  <!-- 4 naik -->
+  <div id="g4" class="clip ov" data-start="9.9" data-duration="3.15" data-track-index="5">
+    <div class="c" style="top:1340px"><div id="up4" class="strip g" style="font-size:180px">+ RM1,000</div></div>
+  </div>
+  <!-- 5 gaya hidup -->
+  <div id="g5" class="clip ov" data-start="13" data-duration="4" data-track-index="6">
+    <div class="ov" style="background:linear-gradient(transparent 52%,rgba(10,12,30,.6))"></div>
+    <div class="c" style="top:1175px;gap:24px">
+      <div class="chip" id="c51"><i><svg width="50" height="50"><path d="M25 46V8M7 25L25 6L43 25" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Kereta tukar</div>
+      <div class="chip" id="c52"><i><svg width="50" height="50"><path d="M25 46V8M7 25L25 6L43 25" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Telefon tukar</div>
+      <div class="chip" id="c53"><i><svg width="50" height="50"><path d="M25 46V8M7 25L25 6L43 25" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Belanja harian naik</div>
+    </div>
+  </div>
+  <!-- 6 dompet kosong -->
+  <div id="g6" class="clip ov" data-start="16.95" data-duration="3.6" data-track-index="7">
+    <div id="f6" class="ov" style="background:#e2263c;opacity:0"></div>
+    <div class="c" style="top:1500px"><div id="m6" class="box" style="padding:16px 52px 22px"><div style="font-weight:800;font-size:50px;color:#5b6780">Baki hujung bulan</div><div id="n6" style="font-weight:900;font-size:138px;line-height:1.05;letter-spacing:-.03em;color:#0f9d58">RM1,000</div></div></div>
+  </div>
+  <!-- 7 inflasi -->
+  <div id="g7" class="clip ov" data-start="23.2" data-duration="2.95" data-track-index="8">
+    <div class="c" style="top:1300px"><div id="m7" class="box" style="padding:24px 40px 28px;width:850px">
+      <div style="font-weight:900;font-size:64px;letter-spacing:-.02em">Inflasi Malaysia: <span style="color:#e2263c">1.9%</span></div>
+      <div style="font-weight:700;font-size:40px;color:#5b6780">November 2026, sumber: DOSM</div>
+      <div style="position:relative;height:86px;margin-top:16px;border-radius:43px;background:#e4eaf4;overflow:hidden"><div id="bar7" style="position:absolute;inset:0;background:#0f9d58;border-radius:43px;transform-origin:0 50%"></div><div id="n7" style="position:absolute;inset:0;font-weight:900;font-size:58px;color:#fff;line-height:80px">RM100 → RM98*</div></div>
+      <div style="font-weight:700;font-size:40px;color:#5b6780;margin-top:10px">*kuasa beli selepas setahun, kira-kira</div></div></div>
+  </div>
+  <!-- 8 gaji naik, simpanan pun naik -->
+  <div id="g8" class="clip ov" data-start="27.4" data-duration="2.85" data-track-index="9" style="background:#0f7a5a">
+    <div id="b8" class="burst" style="background:repeating-conic-gradient(#159069 0 11.25deg,#0f7a5a 11.25deg 22.5deg)"></div><div class="dots"></div>
+    <div class="c" style="top:260px;gap:12px"><div id="k81" class="strip" style="font-size:122px">BILA GAJI NAIK</div><div id="k82" class="strip gold" style="font-size:92px">SIMPANAN PUN NAIK</div></div>
+    <svg style="position:absolute;left:0;top:0" width="1080" height="1920">
+      <rect x="110" y="1470" width="860" height="24" rx="12" fill="#17110d"/>
+      <rect id="r81" x="190" y="830" width="290" height="640" rx="24" fill="#4f97ee" stroke="#17110d" stroke-width="11"/>
+      <rect id="r82" x="600" y="1070" width="290" height="400" rx="24" fill="#ffc928" stroke="#17110d" stroke-width="11"/>
+      <g id="a8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M560 1010L745 850L930 740M930 740L856 734M930 740L900 808" stroke="#17110d" stroke-width="46"/><path d="M560 1010L745 850L930 740M930 740L856 734M930 740L900 808" stroke="#fff" stroke-width="24"/></g>
+    </svg>
+    <div style="position:absolute;top:1520px;left:135px;width:400px;text-align:center;font-weight:900;font-size:80px;color:#fff">Gaji</div><div style="position:absolute;top:1520px;left:545px;width:400px;text-align:center;font-weight:900;font-size:80px;color:#fff">Simpanan</div>
+  </div>
+  <!-- 9 emas -->
+  <div id="g9" class="clip ov" data-start="30" data-duration="3.95" data-track-index="10">
+    <div class="c" style="top:1180px;gap:12px"><div id="k9" class="strip" style="font-size:76px"><span style="color:#ffc928">SEBAHAGIAN</span> DALAM EMAS</div></div>
+  </div>
+  <!-- 10 dana kecemasan -->
+  <div id="g10" class="clip ov" data-start="33.9" data-duration="3.7" data-track-index="11">
+    <div id="m10" style="position:absolute;left:400px;top:1330px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;width:640px"><div class="strip" style="font-size:88px">DANA KECEMASAN</div><div id="k10" class="strip gold" style="font-size:112px">DULU!</div></div>
+  </div>
+  <!-- 11 naik turun -->
+  <div id="g11" class="clip ov" data-start="37.55" data-duration="3.05" data-track-index="12">
+    <div id="m11" class="box" style="position:absolute;left:70px;top:1080px;width:920px;height:560px">
+      <div style="font-weight:900;font-size:66px;text-align:center;padding-top:18px;letter-spacing:-.02em">Harga emas segram, 2026</div>
+      <svg width="920" height="400" style="position:absolute;left:0;top:122px">
+        <path id="l1" d="M90 210L230 60" fill="none" stroke="#0f9d58" stroke-width="22" stroke-linecap="round" pathLength="1" stroke-dasharray="1 2"/>
+        <path id="l2" d="M230 60L470 180L600 290L640 350L730 295L830 345" fill="none" stroke="#e2263c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 2"/>
+        <g id="t1"><rect x="330" y="-14" width="340" height="92" rx="22" fill="#0f9d58" stroke="#17110d" stroke-width="7"/><text x="500" y="48" text-anchor="middle" font-size="48" font-weight="900" fill="#fff">29 Jan RM692</text></g>
+        <g id="t2"><rect x="560" y="126" width="335" height="92" rx="22" fill="#e2263c" stroke="#17110d" stroke-width="7"/><text x="727" y="188" text-anchor="middle" font-size="48" font-weight="900" fill="#fff">30 Dis RM472</text></g>
+      </svg>
+      <div style="position:absolute;left:0;right:0;bottom:12px;text-align:center;font-weight:700;font-size:38px;color:#5b6780">Sumber: MeltValue, FXStreet, eCentral</div>
+    </div>
+  </div>
+  <!-- 12 pengajaran -->
+  <div id="g12" class="clip ov" data-start="40.5" data-duration="4.3" data-track-index="13">
+    <div class="ov" style="background:linear-gradient(transparent 50%,rgba(10,12,30,.7))"></div>
+    <div class="c" style="top:1190px;gap:16px"><div id="k121" class="strip" style="font-size:112px">BUKAN BESAR GAJI</div><div id="k122" class="strip gold" style="font-size:74px">TAPI BERAPA KITA SIMPAN</div></div>
+  </div>
+  <!-- 13 CTA -->
+  <div id="g13" class="clip ov" data-start="44.4" data-duration="4.6" data-track-index="14">
+    <div id="pn" style="position:absolute;left:-60px;top:1090px;width:1200px;height:1000px;background:#0c1230;border-top:14px solid #ffc928;border-radius:70px 70px 0 0"></div>
+    <div class="c" style="top:1130px;gap:22px">
+      <div id="k131" style="font-weight:900;font-size:124px;color:#fff;letter-spacing:-.02em;line-height:1.1">@syedashadi</div>
+      <div id="f13" style="position:relative;width:580px;height:140px;border-radius:70px;border:7px solid #fff;background:#ff3355;overflow:hidden"><div id="f13g" style="position:absolute;inset:0;background:#0f9d58"></div><div id="f13a" style="position:absolute;inset:0;font-weight:900;font-size:84px;color:#fff;line-height:132px">Follow</div><div id="f13b" style="position:absolute;inset:0;font-weight:900;font-size:84px;color:#fff;line-height:132px">✓ Following</div></div>
+      <div id="k132" class="strip gold" style="font-size:98px;transform:none;border-radius:34px;padding:22px 52px 30px">KLIK LINK DI BIO</div>
+    </div>
+    <svg id="cur" width="80" height="110" style="position:absolute;left:760px;top:1370px"><path d="M0 0L0 82L22 62L38 98L56 90L40 56L70 54Z" fill="#17110d" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></svg>
+  </div>
+  <div id="cf" class="clip ov" data-start="0" data-duration="49" data-track-index="15" style="pointer-events:none"></div>
+  <div id="wp" class="clip ov" data-start="0" data-duration="49" data-track-index="16" style="pointer-events:none"></div>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+  const tl = gsap.timeline({ paused: true }), $ = s => document.querySelector(s);
+  const slam = (s, t, f = 1.9) => tl.fromTo(s, { scale: f, opacity: 0 }, { scale: 1, opacity: 1, duration: .26, ease: "back.out(1.6)", immediateRender: true }, t);
+  const pop = (s, t) => tl.fromTo(s, { scale: .3, opacity: 0 }, { scale: 1, opacity: 1, duration: .42, ease: "back.out(2)" }, t);
+  const side = (s, t, x = -900) => tl.fromTo(s, { x, opacity: 0 }, { x: 0, opacity: 1, duration: .4, ease: "back.out(1.3)" }, t);
+  const num = (s, a, b, t, d, e = "power2.out") => { const o = { v: a }; tl.fromTo(o, { v: a }, { v: b, duration: d, ease: e, onUpdate: () => { $(s).textContent = "RM" + (Math.round(o.v / 10) * 10).toLocaleString("en-US"); } }, t); };
+  const shake = (s, t, a = 16, n = 7) => { for (let i = 0; i < n; i++) tl.to(s, { x: (i % 2 ? 1 : -1) * a * (1 - i / n), duration: .045, ease: "none" }, t + i * .045); tl.to(s, { x: 0, duration: .04 }, t + n * .045); };
+  // peralihan panel komik
+  for (const t of [4.75, 6.85, 9.9, 20.3, 27.4, 30, 33.9]) { const d = document.createElement("div"); d.className = "wipe"; $("#wp").appendChild(d); tl.fromTo(d, { x: 1500 }, { x: -3200, duration: .56, ease: "power1.inOut" }, t - .28); }
+  // konfeti tetap (tanpa rawak) supaya setiap render sama
+  const rnd = i => { const x = Math.sin(i * 127.1 + 31.7) * 43758.5453; return x - Math.floor(x); };
+  const conf = (t, x, y, n = 26) => { for (let i = 0; i < n; i++) { const d = document.createElement("div"); d.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:26px;height:16px;border-radius:5px;opacity:0;background:${["#ffc928", "#fff", "#ff3355", "#5fe08d", "#4f97ee"][i % 5]}`; $("#cf").appendChild(d); const a = rnd(i + n) * 6.28, r = 260 + rnd(i + 9) * 460; tl.set(d, { opacity: 1 }, t).fromTo(d, { x: 0, y: 0, rotation: 0 }, { x: Math.cos(a) * r, y: Math.sin(a) * r * .8 + 160, rotation: 400 * rnd(i), duration: 1.3, ease: "power2.out", immediateRender: false }, t).to(d, { opacity: 0, duration: .4 }, t + .9); } };
+  // zum klip
+  const zoom = (t, d, a, b, y0 = 0, y1 = 0) => tl.fromTo("#vw", { scale: a, y: y0 }, { scale: b, y: y1, duration: d, ease: "none", immediateRender: false }, t);
+  tl.set("#vw", { scale: 1.02 }, 0); zoom(0, 4.75, 1.02, 1.1); zoom(9.9, 3.15, 1.07, 1.01); zoom(13.05, 3.8, 1.01, 1.05); zoom(16.85, 3.45, 1.02, 1.07); zoom(20.3, 5.7, 1.01, 1.05); zoom(26, 1.4, 1.05, 1.01); zoom(30, 3.9, 1.01, 1.04); zoom(33.9, 6.6, 1.01, 1.05); zoom(40.5, 3.9, 1.05, 1.01); zoom(44.4, 4.6, 1.01, 1.03);
+  // 1
+  tl.fromTo("#h1", { scale: 1.12 }, { scale: 1, duration: .35, ease: "back.out(2)" }, 0); slam("#h2", 2.32); shake("#vw", 2.4, 18);
+  // 2
+  tl.fromTo("#b2", { rotation: 0 }, { rotation: 14, duration: 2.35, ease: "none" }, 4.75);
+  tl.fromTo("#p2", { y: 1300, rotationY: 26, rotation: 7 }, { y: 0, rotationY: -4, rotation: -2.5, duration: .55, ease: "back.out(1.2)" }, 4.85); tl.to("#p2", { rotationY: 5, rotation: -1, duration: 1.6, ease: "sine.inOut" }, 5.4);
+  tl.fromTo("#p2i", { scale: 1.02 }, { scale: 1.09, duration: 2.35, ease: "none" }, 4.75); slam("#k2", 5.05);
+  // 3
+  tl.fromTo("#b3", { rotation: 0 }, { rotation: 16, duration: 3.3, ease: "none" }, 6.85); slam("#k3", 7.18);
+  tl.fromTo("#sl", { y: 1300, rotation: 9 }, { y: 0, rotation: -2, duration: .55, ease: "back.out(1.2)" }, 7.3); num("#n3", 0, 2500, 7.8, 1.1); tl.to("#sl", { rotation: 1, duration: 1.8, ease: "sine.inOut" }, 7.9);
+  // 4
+  slam("#up4", 10.6); shake("#vw", 10.65, 14); conf(10.65, 540, 900, 36); conf(11.8, 540, 700, 26); tl.to("#up4", { scale: 1.07, duration: .22, yoyo: true, repeat: 7, ease: "sine.inOut" }, 11.1);
+  // 5
+  side("#c51", 13.08); side("#c52", 14.2, 900); side("#c53", 15.1);
+  // 6
+  pop("#m6", 17.0); num("#n6", 1000, 0, 17.25, 1.1, "power1.in"); tl.to("#n6", { color: "#e2263c", duration: .2 }, 18.1);
+  tl.fromTo("#f6", { opacity: 0 }, { opacity: .55, duration: .08 }, 18.3).to("#f6", { opacity: 0, duration: .5 }, 18.38); shake("#vw", 18.32, 20, 9); tl.to("#m6", { scale: 1.12, duration: .14, yoyo: true, repeat: 1 }, 18.32);
+  // 7
+  tl.fromTo("#m7", { y: 760 }, { y: 0, duration: .5, ease: "back.out(1.3)" }, 23.3); tl.fromTo("#bar7", { scaleX: 1 }, { scaleX: .98, duration: .9, ease: "power2.inOut" }, 24.1); tl.fromTo("#bar7", { backgroundColor: "#0f9d58" }, { backgroundColor: "#c8553d", duration: .9 }, 24.1);
+  // 8
+  tl.fromTo("#b8", { rotation: 0 }, { rotation: 14, duration: 2.85, ease: "none" }, 27.4); slam("#k81", 27.5); slam("#k82", 28.3);
+  tl.fromTo("#r81", { scaleY: .5, transformOrigin: "50% 100%" }, { scaleY: 1, duration: .7, ease: "back.out(1.4)" }, 27.75); tl.fromTo("#r82", { scaleY: .12, transformOrigin: "50% 100%" }, { scaleY: 1, duration: .9, ease: "back.out(1.4)" }, 28.45);
+  tl.fromTo("#a8", { opacity: 0, x: -120, y: 90 }, { opacity: 1, x: 0, y: 0, duration: .4, ease: "back.out(1.6)" }, 28.85);
+  // 9
+  slam("#k9", 30.15); conf(31.15, 330, 760, 24);
+  // 10
+  side("#m10", 34.9, 800); tl.fromTo("#k10", { scale: 1 }, { scale: 1.14, duration: .16, yoyo: true, repeat: 3 }, 35.85);
+  // 11
+  tl.fromTo("#m11", { y: 900 }, { y: 0, duration: .45, ease: "back.out(1.2)" }, 37.6);
+  tl.fromTo("#l1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .5, ease: "power1.inOut" }, 38.1); tl.fromTo("#t1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .25 }, 38.45);
+  tl.fromTo("#l2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .75, ease: "power1.inOut" }, 38.85); tl.fromTo("#t2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .25 }, 39.4);
+  // 12
+  slam("#k121", 40.75); slam("#k122", 42.6); conf(42.75, 540, 1100, 30); tl.to("#g12", { opacity: 0, duration: .2 }, 44.4);
+  // 13
+  tl.fromTo("#pn", { y: 900 }, { y: 0, duration: .45, ease: "back.out(1.1)" }, 44.4); pop("#k131", 44.75); pop("#f13", 44.6); pop("#k132", 45.8);
+  tl.set("#f13g, #f13b", { opacity: 0 }, 0); tl.fromTo("#cur", { x: 300, y: 380, opacity: 0 }, { x: -80, y: 20, opacity: 1, duration: .5, ease: "power2.inOut" }, 44.9);
+  tl.to("#f13", { scale: .92, duration: .1, yoyo: true, repeat: 1 }, 45.42).set("#f13g, #f13b", { opacity: 1 }, 45.5).set("#f13a", { opacity: 0 }, 45.5); conf(45.55, 540, 1360, 26);
+  tl.to("#cur", { x: 0, y: 200, duration: .4, ease: "power2.inOut" }, 45.95).to("#cur", { scale: .85, duration: .1, yoyo: true, repeat: 1 }, 46.4).to("#k132", { scale: .94, duration: .1, yoyo: true, repeat: 1 }, 46.42).to("#cur", { opacity: 0, y: 330, duration: .35 }, 47.4); conf(46.5, 540, 1560, 26);
+  tl.to("#k132", { scale: 1.05, duration: .35, yoyo: true, repeat: 3, ease: "sine.inOut" }, 47.2);
+  tl.set({}, {}, 49);
+  window.__timelines = window.__timelines || {}; window.__timelines["gaji-naik"] = tl;
+</script></body></html>
