@@ -112,6 +112,7 @@ Projek dalam repo ini:
 - **[SA Print: Photobooth Percuma dalam Telefon](saprint-photobooth-percuma/)**: @saprintmy video 5, kabin photobooth masuk telefon, kiraan 3-2-1, empat gaya jadi photo strip, SVG sahaja, VO Aisyah, 30s.
 - **[GadgetOnTheGoMY: Flymodem M86](gadgetotg-flymodem-m86/)**: @GadgetOnTheGoMY video 2, foto produk sebenar + motion SVG 7 babak (kotak, poket, empat rangkaian, 10 peranti), VO Adli Halim + muzik sintesis, 33.5s.
 - **[1000 Fakta: Berat Matahari = 333,000 Bumi](1kfakta-matahari/)**: 1000 Fakta video 5, motion SVG 6 babak (neraca, 109 Bumi sebaris, 1.3 juta Bumi, Betelgeuse ikut skala), VO Shahrul, 30s.
+- **[GadgetOnTheGoMY: Cara pilih powerbank](gadgetotg-pilih-powerbank/)**: @GadgetOnTheGoMY video 3, motion SVG 7 babak (kapasiti output, tolok watt, port, jongkat-jongkit saiz), VO Adli Halim + muzik sintesis, 34s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
