@@ -1,6 +1,6 @@
 # @syedashadi: Simpan Emas Serendah RM100, versi 2 (42.5s)
 
-Sama seperti [versi 1](../syedashadi-simpan-emas-rm100/), tetapi watak Syed dilukis semula daripada foto: rambut pendek bertekstur, cermin mata hitam tebal, janggut kemas, kemeja putih dan tali leher maroon. Skrip, suara dan masa tidak berubah. Guna folder ini sebagai projek asas video seterusnya.
+Sama seperti [versi 1](../syedashadi-simpan-emas-rm100/), tetapi watak Syed dilukis semula daripada foto: rambut pendek bertekstur, cermin mata hitam tebal, janggut kemas, kemeja putih dan tali leher maroon. Skrip, suara dan masa tidak berubah. Versi ini hanya alternatif. Projek asas video seterusnya ialah versi 1.
 
 Video 1 siri motion @syedashadi: 1080x1920, 30fps, 1275 frame, dibina daripada poster komik 6 panel. Semua grafik ialah SVG yang dilukis oleh `video.js`. Babak bertukar dengan panel komik condong. Mulut watak bergerak ikut kekuatan suara.
 
