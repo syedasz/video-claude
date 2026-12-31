@@ -104,6 +104,7 @@ Projek dalam repo ini:
 - **[Kotak Kopi Jadi Kotak Bunga](kotak-kraft-bunga/)**: TFlorist topik 32, kotak kraft 3D berpusing dalam SVG, Remotion, VO Nurin, 30s.
 - **[1000 Fakta: Hujan Jatuh Hanya 11 KM/J?](1kfakta-hujan/)**: 1000 Fakta video 4, motion SVG 6 babak (meter laju, pelari lawan basikal, jatuh tanpa udara, titisan bentuk roti burger), VO Shahrul, 30s.
 - **[GadgetOnTheGoMY: Gadget Kerja & Travel](gadgetotg-kerja-travel/)**: @GadgetOnTheGoMY video 1, motion SVG 7 babak daripada poster (logo dibina, maskot powerbank Gogo, peralihan gelang), VO Adli Halim + muzik sintesis, 35s.
+- **[SA Print: Cetak Gambar & Photo Strip Online](saprint-cetak-gambar-photo-strip/)**: @saprintmy video 1, motion 6 babak daripada poster (gambar poster + gambar AI, photo strip keluar dari pencetak, babak sinematik), VO Aisyah + muzik sintesis, 33.5s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
