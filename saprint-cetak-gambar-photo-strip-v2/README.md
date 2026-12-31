@@ -1,6 +1,6 @@
 # SA Print: Cetak Gambar & Photo Strip Online v2, navy dan emas (33.5s)
 
-Video 1 siri motion @saprintmy (saprint.my): 1080x1920, 30fps, 1005 frame, dibina daripada poster "Cetak Gambar & Photo Strip Online". Versi 2 menukar tema marun kepada navy dan emas ikut logo rasmi; suara, muzik dan masa sama seperti [v1](../saprint-cetak-gambar-photo-strip/). Budak pada photo strip, gambar keluarga dan gambar senja dipotong terus daripada poster. Babak emosi mengikut gaya sinematik video konvokesyen @saprintmy.
+Video 30 siri motion @saprintmy (saprint.my): 1080x1920, 30fps, 1005 frame, dibina daripada poster "Cetak Gambar & Photo Strip Online". Versi 2 menukar tema marun kepada navy dan emas ikut logo rasmi; suara, muzik dan masa sama seperti [v1](../saprint-cetak-gambar-photo-strip/). Budak pada photo strip, gambar keluarga dan gambar senja dipotong terus daripada poster. Babak emosi mengikut gaya sinematik video konvokesyen @saprintmy.
 
 | Masa | Babak |
 |---|---|
