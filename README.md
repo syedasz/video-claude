@@ -107,6 +107,7 @@ Projek dalam repo ini:
 - **[SA Print: Cetak Gambar & Photo Strip Online](saprint-cetak-gambar-photo-strip/)**: @saprintmy video 1, motion 6 babak daripada poster (gambar poster + gambar AI, photo strip keluar dari pencetak, babak sinematik), VO Aisyah + muzik sintesis, 33.5s.
 - **[SA Print: Cetak Gambar & Photo Strip Online v2](saprint-cetak-gambar-photo-strip-v2/)**: @saprintmy video 30 (versi navy bagi video 1), tema navy dan emas ikut logo rasmi; suara dan masa sama seperti v1, 33.5s.
 - **[SA Print: 4 Gambar, 1 Photo Strip](saprint-4-gambar-1-photo-strip/)**: @saprintmy video 2, cerita hari jadi dalam empat tangkapan kamera yang mengisi satu photo strip; latar marun saprint.my, logo navy, VO Aisyah, 34s.
+- **[SA Print: Hadiah Gambar untuk Ibu Ayah](saprint-hadiah-ibu-ayah/)**: @saprintmy video 3, motion SVG 7 babak tanpa imej dijana (watak ibu, ayah dan anak dilukis dalam kod), VO Aisyah, 31s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
