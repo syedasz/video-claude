@@ -42,6 +42,7 @@ Projek dalam repo ini:
 - **[Berdamai Dengan Takdir](berdamai-dengan-takdir/)**: motion teks + 22 babak ilustrasi vektor ikut sebutan voiceover, 82s.
 - **[Sandaran Yang Lebih Kuat](sandaran-lebih-kuat/)**: siri Motivasi, motion teks + 16 babak ilustrasi vektor ikut sebutan voiceover, 58s.
 - **[Laburlah Duit Lebihan](labur-duit-lebihan/)**: siri Motivasi, motion teks + 19 babak ilustrasi vektor ikut sebutan voiceover, 40s.
+- **[Jangan Berhutang Untuk Melabur](jangan-hutang-untuk-melabur/)**: siri Motivasi, motion teks + 17 babak ilustrasi vektor ikut sebutan voiceover, 42s.
 - **[Rise of the Fallen Empire](rise-of-the-fallen-empire/)**: motion cinematic perang legenda, 13 babak ikut rentak lagu, 60s.
 - **[Siapa Yang Kita Pandang?](siapa-yang-kita-pandang/)**: kisah keluarga, kartun 2D 5 babak, VO Adli Halim + piano, 30s.
 - **[Nasi Masih Panas](nasi-masih-panas/)**: kisah telefon di meja makan, kartun 2D 5 babak, VO Imran, 45s.
