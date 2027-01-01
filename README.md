@@ -110,6 +110,7 @@ Projek dalam repo ini:
 - **[Ros Masih Kuncup? Cara Bagi Kembang](ros-kuncup-kembang/)**: TFlorist topik 29, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Satu Tangkai Pun Nampak Istimewa](setangkai-istimewa/)**: TFlorist topik 30, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[Kotak Kopi Jadi Kotak Bunga](kotak-kraft-bunga/)**: TFlorist topik 32, kotak kraft 3D berpusing dalam SVG, Remotion, VO Nurin, 30s.
+- **[Bunga Segar Atau Bunga Kain?](segar-atau-kain/)**: TFlorist topik 33, motion teks + ilustrasi SVG dalam Remotion, VO Nurin, 30s.
 - **[1000 Fakta: Hujan Jatuh Hanya 11 KM/J?](1kfakta-hujan/)**: 1000 Fakta video 4, motion SVG 6 babak (meter laju, pelari lawan basikal, jatuh tanpa udara, titisan bentuk roti burger), VO Shahrul, 30s.
 - **[GadgetOnTheGoMY: Gadget Kerja & Travel](gadgetotg-kerja-travel/)**: @GadgetOnTheGoMY video 1, motion SVG 7 babak daripada poster (logo dibina, maskot powerbank Gogo, peralihan gelang), VO Adli Halim + muzik sintesis, 35s.
 - **[SA Print: Cetak Gambar & Photo Strip Online](saprint-cetak-gambar-photo-strip/)**: @saprintmy video 1, motion 6 babak daripada poster (gambar poster + gambar AI, photo strip keluar dari pencetak, babak sinematik), VO Aisyah + muzik sintesis, 33.5s.
