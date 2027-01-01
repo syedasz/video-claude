@@ -128,6 +128,7 @@ Projek dalam repo ini:
 - **[KaitOpah: Setiap Kaitan Penuh Kasih Sayang](kaitopah-penuh-kasih-sayang/)**: @kaitopah video 1, watak kait dihidupkan (opah, beruang, arnab, kucing, tulip), benang, rantai kait dan rak SVG, VO Aisyah, 33.2s.
 - **[KaitOpah: Dari Benang Jadi Beruang](kaitopah-benang-jadi-beruang/)**: @kaitopah video 2, beruang terurai jadi benang lalu dikait semula bahagian demi bahagian (kepala, badan, mata, senyum), VO Aisyah, 36.5s.
 - **[KaitOpah: Dari Simbol Jadi Beg](kaitopah-simbol-jadi-beg/)**: @kaitopah video 3, carta simbol crochet jadi jahitan, shell dan beg hobo; gaya gelap berkilau dengan label dan neon, VO Aisyah, 36s.
+- **[KaitOpah: Baju Mini Botol Pewangi](kaitopah-baju-mini-pewangi/)**: @kaitopah video 4, gelang benang dilipat jadi baju mini dan dipakaikan pada botol pewangi kereta; kertas nota atas latar gelap, VO Aisyah, 35.8s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motivasi-motion](templates/motivasi-motion/)**: transkripsi, masa sebutan dan semakan ayat untuk siri Motivasi.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
