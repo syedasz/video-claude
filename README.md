@@ -46,6 +46,7 @@ Projek dalam repo ini:
 - **[Rezeki Yang Cukup](rezeki-yang-cukup/)**: SuaraJiwaAI, siri Motivasi, motion teks + 18 babak ilustrasi vektor ikut sebutan voiceover, 45s.
 - **[Penat Seorang Ayah](penat-seorang-ayah/)**: SuaraJiwaAI, siri Motivasi, motion teks + 18 babak ilustrasi vektor ikut sebutan voiceover, 45s.
 - **[Maafkan, Supaya Hati Ringan](maafkan-supaya-ringan/)**: SuaraJiwaAI, siri Motivasi, motion teks + 17 babak ilustrasi vektor ikut sebutan voiceover, 46s.
+- **[Mula Semula, Tak Pernah Terlambat](mula-semula/)**: SuaraJiwaAI, siri Motivasi, motion teks + 18 babak ilustrasi vektor ikut sebutan voiceover, 44s.
 - **[Rise of the Fallen Empire](rise-of-the-fallen-empire/)**: motion cinematic perang legenda, 13 babak ikut rentak lagu, 60s.
 - **[Siapa Yang Kita Pandang?](siapa-yang-kita-pandang/)**: kisah keluarga, kartun 2D 5 babak, VO Adli Halim + piano, 30s.
 - **[Nasi Masih Panas](nasi-masih-panas/)**: kisah telefon di meja makan, kartun 2D 5 babak, VO Imran, 45s.
