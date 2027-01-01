@@ -1,0 +1,2 @@
+// bahagian beruang: [x, y, lebar, tinggi] dalam kanvas 996 x 1047
+const BHG = {"mulut": [445, 400, 172, 86], "mataL": [306, 343, 83, 83], "mataR": [634, 291, 83, 83], "kepala": [140, 71, 705, 503], "telingaL": [38, 89, 265, 294], "telingaR": [619, 17, 267, 267], "tanganL": [100, 543, 231, 215], "tanganR": [724, 522, 211, 229], "kakiL": [14, 740, 394, 307], "kakiR": [607, 738, 389, 309], "hati": [275, 499, 504, 450], "badan": [236, 512, 529, 481]};
