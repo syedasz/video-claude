@@ -1,9 +1,9 @@
-// Opahcrochet video 1: Setiap Kaitan Penuh Kasih Sayang. Motion 9:16. Setiap frame dilukis daripada masa t (saat)
-const DUR = 32.5;
+// KaitOpah video 1: Setiap Kaitan Penuh Kasih Sayang. Motion 9:16. Setiap frame dilukis daripada masa t (saat)
+const DUR = 33.2;
 const S = { b: 6.3, c: 8.85, c2: 10.72, c3: 12.15, d: 14.85, e: 20.0, f: 24.85 };          // mula peralihan
 // Masa sebutan dalam video (VO + 0.1s). Mesti sepadan dengan VO dalam tools/build_audio.py
-const Q = { benang: .15, jarum: 1.8, kait: 2.55, dan: 3.4, tangan: 3.94, sabar: 5.05, inilah: 6.9, opah: 7.54, beruang: 9.6, hati: 10.1, arnab: 11.06, bunga: 11.7, comel: 12.74, main: 13.9,
-  jambang: 15.46, tulip: 15.94, dikait: 16.8, cantik: 17.75, layu: 18.66, layu2: 19.38, sebab: 20.55, setiap: 21.98, kaitan: 22.6, penuh: 23.5, kasih: 23.94, sayang: 24.26, opah2: 25.5, hand: 26.72, love: 27.38, jom: 28.1, follow: 28.42, tengok: 28.95, apa: 29.3, opah3: 29.5, lagi: 30.15 };
+const Q = { benang: .15, jarum: 1.8, kait: 2.55, dan: 3.4, tangan: 3.94, sabar: 5.05, inilah: 6.86, opah: 7.36, beruang: 9.6, hati: 10.1, arnab: 11.06, bunga: 11.7, comel: 12.74, main: 13.9,
+  jambang: 15.46, tulip: 15.94, dikait: 16.8, cantik: 17.75, layu: 18.66, layu2: 19.38, sebab: 20.55, setiap: 21.98, kaitan: 22.6, penuh: 23.5, kasih: 23.94, sayang: 24.26, opah2: 25.5, hand: 26.95, love: 27.66, jom: 28.54, follow: 28.94, tengok: 29.4, apa: 29.74, opah3: 30.14, lagi: 30.78 };
 const goyang = (t, a, s = 2.4, p = 0) => Math.sin(t * s + p) * a;
 const masuk = (t, a, x, y, el, r = 0, d = .6) => { const k = P(t, a, d); if (k <= 0) return ''; const b = back(k, 1.6), q = k < 1 ? Math.sin(k * Math.PI) * .08 : 0; return `<g transform="translate(${x} ${(y + (1 - b) * 900).toFixed(1)}) rotate(${r.toFixed(2)}) scale(${(1 - q).toFixed(3)} ${(1 + q).toFixed(3)})">${el}</g>`; };
 // ---- A: benang, jarum, tangan ----
@@ -29,7 +29,7 @@ function BB(t) {
   let s = kb('#e9a0ab', t) + C(540, 980, 760, 'url(#cw)', 'opacity=".5"');
   for (let i = 0; i < 12; i++) { const q = i / 12 * 6.283 + t * .2; s += g(at(540 + Math.cos(q) * 620, 980 + Math.sin(q) * 800, .9 + .1 * Math.sin(t * 3 + i), t * 30), i % 2 ? bunga(62) : hati(1, MAG)); }
   s += g(at(540, 960, back(P(t, S.b + .1, .55), 1.3)), opahL(t, 430, S.b + .3, io(P(t, S.b + .2, .9)), 'lB'));
-  s += g(at(540, 1192, 1, goyang(t, .8)), jenama(t, Q.opah - .15, 940)) + letus(t, Q.opah + .1, 540, 1200, 640, 16, i => i % 2 ? bunga(52) : hati(1.1, '#fff0f2'));
+  s += g(at(540, 1222, 1, goyang(t, .8)), jenama(t, Q.opah - .12, 850, .065)) + letus(t, Q.opah + .1, 540, 1200, 640, 16, i => i % 2 ? bunga(52) : hati(1.1, '#fff0f2'));
   return s + baris(t, 330, 170, BR, [['Inilah…', Q.inilah - .05, 99]]);
 }
 // ---- C: tiga kawan comel ----
@@ -63,13 +63,18 @@ function DD(t) {
 }
 // ---- E: setiap kaitan penuh kasih sayang ----
 const BX = 'M0 -485H260Q335 -485 335 -410V410Q335 485 260 485H-260Q-335 485 -335 410V-410Q-335 -485 -260 -485Z';
+// rak hasil kait di dalam bingkai
+const papan = y => R(-292, y, 584, 30, 0, '#b9784a') + R(-292, y, 584, 9, 0, '#dba574') + R(-292, y + 30, 584, 16, 0, '#5a2210', 'opacity=".22"');
+const rak = t => { const d = (n, x, y, w, p) => { const k = back(P(t, S.e + .45 + p * .22, .5), 1.6); return k > 0 ? g(at(x, y, k, goyang(t, 2.4, 3, p * 1.7)), spr(n, w)) : ''; };
+  return R(-292, -442, 584, 884, 0, '#fbe6c8') + R(-292, -442, 584, 884, 0, 'url(#kk)', 'opacity=".55"') + [-220, -110, 0, 110, 220].map((x, i) => g(at(x, -378 + Math.abs(i - 2) * -12, .62, goyang(t, 8, 2, i)), hati(1, [MAG, '#f0879a', UNG][i % 3]))).join('') + L('M-292 -442Q0 -370 292 -442', BR, 5) +
+    papan(0) + papan(396) + d('beruang', -142, 4, 262, 0) + d('arnab', 142, 4, 290, 1) + d('kucing', -138, 400, 280, 2) + g(at(150, 290, back(P(t, S.e + 1.1, .5), 1.6)), bola(106, ROS, t * 10, 'bR')); };
 function E(t) {
   const k = mix(0, 1, P(t, Q.sebab - .1, Q.penuh + .2 - Q.sebab)), h = back(P(t, Q.kasih - .1, .5), 2), b = t > Q.sayang ? Math.max(0, Math.sin((t - Q.sayang) * 10)) * .05 : 0;
   let s = kb(PINK, t) + C(540, 1080, 760, 'url(#cw)', 'opacity=".6"');
   for (let i = 0; i < 9; i++) s += g(at(rnd(i + 11) * 1080, ((rnd(i + 30) * 1900 - t * 40) % 1900 + 1900) % 1900, 1 + rnd(i) * .7, goyang(t, 14, 1.5, i)), hati(1, '#fbdadd'), .9);
   s += naik(t, Q.sayang, 16, 30, 1050, 1500, 900, i => hati(1.25, [MAG, '#e5607c', '#fff0f2'][i % 3]));
   const [x, y, r] = hujung(BX, 62, k);
-  s += g(at(540, 1090, back(P(t, S.e + .2, .55), 1.2), -2 + goyang(t, .8, 1.6)), R(-345, -470, 690, 980, 90, '#5a2210', 'opacity=".22"') + D(BX, PTH) + `<clipPath id="pf"><rect x="-292" y="-442" width="584" height="884" rx="42"/></clipPath><g clip-path="url(#pf)"><use href="#i-foto" transform="translate(-323 -442) scale(.951)"/></g>` + rantai(BX, MAG, 62, k) + (k > 0 && k < 1 ? g(at(x, y, .8, 150 + Math.sin(t * 22) * 9), jarum()) : ''));
+  s += g(at(540, 1090, back(P(t, S.e + .2, .55), 1.2), -2 + goyang(t, .8, 1.6)), R(-345, -470, 690, 980, 90, '#5a2210', 'opacity=".22"') + D(BX, PTH) + `<clipPath id="pf"><rect x="-292" y="-442" width="584" height="884" rx="42"/></clipPath><g clip-path="url(#pf)">${rak(t)}</g>` + rantai(BX, MAG, 62, k) + (k > 0 && k < 1 ? g(at(x, y, .8, 150 + Math.sin(t * 22) * 9), jarum()) : ''));
   if (h > 0) s += g(at(790, 1690, h * (1 + b), 6 + goyang(t, 2)), g(at(0, 0), bayang(210)) + spr('hati', 500));
   return s + baris(t, 290, 160, BR, [['Setiap kaitan', Q.setiap - .1, 99]]) + baris(t, 462, 150, MAG, [['penuh kasih sayang', Q.penuh - .1, 99]]);
 }
@@ -78,11 +83,11 @@ function F(t) {
   let s = kb('#f8dcc0', t) + C(540, 800, 760, 'url(#cw)', 'opacity=".7"');
   s += naik(t, Q.lagi, 14, 60, 1020, 1750, 1000, i => i % 2 ? hati(1.1, [MAG, '#f0879a'][i % 4 > 1 ? 1 : 0]) : bunga(44));
   const bt = 1 + .012 * Math.sin(t * 4);
-  s += g(at(540, 640, back(P(t, S.f + .15, .55), 1.3) * bt), opahL(t, 385, S.f + .3, io(P(t, S.f + .2, .8)), 'lF')) + g(at(540, 868, bt, goyang(t, .7)), jenama(t, Q.opah2 - .1, 860)) + letus(t, Q.opah2 + .1, 540, 860, 600, 14, i => i % 2 ? bunga(50) : hati(1, MAG));
+  s += g(at(540, 640, back(P(t, S.f + .15, .55), 1.3) * bt), opahL(t, 385, S.f + .3, io(P(t, S.f + .2, .8)), 'lF')) + g(at(540, 888, bt, goyang(t, .7)), jenama(t, Q.opah2 - .1, 770, .065)) + letus(t, Q.opah2 + .1, 540, 860, 600, 14, i => i % 2 ? bunga(50) : hati(1, MAG));
   const w = io(P(t, Q.hand - .1, 1.05));
   s += `<clipPath id="tw"><rect x="40" y="1020" width="${(1000 * w).toFixed(1)}" height="260"/></clipPath><g clip-path="url(#tw)">${TX('Handmade with love', 540, 1180, 112, MAG, 'Paci', 860)}</g>` + pop(t, Q.love, 995, 1105, hati(1.1 + .1 * Math.sin(t * 7)), 12);
   const h = P(t, Q.follow + .25, .35), b = 1 - .08 * Math.sin(Math.PI * h);
-  s += pop(t, Q.jom - .1, 540, 1375, g(`scale(${b.toFixed(3)})`, R(-420, -76, 840, 180, 90, '#5a2210', 'opacity=".28"') + R(-420, -90, 840, 180, 90, MAG) + R(-420, -90, 840, 180, 90, 'url(#kk)', 'opacity=".55"') + R(-404, -74, 808, 148, 74, 'none', `stroke="${PTH}" stroke-width="6" stroke-dasharray="26 16" stroke-linecap="round"`) + T('Follow @opahcrochet', 0, 26, 76, 600, '#fff', `font-family="Fredoka" stroke="${gelap(MAG, .35)}" stroke-width="10" paint-order="stroke" stroke-linejoin="round"`)));
+  s += pop(t, Q.jom - .1, 540, 1375, g(`scale(${b.toFixed(3)})`, R(-420, -76, 840, 180, 90, '#5a2210', 'opacity=".28"') + R(-420, -90, 840, 180, 90, MAG) + R(-420, -90, 840, 180, 90, 'url(#kk)', 'opacity=".55"') + R(-404, -74, 808, 148, 74, 'none', `stroke="${PTH}" stroke-width="6" stroke-dasharray="26 16" stroke-linecap="round"`) + T('Follow @kaitopah', 0, 26, 76, 600, '#fff', `font-family="Fredoka" stroke="${gelap(MAG, .35)}" stroke-width="10" paint-order="stroke" stroke-linejoin="round"`)));
   if (h > 0 && h < 1) s += R(120 - h * 60, 1285 - h * 50, 840 + h * 120, 180 + h * 100, 90 + h * 50, 'none', `stroke="${MAG}" stroke-width="${14 * (1 - h)}" opacity="${1 - h}"`);
   [['beruang', 150, 330, Q.hand], ['tulip', 410, 300, Q.hand + .25], ['arnab', 680, 380, Q.hand + .5], ['kucing', 935, 320, Q.hand + .75]].forEach(([n, x, z, a], i) => { s += masuk(t, a - .1, x, 1925 - Math.abs(Math.sin(t * 4 + i)) * 14 * P(t, a + .5, .2) - Math.sin(Math.PI * P(t, Q.tengok + i * .25, .4)) * 70, spr(n, z), goyang(t, 4, 4, i), .5); });
   return s;

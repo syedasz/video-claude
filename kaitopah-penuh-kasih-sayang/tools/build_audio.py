@@ -1,15 +1,15 @@
 """VO + muzik sintesis hangat (piano dan pad) + SFX -> out/audio.wav    python3 tools/build_audio.py   (semua kecuali VO disintesis, bebas hak cipta)"""
 import subprocess, numpy as np
-SR, DUR = 44100, 32.5; N = int(SR * DUR); rng = np.random.default_rng(7)
-# (mula, tamat) dalam vo_raw.mp3, saat mula dalam video
-VO = [(0, 30.85, .1)]
+SR, DUR = 44100, 33.2; N = int(SR * DUR); rng = np.random.default_rng(7)
+# (fail, mula, tamat, saat mula dalam video). vo_jenama.mp3 = ayat yang menyebut nama KaitOpah
+VO = [('vo_raw', 0, 6.1, .1), ('vo_jenama', .12, 1.95, 6.76), ('vo_raw', 9.0, 25.0, 9.1), ('vo_jenama', 3.0, 9.33, 25.3)]
 def load(f, a=0, b=999, af="anull"):
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-af", af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
     x = np.frombuffer(r, "<f4")[int(a * SR):int(b * SR)].copy(); k = int(.015 * SR); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); return x
 def put(buf, x, t, g=1.0):
     i = max(0, int(t * SR)); x = x[:max(0, len(buf) - i)]; buf[i:i + len(x)] += x * g
 vo, sfx, mus = np.zeros(N), np.zeros(N), np.zeros(N)
-for a, b, t in VO: put(vo, load("audio/vo_raw.mp3", a, b, "highpass=f=80,acompressor=threshold=-24dB:ratio=3:attack=8:release=150:makeup=2"), t)
+for f, a, b, t in VO: put(vo, load(f"audio/{f}.mp3", a, b, "highpass=f=80,acompressor=threshold=-24dB:ratio=3:attack=8:release=150:makeup=2"), t)
 vo *= .85 / np.abs(vo).max()
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 def noise(d, lo, hi):
@@ -54,7 +54,7 @@ for q in np.arange(2.1, 3.35, .11): put(sfx, tick(), q, .3)
 put(sfx, whoosh(.5), 3.45, .15); put(sfx, thud(), 3.95, .2); seri((81, 84, 89), 4.3, .1, .035)
 # B: lencana dan huruf jenama
 put(sfx, pop(.7), 6.6, .2)
-for i in range(11): put(sfx, pop(.9 + i * .05), 7.42 + i * .045, .09)
+for i in range(8): put(sfx, pop(.9 + i * .07), 7.26 + i * .065, .09)
 seri((77, 81, 84, 89), 7.9)
 # C: tiga kawan
 for t in (9.25, 11.05, 12.5): put(sfx, thud(), t + .15, .2); put(sfx, pop(.9), t, .18)
@@ -64,13 +64,14 @@ put(sfx, whoosh(.7, 400, 2500), 15.15, .14); seri((77, 81, 84, 89, 93), 15.4, .0
 t = np.arange(int(.8 * SR)) / SR; put(sfx, np.sin(2 * np.pi * (520 * t - 190 * t ** 2)) * np.sin(np.pi * t / .8), 18.6, .05); seri((84, 89, 93), 19.4)
 # E: hati membuka babak, jahitan demi jahitan, hati benang jatuh
 put(sfx, whoosh(.7, 400, 3000), 20.0, .15)
+for i in range(4): put(sfx, pop(.9 + i * .08), 20.45 + i * .22, .1)
 for q in np.arange(20.5, 23.65, .1): put(sfx, tick(), q, .2)
 seri((89, 96), 23.7, .1, .03); put(sfx, thud(), 24.05, .3); seri((77, 81, 84, 89), 24.3, .08, .045, 2.2)
 # F: logo, tulisan, butang
 put(sfx, pop(.7), 25.1, .2)
-for i in range(11): put(sfx, pop(.9 + i * .05), 25.42 + i * .045, .08)
-for i in range(4): put(sfx, pop(.8 + i * .1), 26.75 + i * .25, .11); put(sfx, pop(1 + i * .1), 29 + i * .25, .1)
-put(sfx, pop(.8), 28.05, .2); put(sfx, tick(), 28.7, .7); seri((77, 81, 84, 89, 93), 30.2, .08, .06, 2.2)
+for i in range(8): put(sfx, pop(.9 + i * .07), 25.42 + i * .065, .08)
+for i in range(4): put(sfx, pop(.8 + i * .1), 26.95 + i * .25, .11); put(sfx, pop(1 + i * .1), 29.4 + i * .25, .1)
+put(sfx, pop(.8), 28.5, .2); put(sfx, tick(), 29.2, .7); seri((77, 81, 84, 89, 93), 30.8, .08, .06, 2.2)
 k = int(.3 * SR); c = np.cumsum(np.concatenate([np.zeros(k), np.abs(vo)])); env = (c[k:] - c[:-k])[:N] / k
 mix = vo + mus * (1 - .35 * np.clip(env / .04, 0, 1)) + sfx * .6
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-15:TP=-1.5:LRA=9,aresample=44100", "-ac", "2", "out/audio.wav"], input=mix.astype("<f4").tobytes(), check=True)

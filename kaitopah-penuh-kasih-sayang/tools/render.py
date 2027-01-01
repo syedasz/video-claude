@@ -5,7 +5,7 @@ from multiprocessing import Process
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent; OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
-FPS, DUR = 30, 32.5; CUT = [0, 6.3, 10.7, 14.8, 20, 24.8, DUR]
+FPS, DUR = 30, 33.2; CUT = [0, 6.3, 10.7, 14.8, 20, 24.8, DUR]
 def page(p):
     b = p.chromium.launch(executable_path=os.environ.get("CHROME") or None)
     g = b.new_page(viewport={"width": 1080, "height": 1920}); g.goto(f"file://{ROOT}/index.html?r"); g.evaluate("ready"); return b, g

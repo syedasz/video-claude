@@ -1,13 +1,13 @@
-// Aset Opahcrochet: watak potong (spr), latar kait (kb), tali benang (tali), rantai kait (rantai), bola benang, jarum, lencana, tulisan jenama
+// Aset KaitOpah: watak potong (spr), latar kait (kb), tali benang (tali), rantai kait (rantai), bola benang, jarum, lencana, tulisan jenama
 const BR = '#3a1a10', CRM = '#fbeed6', PINK = '#f4b3b8', ROS = '#c9566f', MAG = '#c22f56', MINT = '#a9d8b8', HIJ = '#bcd3a0', UNG = '#c9a9e0', KUN = '#fae3a0', PTH = '#fffaf0';
-const IMG = { opah: [1146, 1050], beruang: [996, 1047], tulip: [1074, 1092], hati: [1098, 954], arnab: [1266, 1032], kucing: [1074, 1083] };
+const IMG = { opah: [880, 806], beruang: [996, 1047], tulip: [1074, 1092], hati: [1098, 954], arnab: [1266, 1032], kucing: [1074, 1083] };
 document.getElementById('d').innerHTML = `<pattern id="kt" width="324" height="198" patternUnits="userSpaceOnUse"><image href="assets/img/kait.png" width="324" height="198"/></pattern>
 <pattern id="kk" width="162" height="99" patternUnits="userSpaceOnUse"><image href="assets/img/kait.png" width="162" height="99"/></pattern>
 <radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#5a2210" stop-opacity="0"/><stop offset="1" stop-color="#5a2210" stop-opacity=".3"/></radialGradient>
 <radialGradient id="cw"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
 <radialGradient id="bb" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#3a0a14" stop-opacity=".42"/></radialGradient>
 <linearGradient id="em" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9780f"/><stop offset=".35" stop-color="#ffe08a"/><stop offset=".6" stop-color="#e8ab2c"/><stop offset="1" stop-color="#a5660a"/></linearGradient>` +
-  Object.entries(IMG).map(([k, [w, h]]) => `<image id="i-${k}" width="${w}" height="${h}" href="assets/img/${k}.webp"/>`).join('') + `<image id="i-foto" width="680" height="930" href="assets/img/foto.jpg"/>`;
+  Object.entries(IMG).map(([k, [w, h]]) => `<image id="i-${k}" width="${w}" height="${h}" href="assets/img/${k}.webp"/>`).join('');
 // watak: lebar w, berdiri di atas titik 0,0 (tengah bawah)
 const spr = (n, w) => { const [a, b] = IMG[n], s = w / a; return `<use href="#i-${n}" transform="translate(${(-w / 2).toFixed(1)} ${(-b * s).toFixed(1)}) scale(${s.toFixed(4)})"/>`; };
 const bayang = (w, o = .28) => [1, .8, .6].map(k => `<ellipse rx="${w * k}" ry="${w * k * .13}" fill="#4a1a10" opacity="${o / 2}"/>`).join('');
@@ -48,4 +48,4 @@ const lencana = (r, c, isi, k = 1, id = 'ln') => C(0, 16, r + 30, '#5a2210', 'op
 // peralihan: tepi renda kait menyapu ke atas
 const renda = y => `M0 ${y}` + Array.from({ length: 9 }, () => 'a60 62 0 0 1 120 0').join('') + `V2200H0Z`;
 const sapu = (k, id, a, b, c = [ROS, PTH, UNG]) => { const e = o => 2080 * (1 - io(P(k, o, .5))) - 80; return a + c.map((q, i) => D(renda(e(i * .045)), q, `stroke="${gelap(q, .3)}" stroke-width="6"`) + D(renda(e(i * .045)), 'url(#kk)', 'opacity=".7"')).join('') + `<clipPath id="${id}"><path d="${renda(e(.14))}"/></clipPath><g clip-path="url(#${id})">${b}</g>`; };
-const FOTO = [...Object.keys(IMG).map(k => k + '.webp'), 'foto.jpg', 'kait.png'].map(f => { const i = new Image(); i.src = 'assets/img/' + f; return i.decode(); });
+const FOTO = [...Object.keys(IMG).map(k => k + '.webp'), 'kait.png'].map(f => { const i = new Image(); i.src = 'assets/img/' + f; return i.decode(); });
