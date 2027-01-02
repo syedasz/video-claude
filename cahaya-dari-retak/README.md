@@ -2,7 +2,8 @@
 
 Video 9:16, 1080×1920, 30 fps, 68.1s, ikut rentak lagu tentang mencari cahaya dan diterima seadanya. Semua ilustrasi vektor dilukis dengan kod (Python + cairo), tanpa imej AI.
 
-- Hasil: `cahaya-dari-retak-final.mp4`
+- Hasil: `cahaya-dari-retak-final.mp4` (TikTok, 68.1s) dan `cahaya-dari-retak-shorts.mp4` (YouTube Shorts, 57.7s)
+- Lagu: Jalan Pulang, Rabbani (cover)
 - Rentak: ~152 BPM (0.395s setiap beat), 19 babak × 8 beat (3.16s), hentakan pertama 0.84s. Babak petikan dan babak akhir lebih panjang.
 - Motif: **balang tanah yang retak**. Cahaya disorok kerana malu pada retak, kemudian retak itu yang menerangi jalan orang lain.
 - Teks skrin ditulis baharu ikut tema lagu, bukan lirik.
