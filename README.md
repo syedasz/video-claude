@@ -134,6 +134,7 @@ Projek dalam repo ini:
 - **[KaitOpah: Kenapa Kait Tangan Ambil Masa](kaitopah-kenapa-ambil-masa/)**: @kaitopah video 5, jam berjarum kait, satu kaitan pada satu masa, silap dibuka balik, bilik Opah dari pagi ke malam, VO Aisyah, 34.6s.
 - **[KaitOpah: Burung Hantu di Celah Benang](kaitopah-burung-hantu-kait/)**: @kaitopah video 6, mata mengintai di celah gulung benang, burung hantu dikait satu bahagian demi satu bahagian, kelip mata, malam di rak benang, VO Aisyah, 34.8s.
 - **[KaitOpah: Tulip yang Tak Akan Layu](kaitopah-tulip-hadiah/)**: @kaitopah video 8, tulip segar layu, tulip kait dibuat kelopak demi kelopak, jadi sejambak hadiah berbalut, VO Aisyah, 34.9s.
+- **[KaitOpah: Berapa Gulung Benang Milk Cotton](kaitopah-benang-milk-cotton/)**: @kaitopah video 7, anggaran gulung untuk topi, skarf dan baju sejuk, jarum kait 2-3 mm, VO Aisyah, 34.9s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motivasi-motion](templates/motivasi-motion/)**: transkripsi, masa sebutan dan semakan ayat untuk siri Motivasi.
 - **[Template lagu-motion](templates/lagu-motion/)**: kira BPM, frasa vokal dan aras lagu untuk siri Lagu.
