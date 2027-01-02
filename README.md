@@ -21,6 +21,7 @@ Projek dalam repo ini:
 - **[Yang Besar Itu Nafsu](yang-besar-itu-nafsu/)**: motion teks + 20 ilustrasi vektor ikut rentak lagu, 71s.
 - **[Rumah Mak](rumah-mak/)**: motion teks + 10 ilustrasi vektor ikut rentak lagu, 36s.
 - **[Arah Pulang](arah-pulang/)**: motion teks + 8 ilustrasi vektor ikut rentak lagu, 25s.
+- **[Cahaya Dari Retak](cahaya-dari-retak/)**: siri Lagu, motion teks + 19 babak ilustrasi vektor ikut rentak lagu, 68s.
 - **[Jual Rumah, Kena Zakat?](zakat-jual-rumah/)**: motion teks + 12 babak ilustrasi vektor ikut sebutan ceramah, 55s.
 - **[Block Dengan Kasih Sayang](block-dengan-kasih-sayang/)**: motion teks + 19 babak ilustrasi vektor ikut sebutan voiceover, 85s.
 - **[Rezeki Bukan Duit Semata-mata](rezeki-bukan-duit/)**: motion teks + 22 babak ilustrasi vektor ikut sebutan voiceover, 95s.
@@ -132,6 +133,7 @@ Projek dalam repo ini:
 - **[KaitOpah: Baju Mini Botol Pewangi](kaitopah-baju-mini-pewangi/)**: @kaitopah video 4, gelang benang dilipat jadi baju mini dan dipakaikan pada botol pewangi kereta; kertas nota atas latar gelap, VO Aisyah, 35.8s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motivasi-motion](templates/motivasi-motion/)**: transkripsi, masa sebutan dan semakan ayat untuk siri Motivasi.
+- **[Template lagu-motion](templates/lagu-motion/)**: kira BPM, frasa vokal dan aras lagu untuk siri Lagu.
 - **[Template motion-scenes](templates/motion-scenes/)**: template video harian (prompt Gemini, VO, spec.json, render).
 
 ## Siri TFlorist
@@ -161,6 +163,10 @@ Status, caption, storyboard dan prompt ada dalam [Google Sheet AVTS Ventures](ht
 ## Siri AI Jana Income
 
 Status, caption, storyboard dan prompt ada dalam [Google Sheet AI Jana Income](https://docs.google.com/spreadsheets/d/1McjCEjiA-OlKsfZjXlVNm2ChUgcO3I_uaQvQVHbopk8/edit) (akses pemilik sahaja).
+
+## Siri Lagu
+
+Status, caption, storyboard dan prompt ada dalam [Google Sheet Lagu](https://docs.google.com/spreadsheets/d/1UnnyybA-9WR5AteAExB4qZS-6qpA2RU8R6PQgvPJC7I/edit) (akses pemilik sahaja).
 
 ## Siri Motivasi
 
