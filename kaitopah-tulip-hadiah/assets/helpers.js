@@ -1,0 +1,35 @@
+// Pembantu SVG umum: masa, bentuk, watak (av), telefon, kursor
+const K = '#0b1220', W = '#fff', N = '#050a18', B = '#1f7fe0', LB = '#1f73b7', LN = '#2b3c49', CY = '#23c4ff', PU = '#7b3ff2', Y = '#ffc20e', G = '#5b6780', GR = '#cdd6e6', GL = '#e9eff9', OK = '#14b45c', RED = '#ff3b4e', AM = Y;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const P = (t, a, d) => cl((t - a) / d);
+const out = x => 1 - (1 - x) ** 3, io = x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
+const back = (x, s = 1.7) => x <= 0 ? 0 : 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2;
+const mix = (a, b, k) => a + (b - a) * k;
+const rnd = i => { const x = Math.sin(i * 127.1 + 31.7) * 43758.5453; return x - Math.floor(x); };
+const g = (tf, c, o = 1) => o <= .001 ? '' : `<g transform="${tf}" opacity="${o.toFixed(3)}">${c}</g>`;
+const at = (x, y, s = 1, r = 0) => `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)}) scale(${Math.max(s, .0001).toFixed(4)})`;
+const T = (s, x, y, z, w = 800, f = K, e = '') => `<text x="${x}" y="${y}" font-size="${z}" font-weight="${w}" fill="${f}" text-anchor="middle" letter-spacing="${(-z * .02).toFixed(2)}" ${e}>${s}</text>`;
+const TL = (s, x, y, z, w = 700, f = K) => `<text x="${x}" y="${y}" font-size="${z}" font-weight="${w}" fill="${f}">${s}</text>`;
+const R = (x, y, w, h, r, f, e = '') => `<rect x="${x}" y="${y}" width="${Math.max(0, w)}" height="${Math.max(0, h)}" rx="${r}" fill="${f}" ${e}/>`;
+const C = (x, y, r, f, e = '') => `<circle cx="${x}" cy="${y}" r="${Math.max(0, r)}" fill="${f}" ${e}/>`;
+const D = (d, f, e = '') => `<path d="${d}" fill="${f}" ${e}/>`;
+const L = (d, c, w, k = 1) => k <= 0 ? '' : `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="${k >= 1 ? 'none' : k.toFixed(4) + ' 2'}"/>`;
+const up = (t, a, c, dy = 50) => { const k = P(t, a, .45); return g(`translate(0 ${((1 - out(k)) * dy).toFixed(1)})`, c, out(cl(k * 1.6))); };
+const pop = (t, a, x, y, c, r = 0, s = 1) => g(at(x, y, s * back(P(t, a, .45)), r), c, P(t, a, .08));
+const check = (r, f, k = 1) => C(0, 0, r, f) + L(`M${-r * .42} ${r * .04}L${-r * .1} ${r * .36}L${r * .45} ${-r * .32}`, W, r * .24, k);
+const star = (r, f) => D('M' + Array.from({ length: 10 }, (_, i) => { const a = i * Math.PI / 5 - Math.PI / 2, q = i % 2 ? r * .45 : r; return `${(Math.cos(a) * q).toFixed(1)} ${(Math.sin(a) * q).toFixed(1)}`; }).join('L') + 'Z', f, `stroke="${f}" stroke-width="${r * .18}" stroke-linejoin="round"`);
+const PP = [['#e8b48c', '#2a1c16', 0, 'Aina'], ['#c98d63', '#17120f', 1, 'Farid'], ['#f3cba6', '#241a18', 2, 'Mei'], ['#9b6540', '#110d0b', 1, 'Kumar'], ['#dca47a', '#0b63f6', 3, 'Siti'], ['#d99f74', '#1c1512', 1, 'Hakim']];
+const av = (i, r, bg, md = 0) => { const [sk, h, k] = PP[i % 6], id = `v${i % 6}${md}${Math.round(r)}`; let c;
+  if (k == 0) c = D('M-46 60V-10A46 48 0 0 1 46 -10V60Z', '#4d4d4d') + `<ellipse cy="-4" rx="29" ry="34" fill="${sk}"/>`;
+  else if (k == 3) c = D('M-46 60V-10A46 48 0 0 1 46 -10V60Z', '#0b63f6') + `<ellipse cy="-4" rx="29" ry="34" fill="${sk}"/>`;
+  else c = (k == 2 ? D('M-42 44V-14A42 44 0 0 1 42 -14V44Z', h) : '') + R(-12, 20, 24, 30, 8, sk) + `<ellipse cy="-6" rx="31" ry="36" fill="${sk}"/>` + (k == 2 ? D('M-34 -8Q-30 -44 4 -42Q34 -40 34 -8Q14 -14 4 -30Q-8 -12 -34 -8Z', h) : D('M-35 -8Q-42 -54 2 -52Q44 -50 35 -8Q30 -26 18 -30Q-10 -24 -26 -30Q-33 -22 -35 -8Z', h));
+  return `<g transform="scale(${r / 60})"><clipPath id="${id}"><circle r="60"/></clipPath><circle r="60" fill="${bg}"/><g clip-path="url(#${id})">${D('M-52 70Q-50 40 0 38Q50 40 52 70Z', k == 0 ? '#4d4d4d' : k == 3 ? '#0b63f6' : ['', '#2b4a8f', '#c2385a', '#33333a', '', '#1d6b57'][i % 6])}${c}${md == 1 ? L('M-17 -5Q-11 1 -5 -5M5 -5Q11 1 17 -5', K, 3.5) + `<ellipse cy="14" rx="5" ry="6" fill="${K}"/>` : C(-11, -4, 4, K) + C(11, -4, 4, K) + (md == 2 ? L('M-18 -16L-6 -12M18 -16L6 -12', K, 3.5) + L('M-9 18Q0 9 9 18', K, 4) : (md == 3 ? L('M-8 19Q0 11 8 19', K, 4) : L('M-9 12Q0 20 9 12', K, 4)))}</g></g>`; };
+const bg = (id, a, b) => `<linearGradient id="${id}" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>` + R(0, 0, 1080, 1920, 0, `url(#${id})`);
+const dots = (t, c, o = .25) => { let s = ''; for (let i = 0; i < 26; i++) { const y = (rnd(i + 40) * 1920 - t * (20 + rnd(i) * 40) + 3840) % 1920; s += C(rnd(i) * 1080, y, 4 + rnd(i + 9) * 9, c, `opacity="${(o * (.4 + .6 * rnd(i + 3))).toFixed(2)}"`); } return s; };
+const cursor = L('', W, 1) + D('M0 0L0 82L22 62L38 98L56 90L40 56L70 54Z', K, 'stroke="#fff" stroke-width="7" stroke-linejoin="round"');
+const linkI = (c, w = 13) => `<g transform="rotate(-45)" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"><path d="M-8 -19H-34A19 19 0 0 0 -34 19H-8M8 -19H34A19 19 0 0 1 34 19H8M-18 0H18"/></g>`;
+const play = (r, f, c) => C(0, 0, r, f) + D(`M${-r * .3} ${-r * .45}L${r * .5} 0L${-r * .3} ${r * .45}Z`, c, `stroke="${c}" stroke-width="${r * .12}" stroke-linejoin="round"`);
+// telefon 520x1000 berpusat 0,0
+const phone = (id, c, f = '#0a0a1c') => R(-270, -510, 540, 1020, 76, '#0b0b16', 'stroke="#d9a441" stroke-width="7"') + `<clipPath id="${id}"><rect x="-246" y="-486" width="492" height="972" rx="56"/></clipPath><g clip-path="url(#${id})">${R(-246, -486, 492, 972, 0, f)}${c}</g>` + R(-60, -466, 120, 26, 13, '#0b0b16');
+const hp = L('M-68 26V-8A68 68 0 0 1 68 -8V26', '#ff4f86', 19) + R(-90, 6, 44, 84, 20, '#ff4f86') + R(46, 6, 44, 84, 20, '#ff4f86') + R(-52, 14, 14, 68, 7, '#ffc2d5') + R(38, 14, 14, 68, 7, '#ffc2d5');
+const mixc = (a, b, k) => '#' + [1, 3, 5].map(i => Math.round(mix(parseInt(a.substr(i, 2), 16), parseInt(b.substr(i, 2), 16), k)).toString(16).padStart(2, '0')).join('');
