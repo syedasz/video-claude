@@ -132,6 +132,7 @@ Projek dalam repo ini:
 - **[KaitOpah: Dari Simbol Jadi Beg](kaitopah-simbol-jadi-beg/)**: @kaitopah video 3, carta simbol crochet jadi jahitan, shell dan beg hobo; gaya gelap berkilau dengan label dan neon, VO Aisyah, 36s.
 - **[KaitOpah: Baju Mini Botol Pewangi](kaitopah-baju-mini-pewangi/)**: @kaitopah video 4, gelang benang dilipat jadi baju mini dan dipakaikan pada botol pewangi kereta; kertas nota atas latar gelap, VO Aisyah, 35.8s.
 - **[KaitOpah: Kenapa Kait Tangan Ambil Masa](kaitopah-kenapa-ambil-masa/)**: @kaitopah video 5, jam berjarum kait, satu kaitan pada satu masa, silap dibuka balik, bilik Opah dari pagi ke malam, VO Aisyah, 34.6s.
+- **[KaitOpah: Burung Hantu di Celah Benang](kaitopah-burung-hantu-kait/)**: @kaitopah video 6, mata mengintai di celah gulung benang, burung hantu dikait satu bahagian demi satu bahagian, kelip mata, malam di rak benang, VO Aisyah, 34.8s.
 - **[Template kisah-lidi-motion](templates/kisah-lidi-motion/)**: skill dan template kartun 2D 30s (skrip, watak, garis pandangan mata, audio).
 - **[Template motivasi-motion](templates/motivasi-motion/)**: transkripsi, masa sebutan dan semakan ayat untuk siri Motivasi.
 - **[Template lagu-motion](templates/lagu-motion/)**: kira BPM, frasa vokal dan aras lagu untuk siri Lagu.
